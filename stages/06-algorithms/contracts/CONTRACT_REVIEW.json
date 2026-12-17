@@ -1,0 +1,16 @@
+{
+  "engine": "stdlib JSON round-trip",
+  "schemas_json_read": true,
+  "schema_metaschema_validation": false,
+  "runtime_contract_validation": false,
+  "original_artifact": "ART-0038",
+  "original_top_level_keys": [
+    "$defs",
+    "$id",
+    "$schema",
+    "title"
+  ],
+  "original_sha256": "552fd0ed5b5e1d63eb65b0c1a2c16724ca64394bdbe2eb2557aec77f9338031c",
+  "port_count": 22,
+  "status": "DESIGN_ONLY"
+}

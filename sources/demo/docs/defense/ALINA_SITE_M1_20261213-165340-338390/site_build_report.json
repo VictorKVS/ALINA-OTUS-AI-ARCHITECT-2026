@@ -1,0 +1,29 @@
+{
+  "stage": "DEMO-10.2",
+  "status": "SITE_CREATED",
+  "mode": "OFFLINE_FROZEN_EVIDENCE_PRESENTATION",
+  "baseline": "F:\\ALINA_DEMO\\docs\\defense\\M1_BASELINE_20261213-164109-021531",
+  "run_id": "e2e2ef2c070549d9",
+  "m1_tests": "14/14",
+  "matrix_rows": 22,
+  "links": 11,
+  "credentials_copied": false,
+  "qualification": "NOT_PERFORMED",
+  "live_endpoints": "LOOPBACK_LINKS_ONLY_NOT_TESTED_BY_GENERATOR",
+  "index_sha256": "85c1d0169115846396cbabf1feec7f440f9b0bee743a81ac2f3c8780a20bc7e8",
+  "hero_sha256": "8987105a75d4c974aad12a9133d50d4381ceda5f88e7138edd9cc0aeb4c69d4d",
+  "design_source": "User-provided Bookcraft library artwork, cropped/resized to JPEG",
+  "site_directory": "F:\\ALINA_DEMO\\docs\\defense\\ALINA_SITE_M1_20261213-165340-338390",
+  "browser_check": {
+    "status": "PASS",
+    "checks": [
+      "METRICS",
+      "MATRIX_22",
+      "GRAPH_VIEW",
+      "ACCESS_REPLAY",
+      "FILTER",
+      "SEARCH",
+      "MOBILE_WIDTH"
+    ]
+  }
+}

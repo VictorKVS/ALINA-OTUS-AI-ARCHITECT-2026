@@ -1,0 +1,24 @@
+{
+  "m1_runner_report_hash_matches": true,
+  "studio_acceptance_source_hash_matches": true,
+  "m1_prior_cmp04_report_hash_matches": true,
+  "m1_baseline_r09_matches": true,
+  "duplicate_checks": [
+    {
+      "archive": "ART-0013",
+      "site_copy": "ART-0075",
+      "same_sha256": true
+    },
+    {
+      "archive": "ART-0004",
+      "site_copy": "ART-0077",
+      "same_sha256": true
+    },
+    {
+      "archive": "ART-0006",
+      "site_copy": "ART-0073",
+      "same_sha256": true
+    }
+  ],
+  "qualification": "NOT_PERFORMED"
+}

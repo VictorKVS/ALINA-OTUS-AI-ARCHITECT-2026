@@ -1,0 +1,44 @@
+flowchart LR
+  subgraph Z0[TB-01 Untrusted clients and documents]
+    U[Пользователь / агент]
+    DOC[Документ]
+  end
+  subgraph Z1[TB-02 Controlled services]
+    G[Gateway PEP]
+    P[Policy PDP]
+    Q[Quarantine and Parser]
+    I[Knowledge indexer]
+    R[Retrieval PEP]
+    W[Workflow]
+    V[Validator and output PEP]
+  end
+  subgraph Z2[TB-03 Restricted data and inference]
+    ACL[(ACL / version metadata)]
+    RAW[(Raw sources)]
+    GRAPH[(Graph / vector projections)]
+    LLM[Isolated local inference]
+  end
+  subgraph Z3[TB-04 Restricted audit]
+    A[(Reduced audit events and receipts)]
+  end
+  U -->|F01 identity and request| G
+  DOC -->|F02 upload via Gateway| G
+  G -->|F03 policy context| P
+  P -->|F04 authoritative access check| ACL
+  G -->|F05 admitted upload| Q
+  Q -->|F06 validated source| RAW
+  Q -->|F07 blocks and provenance| I
+  I -->|F08 derived versioned projections| GRAPH
+  I -->|F09 source lineage| ACL
+  G -->|F10 scoped query| R
+  R -->|F11 pre and post checks| P
+  R -->|F12 scoped search| GRAPH
+  R -->|F13 authorized evidence| W
+  W -->|F14 allowed context| LLM
+  LLM -->|F15 draft candidate| W
+  W --> V
+  V -->|F16 final gate| P
+  V -->|F17 allowed draft or safe refusal| U
+  G -->|F18 reduced events| A
+  P -->|F19 decision receipts| A
+  V -->|F20 outcome and correlation| A

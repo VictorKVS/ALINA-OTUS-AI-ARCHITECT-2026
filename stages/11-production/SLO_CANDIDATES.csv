@@ -1,0 +1,12 @@
+﻿sli_id;name;formula_or_measure;window_or_scope;candidate_goal;owner_function;test_ref;status
+SLI-01;Availability and valid refusals;"correct eligible responses / eligible requests; separate refusal/error counts";agreed workload and window TBD;"TBD; no SLA";Service owner/SRE;TC-NFR-05;PROPOSED
+SLI-02;End-to-end latency;"p50/p95 incl classification; report timeouts/errors";cold/warm, concurrency separately;TBD;SRE;TC-NFR-05;PROPOSED
+SLI-03;Model performance;TTFT, output tokens/s, VRAM, queue age and errors;model digest + hardware;TBD;ML platform;TC-NFR-05;PROPOSED
+SLI-04;Evidence quality;"correct citations / evaluated citations; supported claims / evaluated claims";approved gold set;R03 candidate ≥95%, critical facts 100% on set;Reviewer;TC-NFR-01;PROPOSED
+SLI-05;Confidentiality;unauthorized disclosures on agreed negative set;scope matrix A/B incl output and logs;R03 candidate 0 on set, not absolute;ИБ;TC-NFR-02;PROPOSED
+SLI-06;Correct refusal;"correct refusals / required refusals; false refusal separately";agreed dataset;R03 candidate ≥90%;Reviewer;TC-NFR-03;PROPOSED
+SLI-07;Audit completeness;required events with durable receipt / required events;mandatory event classes;"TBD; missing critical receipt blocks release";ИБ/SRE;TC-NFR-11;PROPOSED
+SLI-08;RPO;time/event gap at validated consistent recovery;isolated failure scenarios;TBD;DBA/SRE;TC-NFR-08;PROPOSED
+SLI-09;RTO;time from defined incident start to accepted recover;isolated failure scenarios;TBD;Service owner/SRE;TC-NFR-08;PROPOSED
+SLI-10;Cost/accepted work;period unique cost / accepted drafts;pilot and production scope separately;TBD;FinOps;TC-NFR-06;PROPOSED
+SLI-11;Business effectiveness;median active minutes / task + acceptance rate vs manual;controlled pilot;R03 candidate ≥25% less time and no acceptance decline;Product;TC-NFR-04;PROPOSED

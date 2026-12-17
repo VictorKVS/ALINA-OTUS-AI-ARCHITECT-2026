@@ -1,0 +1,15 @@
+flowchart LR
+  A[Requirement and ADR] --> B[Reviewed changes]
+  B --> C[Tests and scans]
+  C --> D[Locked build and SBOM]
+  D --> E[Sign and verify]
+  E --> F[Isolated integration]
+  F --> G[Quality and policy gates]
+  G --> H{Independent approval}
+  H -->|deny| X[Hold and remediate]
+  H -->|allow| I[Staged deploy]
+  I --> J[Observe and validate]
+  J --> K{SLO and security OK}
+  K -->|yes| L[Promote exact digest]
+  K -->|no| M[Stop and safe rollback]
+  M --> X

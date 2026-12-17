@@ -1,0 +1,10 @@
+﻿gap_id;area;target;exit_criterion;status;related_path
+QG-01;Full M1 retest;M1/M2;Isolated temporary project + compatible Python, services, fixtures, audited cleanup;NOT_RUN;M1_RETEST_GATE.json
+QG-02;Browser acceptance Studio;M1 demo;Browser on frozen launcher, desktop/mobile, UI actions, evidence;NOT_RUN;HTTP_SMOKE_REPORT.json
+QG-03;Model inference / retrieval quality;M2;Registered gold corpus, lexical/dense/hybrid/graph comparison and reviewer;NOT_RUN;../07-knowledge/KNOWLEDGE_EVALUATION.md
+QG-04;Access policy and egress;M2/M3;17 runtime security cases and explicit network isolation tests;NOT_RUN;SECURITY_QUALIFICATION_GAPS.csv
+QG-05;Load / scaling / failure;M4;Reproducible workload, quantiles, concurrency, restart/restore and cost;NOT_RUN;BENCHMARK_PROTOCOL.md
+QG-06;Build and supply chain;M4;Exact locked versions, model hashes, CI, SBOM, signed release, clean rebuild;NOT_RUN;../11-production/README.md
+QG-07;Human business validation;M2;Interview + controlled baseline and review of accepted drafts;NOT_RUN;../02-business/KPI_AND_EXPERIMENT.md
+QG-08;Mermaid and contract qualification;M2;"Render all views; meta-schema and runtime contract tests";NOT_RUN;../05-architecture/README.md
+QG-09;Rights and publication;Submission;Content review, privacy review, approved release and final teacher check;NOT_APPROVED;../../README.md

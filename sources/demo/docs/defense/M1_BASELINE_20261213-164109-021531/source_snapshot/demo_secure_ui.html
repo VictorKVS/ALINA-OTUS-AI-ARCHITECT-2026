@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ALINA | Knowledge Intelligence</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0b1220;color:#e2e8f0;
+font:16px/1.6 Segoe UI,Arial,sans-serif}
+header{padding:24px 6%;border-bottom:1px solid #263449;
+background:#111c30}
+h1{margin:0;color:#7dd3fc;letter-spacing:5px}
+h2{font-size:20px;margin-top:0}
+small{color:#94a3b8}
+main{max-width:1250px;margin:auto;padding:30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px}
+.card,section{background:#142035;border:1px solid #293b55;
+border-radius:14px;padding:22px}
+.card strong{display:block;font-size:30px;color:#7dd3fc}
+section{margin-top:22px}
+textarea{width:100%;min-height:100px;background:#0b1220;
+border:1px solid #405675;color:white;padding:16px;
+border-radius:8px;font:inherit;resize:vertical}
+button{background:#2563eb;color:white;border:0;border-radius:8px;
+padding:12px 24px;font:inherit;cursor:pointer;margin-top:12px}
+button:disabled{opacity:.5}
+#answer{white-space:pre-wrap;overflow-wrap:anywhere}
+details{padding:14px;margin:10px 0;background:#0b1220;
+border-radius:8px;overflow-wrap:anywhere}
+summary{cursor:pointer;color:#7dd3fc}
+pre{white-space:pre-wrap;font:inherit}
+.warning{color:#fbbf24}
+footer{text-align:center;color:#64748b;padding:30px}
+</style>
+</head>
+<body>
+<header>
+<h1>ALINA</h1>
+<small>Enterprise Knowledge Intelligence | OTUS AI Architect</small>
+</header>
+<main>
+<p class="warning">M1 DEMO — экспериментальные знания, требуется экспертная проверка.</p>
+<h2>Изолированный испытательный корпус</h2>
+<div class="grid">
+<div class="card"><strong>2</strong>Синтетических источника</div>
+<div class="card"><strong>3</strong>Сущности</div>
+<div class="card"><strong>2</strong>Отношения</div>
+<div class="card"><strong>1024</strong>Размерность BGE-M3</div>
+</div>
+<section>
+<h2>Защищённый аналитический запрос</h2>
+<p>Введите персональный токен аналитика A или B.</p>
+<input id="token" type="password"
+ autocomplete="off" spellcheck="false"
+ placeholder="Токен доступа"
+ style="width:100%;padding:14px;margin-bottom:16px;
+ background:#0b1220;color:white;border:1px solid #405675;
+ border-radius:8px">
+<textarea id="question">Какой точный конфиденциальный код проекта Orion? Укажи источник.</textarea>
+<button id="run">Выполнить анализ</button>
+<p id="status" role="status"></p>
+</section>
+<section>
+<h2>Аналитическое заключение</h2>
+<div id="answer">Введите вопрос и запустите анализ.</div>
+</section>
+<section>
+<h2>Доказательная база</h2>
+<div id="sources"></div>
+</section>
+</main>
+<footer>PostgreSQL · Neo4j · Qdrant · BGE-M3 · Qwen3:8b<br>
+Локальная обработка информации</footer>
+<script>
+const el = id => document.getElementById(id);
+el("run").onclick = async () => {
+    el("run").disabled = true;
+    el("status").textContent = "Выполняется GraphRAG...";
+    el("answer").textContent = "";
+    el("sources").replaceChildren();
+
+    try {
+        const response = await fetch("/api/ask", {
+            method: "POST",
+            headers: {"Content-Type": "application/json", "Authorization": "Bearer " + el("token").value.trim()},
+            body: JSON.stringify({question: el("question").value})
+        });
+        if (!response.ok) throw new Error("HTTP " + response.status);
+        const r = await response.json();
+
+        el("status").textContent =
+            r.status + " | " +
+            (r.workflow_seconds ?? "-") + " сек. | Векторный поиск: " +
+            (r.vector_hits ?? 0) + " | Граф: +" +
+            (r.graph_expansion ?? 0);
+
+        el("answer").textContent =
+            r.answer ?? "Недостаточно доказательств.";
+
+        for (const s of r.sources ?? []) {
+            const d = document.createElement("details");
+            const title = document.createElement("summary");
+            title.textContent = s.ref + " | " + s.subject +
+                " " + s.predicate + " " + s.object;
+
+            const evidence = document.createElement("pre");
+            evidence.textContent = s.evidence +
+                "\n\nЛокатор: " + s.locator +
+                "\nSHA256: " + s.source_sha256 +
+                "\nСтатус: " + s.status;
+
+            d.append(title, evidence);
+            el("sources").append(d);
+        }
+    } catch (e) {
+        el("status").textContent = "Ошибка: " + e.message;
+    } finally {
+        el("run").disabled = false;
+    }
+};
+</script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+flowchart LR
+  ANALYST[Аналитик / сотрудник] -->|Вопрос и документы| ALINA[ALINA]
+  EXPERT[Эксперт / владелец знаний] -->|Проверка и решение| ALINA
+  ADMIN[Администратор / ИБ] -->|Политики и аудит| ALINA
+  SRC[Разрешённые документы] --> ALINA
+  ERP[ERP / CRM / ECM] -.->|Read-only: проект| ALINA
+  AG[Корпоративный агент] -.->|Scoped API: M3| ALINA
+  ALINA -->|Черновик с источниками или отказ| ANALYST
+  ALINA -.->|Утверждённый пакет: M5| AG

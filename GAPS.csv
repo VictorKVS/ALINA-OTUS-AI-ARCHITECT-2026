@@ -1,0 +1,14 @@
+﻿origin;source;stages;state
+early;docs/requirements/PROJECT_CONCEPT.md;00,02,03;NOT_FOUND
+early;docs/requirements/SYSTEM_SCOPE.md;00,02,03,08,11;NOT_FOUND
+early;docs/requirements/RTM.md;03,13;NOT_FOUND
+early;docs/architecture/ARCHITECTURE.md;05,11;NOT_FOUND
+early;docs/architecture/adr/ADR_REGISTER.md;04;NOT_FOUND
+early;docs/economics/TCO_MODEL.md;12;NOT_FOUND
+early;docs/security/THREAT_MODEL.md;08;NOT_FOUND
+early;docs/testing/TEST_PLAN.md;10;NOT_FOUND
+early;docs/audit/DEFECT_REGISTER_001.csv;04,08,10,15;NOT_FOUND
+early;docs/audit/REUSE_INVENTORY_001.md;01,15;NOT_FOUND
+design;docs/architecture/ALINA_C4_L1_L2_FULL_MVP_v0.1.md;05,11;NOT_FOUND
+design;docs/architecture/ALINA_PROGRAM_BLOCKS_AND_BUILD_PLAN_v0.1.md;05,06,11;NOT_FOUND
+design;docs/architecture/FATHER_ALINA_L3_SEQUENCE_DFD_ER_DEPLOYMENT_v0.1.md;05,11;NOT_FOUND

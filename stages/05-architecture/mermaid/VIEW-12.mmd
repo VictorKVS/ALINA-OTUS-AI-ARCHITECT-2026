@@ -1,0 +1,36 @@
+flowchart TB
+  U[Authorized clients] --> I[Ingress / WAF / quotas]
+  subgraph CONTROL[Controlled services zone]
+    I --> API[API replicas]
+    API --> PDP[Policy replicas fail closed]
+    API --> Q[Bounded task queue]
+    Q --> W[Parser / Index / Agent workers]
+    W --> PDP
+    W --> V[Review / output gate]
+    V --> PDP
+  end
+  subgraph GPU[Isolated GPU zone]
+    S[Inference scheduler and GPU pool]
+  end
+  subgraph DATA[Restricted data zone]
+    DB[(HA SQL and ACL)]
+    KG[(Graph / vector projections)]
+    OBJ[(Source / version objects)]
+  end
+  subgraph AUDIT[Audit and recovery zone]
+    AU[(Restricted audit)]
+    B[(Backup and DR)]
+  end
+  subgraph FULL[M5 modules]
+    F[Profiles / Commission / Backtesting / Export]
+  end
+  W --> S
+  PDP --> DB
+  W --> KG
+  W --> OBJ
+  V --> DB
+  V --> AU
+  DB --> B
+  OBJ --> B
+  F --> PDP
+  F --> V

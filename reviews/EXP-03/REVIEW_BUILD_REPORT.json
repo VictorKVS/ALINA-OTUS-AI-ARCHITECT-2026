@@ -1,0 +1,16 @@
+{
+  "event": "EXP-03",
+  "parent": "EXP-01-02",
+  "status": "SYSTEM_REQUIREMENTS_DRAFT_REVIEW_REQUIRED",
+  "verified_parent_entries": 137,
+  "functional_requirements": 22,
+  "nonfunctional_requirements": 12,
+  "business_goals_mapped": 7,
+  "historical_cmp_br_mappings_verified": 22,
+  "candidate_test_cases": 34,
+  "checked_markdown_files": 14,
+  "functional_tests_run": false,
+  "benchmark_run": false,
+  "publication_approved": false,
+  "created_at": "2026-12-16T16:01:46.678831+03:00"
+}

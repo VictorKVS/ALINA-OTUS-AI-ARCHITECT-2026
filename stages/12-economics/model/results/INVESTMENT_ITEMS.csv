@@ -1,0 +1,46 @@
+﻿case;stage;item_id;class;title;qty;unit_rub;one_off_rub;basis;status
+LOW;M2;C01;CAPEX;Existing RTX3060 workstation reuse;1;0;0;"Existing equipment; incremental procurement zero; no market value estimate";BUDGET_ALLOWANCE_NOT_QUOTE
+LOW;M2;C02;CAPEX;Local SSD/backup media;2;12000;24000;"Separate working data and backup; validate retention";BUDGET_ALLOWANCE_NOT_QUOTE
+LOW;M2;C03;CAPEX;UPS and pilot network isolation;1;20000;20000;Pilot continuity, not HA;BUDGET_ALLOWANCE_NOT_QUOTE
+LOW;M2;X01;ONE_OFF_EXTERNAL;Independent sample quality/rights review allowance;1;50000;50000;External review distinct from internal QA/EXP hours;BUDGET_ALLOWANCE_NOT_QUOTE
+LOW;M3;C04;CAPEX;Separate test/validation worker allowance;1;180000;180000;Independent test resource, do not claim exact GPU;BUDGET_ALLOWANCE_NOT_QUOTE
+LOW;M3;C05;CAPEX;Capacity extension for dataset/review store;1;25000;25000;Budget allowance, workload size to confirm;BUDGET_ALLOWANCE_NOT_QUOTE
+LOW;M3;X02;ONE_OFF_EXTERNAL;Independent release procedure review allowance;1;80000;80000;Separate external reviewer;BUDGET_ALLOWANCE_NOT_QUOTE
+LOW;M4;C06;CAPEX;GPU serving hosts (budget placeholder, redundant);2;550000;1100000;"Same 2-unit budget in all cost cases; sufficiency/HA unproven";BUDGET_ALLOWANCE_NOT_QUOTE
+LOW;M4;C07;CAPEX;Data/application hosts (budget placeholder);3;230000;690000;Separate failure-domain design TBD, count not qualified;BUDGET_ALLOWANCE_NOT_QUOTE
+LOW;M4;C08;CAPEX;Isolated backup/storage appliance;1;250000;250000;Exclude prior M2/M3 media from new purchase;BUDGET_ALLOWANCE_NOT_QUOTE
+LOW;M4;C09;CAPEX;Switch/UPS/rack and perimeter integration equipment;1;200000;200000;"Procurement TBD; installation labor in WP";BUDGET_ALLOWANCE_NOT_QUOTE
+LOW;M4;X03;ONE_OFF_EXTERNAL;Independent security and operational assessment allowance;1;300000;300000;"Not statutory certification/attestation; scope TBD";BUDGET_ALLOWANCE_NOT_QUOTE
+LOW;M5;C10;CAPEX;Additional evaluation / domain worker allowance;1;180000;180000;Validate demand before spending;BUDGET_ALLOWANCE_NOT_QUOTE
+LOW;M5;C11;CAPEX;Additional export/archive storage;1;50000;50000;Increment only;BUDGET_ALLOWANCE_NOT_QUOTE
+LOW;M5;X04;ONE_OFF_EXTERNAL;Independent domain/export evaluation allowance;1;150000;150000;External experts beyond WP internal EXP;BUDGET_ALLOWANCE_NOT_QUOTE
+BASE;M2;C01;CAPEX;Existing RTX3060 workstation reuse;1;0;0;"Existing equipment; incremental procurement zero; no market value estimate";BUDGET_ALLOWANCE_NOT_QUOTE
+BASE;M2;C02;CAPEX;Local SSD/backup media;2;18000;36000;"Separate working data and backup; validate retention";BUDGET_ALLOWANCE_NOT_QUOTE
+BASE;M2;C03;CAPEX;UPS and pilot network isolation;1;35000;35000;Pilot continuity, not HA;BUDGET_ALLOWANCE_NOT_QUOTE
+BASE;M2;X01;ONE_OFF_EXTERNAL;Independent sample quality/rights review allowance;1;100000;100000;External review distinct from internal QA/EXP hours;BUDGET_ALLOWANCE_NOT_QUOTE
+BASE;M3;C04;CAPEX;Separate test/validation worker allowance;1;280000;280000;Independent test resource, do not claim exact GPU;BUDGET_ALLOWANCE_NOT_QUOTE
+BASE;M3;C05;CAPEX;Capacity extension for dataset/review store;1;50000;50000;Budget allowance, workload size to confirm;BUDGET_ALLOWANCE_NOT_QUOTE
+BASE;M3;X02;ONE_OFF_EXTERNAL;Independent release procedure review allowance;1;150000;150000;Separate external reviewer;BUDGET_ALLOWANCE_NOT_QUOTE
+BASE;M4;C06;CAPEX;GPU serving hosts (budget placeholder, redundant);2;900000;1800000;"Same 2-unit budget in all cost cases; sufficiency/HA unproven";BUDGET_ALLOWANCE_NOT_QUOTE
+BASE;M4;C07;CAPEX;Data/application hosts (budget placeholder);3;380000;1140000;Separate failure-domain design TBD, count not qualified;BUDGET_ALLOWANCE_NOT_QUOTE
+BASE;M4;C08;CAPEX;Isolated backup/storage appliance;1;450000;450000;Exclude prior M2/M3 media from new purchase;BUDGET_ALLOWANCE_NOT_QUOTE
+BASE;M4;C09;CAPEX;Switch/UPS/rack and perimeter integration equipment;1;350000;350000;"Procurement TBD; installation labor in WP";BUDGET_ALLOWANCE_NOT_QUOTE
+BASE;M4;X03;ONE_OFF_EXTERNAL;Independent security and operational assessment allowance;1;600000;600000;"Not statutory certification/attestation; scope TBD";BUDGET_ALLOWANCE_NOT_QUOTE
+BASE;M5;C10;CAPEX;Additional evaluation / domain worker allowance;1;350000;350000;Validate demand before spending;BUDGET_ALLOWANCE_NOT_QUOTE
+BASE;M5;C11;CAPEX;Additional export/archive storage;1;100000;100000;Increment only;BUDGET_ALLOWANCE_NOT_QUOTE
+BASE;M5;X04;ONE_OFF_EXTERNAL;Independent domain/export evaluation allowance;1;350000;350000;External experts beyond WP internal EXP;BUDGET_ALLOWANCE_NOT_QUOTE
+HIGH;M2;C01;CAPEX;Existing RTX3060 workstation reuse;1;0;0;"Existing equipment; incremental procurement zero; no market value estimate";BUDGET_ALLOWANCE_NOT_QUOTE
+HIGH;M2;C02;CAPEX;Local SSD/backup media;2;30000;60000;"Separate working data and backup; validate retention";BUDGET_ALLOWANCE_NOT_QUOTE
+HIGH;M2;C03;CAPEX;UPS and pilot network isolation;1;60000;60000;Pilot continuity, not HA;BUDGET_ALLOWANCE_NOT_QUOTE
+HIGH;M2;X01;ONE_OFF_EXTERNAL;Independent sample quality/rights review allowance;1;180000;180000;External review distinct from internal QA/EXP hours;BUDGET_ALLOWANCE_NOT_QUOTE
+HIGH;M3;C04;CAPEX;Separate test/validation worker allowance;1;420000;420000;Independent test resource, do not claim exact GPU;BUDGET_ALLOWANCE_NOT_QUOTE
+HIGH;M3;C05;CAPEX;Capacity extension for dataset/review store;1;90000;90000;Budget allowance, workload size to confirm;BUDGET_ALLOWANCE_NOT_QUOTE
+HIGH;M3;X02;ONE_OFF_EXTERNAL;Independent release procedure review allowance;1;280000;280000;Separate external reviewer;BUDGET_ALLOWANCE_NOT_QUOTE
+HIGH;M4;C06;CAPEX;GPU serving hosts (budget placeholder, redundant);2;1500000;3000000;"Same 2-unit budget in all cost cases; sufficiency/HA unproven";BUDGET_ALLOWANCE_NOT_QUOTE
+HIGH;M4;C07;CAPEX;Data/application hosts (budget placeholder);3;650000;1950000;Separate failure-domain design TBD, count not qualified;BUDGET_ALLOWANCE_NOT_QUOTE
+HIGH;M4;C08;CAPEX;Isolated backup/storage appliance;1;800000;800000;Exclude prior M2/M3 media from new purchase;BUDGET_ALLOWANCE_NOT_QUOTE
+HIGH;M4;C09;CAPEX;Switch/UPS/rack and perimeter integration equipment;1;650000;650000;"Procurement TBD; installation labor in WP";BUDGET_ALLOWANCE_NOT_QUOTE
+HIGH;M4;X03;ONE_OFF_EXTERNAL;Independent security and operational assessment allowance;1;1200000;1200000;"Not statutory certification/attestation; scope TBD";BUDGET_ALLOWANCE_NOT_QUOTE
+HIGH;M5;C10;CAPEX;Additional evaluation / domain worker allowance;1;650000;650000;Validate demand before spending;BUDGET_ALLOWANCE_NOT_QUOTE
+HIGH;M5;C11;CAPEX;Additional export/archive storage;1;220000;220000;Increment only;BUDGET_ALLOWANCE_NOT_QUOTE
+HIGH;M5;X04;ONE_OFF_EXTERNAL;Independent domain/export evaluation allowance;1;700000;700000;External experts beyond WP internal EXP;BUDGET_ALLOWANCE_NOT_QUOTE

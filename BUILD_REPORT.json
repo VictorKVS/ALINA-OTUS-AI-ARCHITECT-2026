@@ -1,0 +1,11 @@
+{
+  "event": "SUB-20261216-151934-028363",
+  "time": "2026-12-16T15:19:34.028363+03:00",
+  "status": "LOCAL_CANDIDATE_REVIEW_REQUIRED",
+  "copied_artifacts": 94,
+  "missing_positions": 13,
+  "checked_generated_markdown_files": 25,
+  "source_content_reviewed": false,
+  "functional_tests_run": false,
+  "publication_approved": false
+}

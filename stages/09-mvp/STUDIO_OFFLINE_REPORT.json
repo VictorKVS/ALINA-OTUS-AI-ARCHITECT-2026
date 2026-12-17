@@ -1,0 +1,115 @@
+{
+  "scope": "FROZEN_STUDIO_V04_DETERMINISTIC_TESTS_NOT_M1_E2E",
+  "status": "PASS",
+  "passed": 26,
+  "total": 26,
+  "actual_model_inference": false,
+  "training_run": false,
+  "tests": [
+    {
+      "id": "ST-01 ALL_CATEGORIES",
+      "status": "PASS"
+    },
+    {
+      "id": "ST-02 UTF8_OFFSETS",
+      "status": "PASS"
+    },
+    {
+      "id": "ST-03 FABRICATED_QUOTE_DENIED",
+      "status": "PASS"
+    },
+    {
+      "id": "ST-04 UNANCHORED_ENTITY_DENIED",
+      "status": "PASS"
+    },
+    {
+      "id": "ST-05 REVERSED_STEPS_DENIED",
+      "status": "PASS"
+    },
+    {
+      "id": "ST-06 NO_AUTO_APPROVAL",
+      "status": "PASS"
+    },
+    {
+      "id": "ST-07 EMPTY_ABSTAINS",
+      "status": "PASS"
+    },
+    {
+      "id": "ST-08 SOURCE_HASH",
+      "status": "PASS"
+    },
+    {
+      "id": "ST-09 EXPLICIT_NUMBERED_SOURCE",
+      "status": "PASS"
+    },
+    {
+      "id": "ST-10 NO_UNLABELLED_INFERENCE",
+      "status": "PASS"
+    },
+    {
+      "id": "ST-11 NUMBER_GAP_DENIED",
+      "status": "PASS"
+    },
+    {
+      "id": "ST-12 REJECTION_PRESERVED",
+      "status": "PASS"
+    },
+    {
+      "id": "TR-01 CORRELATION",
+      "status": "PASS"
+    },
+    {
+      "id": "TR-02 EVENT_ORDER",
+      "status": "PASS"
+    },
+    {
+      "id": "TR-03 LOCAL_LOG",
+      "status": "PASS"
+    },
+    {
+      "id": "TR-04 MINIMAL_SCHEMA",
+      "status": "PASS"
+    },
+    {
+      "id": "TR-05 NO_UNKNOWN_TRACE",
+      "status": "PASS"
+    },
+    {
+      "id": "TR-06 BOUNDED_EVENTS",
+      "status": "PASS"
+    },
+    {
+      "id": "ML-01 DEFAULT_OPTIONS",
+      "status": "PASS"
+    },
+    {
+      "id": "ML-02 INVALID_OPTIONS_DENIED",
+      "status": "PASS"
+    },
+    {
+      "id": "ML-03 REVIEWED_DATASET",
+      "status": "PASS"
+    },
+    {
+      "id": "ML-04 REVIEW_REQUIRED",
+      "status": "PASS"
+    },
+    {
+      "id": "ML-05 FABRICATED_LABEL_DENIED",
+      "status": "PASS"
+    },
+    {
+      "id": "ML-06 LOCAL_REGISTRY_ONLY",
+      "status": "PASS"
+    },
+    {
+      "id": "ML-07 COMPLETION_CAPABILITY",
+      "status": "PASS"
+    },
+    {
+      "id": "ML-08 REMOTE_DENIED",
+      "status": "PASS"
+    }
+  ],
+  "exit_code": 0
+}

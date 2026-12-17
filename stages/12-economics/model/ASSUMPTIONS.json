@@ -1,0 +1,814 @@
+{
+  "schema": "ALINA_COST_MODEL_V0.1",
+  "as_of": "2026-12-16",
+  "currency": "RUB",
+  "status": "PLANNING_ESTIMATE_REVIEW_REQUIRED",
+  "productive_hours_person_month": 120,
+  "roles": {
+    "ARC": {
+      "name": "Архитектор",
+      "loaded_hour_rub_base": 4300,
+      "context_source_id": "RES-COST-01",
+      "status": "PLANNING_ASSUMPTION"
+    },
+    "BE": {
+      "name": "Backend / integration",
+      "loaded_hour_rub_base": 2600,
+      "context_source_id": "RES-COST-01",
+      "status": "PLANNING_ASSUMPTION"
+    },
+    "DE": {
+      "name": "Data engineer / DBA",
+      "loaded_hour_rub_base": 2800,
+      "context_source_id": "RES-COST-01",
+      "status": "PLANNING_ASSUMPTION"
+    },
+    "ML": {
+      "name": "ML/RAG/LLMOps engineer",
+      "loaded_hour_rub_base": 3000,
+      "context_source_id": "RES-COST-01",
+      "status": "PLANNING_ASSUMPTION"
+    },
+    "SEC": {
+      "name": "ИБ / DevSecOps",
+      "loaded_hour_rub_base": 2900,
+      "context_source_id": "RES-COST-01",
+      "status": "PLANNING_ASSUMPTION"
+    },
+    "QA": {
+      "name": "QA / performance",
+      "loaded_hour_rub_base": 1900,
+      "context_source_id": "RES-COST-02",
+      "status": "PLANNING_ASSUMPTION"
+    },
+    "SRE": {
+      "name": "SRE / platform",
+      "loaded_hour_rub_base": 2800,
+      "context_source_id": "ASSUMPTION",
+      "status": "PLANNING_ASSUMPTION"
+    },
+    "PM": {
+      "name": "Product / business analyst",
+      "loaded_hour_rub_base": 2200,
+      "context_source_id": "RES-COST-01",
+      "status": "PLANNING_ASSUMPTION"
+    },
+    "EXP": {
+      "name": "Предметный эксперт / reviewer",
+      "loaded_hour_rub_base": 2400,
+      "context_source_id": "ASSUMPTION",
+      "status": "PLANNING_ASSUMPTION"
+    }
+  },
+  "cost_cases": [
+    {
+      "name": "LOW",
+      "effort_factor": 0.8,
+      "rate_factor": 0.85,
+      "reserve_fraction": 0.1,
+      "energy_rub_kwh": 8,
+      "power_factor": 0.85
+    },
+    {
+      "name": "BASE",
+      "effort_factor": 1.0,
+      "rate_factor": 1.0,
+      "reserve_fraction": 0.15,
+      "energy_rub_kwh": 12,
+      "power_factor": 1.0
+    },
+    {
+      "name": "HIGH",
+      "effort_factor": 1.35,
+      "rate_factor": 1.2,
+      "reserve_fraction": 0.25,
+      "energy_rub_kwh": 18,
+      "power_factor": 1.25
+    }
+  ],
+  "work_packages": [
+    {
+      "wp_id": "WP-M2-01",
+      "stage": "M2",
+      "title": "Изолированный стенд и совместимый M1 retest",
+      "hours_base": {
+        "ARC": 24,
+        "BE": 48,
+        "DE": 36,
+        "SEC": 24,
+        "QA": 64,
+        "SRE": 40
+      },
+      "source_r11_predecessors": "",
+      "exit_evidence": "Отдельные DB namespaces, замороженный runner/diff, полный E2E + cleanup; render/contract проверки",
+      "source_r11_cost_scope": "интеграция; QA; test infra"
+    },
+    {
+      "wp_id": "WP-M2-02",
+      "stage": "M2",
+      "title": "Реестр документов, ingestion, OCR и карантин",
+      "hours_base": {
+        "ARC": 20,
+        "BE": 48,
+        "DE": 160,
+        "ML": 32,
+        "SEC": 24,
+        "QA": 88,
+        "EXP": 24
+      },
+      "source_r11_predecessors": "WP-M2-01",
+      "exit_evidence": "Версии, locator, hash, PDF/TXT/MD и согласованные OCR-профили; отказ corrupted input",
+      "source_r11_cost_scope": "ETL; OCR; data curation"
+    },
+    {
+      "wp_id": "WP-M2-03",
+      "stage": "M2",
+      "title": "Авторитетное хранение, индексы и retrieval",
+      "hours_base": {
+        "ARC": 36,
+        "BE": 56,
+        "DE": 160,
+        "ML": 144,
+        "SEC": 40,
+        "QA": 80
+      },
+      "source_r11_predecessors": "WP-M2-01,WP-M2-02",
+      "exit_evidence": "Scoped vector baseline vs hybrid/graph; provenance, rebuild, gold retrieval metrics",
+      "source_r11_cost_scope": "storage; index; embedding; RAG"
+    },
+    {
+      "wp_id": "WP-M2-04",
+      "stage": "M2",
+      "title": "API, bounded workflow и evidence validation",
+      "hours_base": {
+        "ARC": 32,
+        "BE": 176,
+        "ML": 144,
+        "SEC": 32,
+        "QA": 96,
+        "EXP": 40
+      },
+      "source_r11_predecessors": "WP-M2-01,WP-M2-03",
+      "exit_evidence": "Закрытый API, draft/refusal, лимит и качественная проверка на golden cases",
+      "source_r11_cost_scope": "backend; model integration; QA"
+    },
+    {
+      "wp_id": "WP-M2-05",
+      "stage": "M2",
+      "title": "ACL, PEP/PDP, egress и negative test baseline",
+      "hours_base": {
+        "ARC": 32,
+        "BE": 80,
+        "DE": 48,
+        "SEC": 176,
+        "QA": 112,
+        "SRE": 40
+      },
+      "source_r11_predecessors": "WP-M2-01,WP-M2-02,WP-M2-03,WP-M2-04",
+      "exit_evidence": "A/B leakage matrix, output check, policy outage, egress, access isolation; zero leakage on set",
+      "source_r11_cost_scope": "policy; security tests; local isolation"
+    },
+    {
+      "wp_id": "WP-M2-06",
+      "stage": "M2",
+      "title": "Пилот бизнес-эффекта и RAG quality",
+      "hours_base": {
+        "ARC": 16,
+        "ML": 64,
+        "QA": 56,
+        "PM": 96,
+        "EXP": 96
+      },
+      "source_r11_predecessors": "WP-M2-04,WP-M2-05",
+      "exit_evidence": "Интервью и согласованный gold set; измерения vs ручной baseline; решение GO/HOLD",
+      "source_r11_cost_scope": "разметка; эксперт; пилот"
+    },
+    {
+      "wp_id": "WP-M3-01",
+      "stage": "M3",
+      "title": "Версии prompt/RAG и Knowledge/Model release",
+      "hours_base": {
+        "ARC": 40,
+        "BE": 72,
+        "DE": 48,
+        "ML": 176,
+        "SEC": 48,
+        "QA": 96,
+        "EXP": 48
+      },
+      "source_r11_predecessors": "WP-M2-06",
+      "exit_evidence": "Версии prompt/index/model, независимый eval, train eligibility, candidate→review→approval",
+      "source_r11_cost_scope": "LLMOps; registry; eval"
+    },
+    {
+      "wp_id": "WP-M3-02",
+      "stage": "M3",
+      "title": "Жизненный цикл знаний, reviewer и отзыв",
+      "hours_base": {
+        "ARC": 40,
+        "BE": 184,
+        "DE": 64,
+        "SEC": 88,
+        "QA": 120,
+        "EXP": 56
+      },
+      "source_r11_predecessors": "WP-M3-01",
+      "exit_evidence": "Maker-checker, exact digest, current epoch, crash/race и revoke test",
+      "source_r11_cost_scope": "workflow; transactional lifecycle; review"
+    },
+    {
+      "wp_id": "WP-M3-03",
+      "stage": "M3",
+      "title": "Конфигурации агента, scoped knowledge API и tools",
+      "hours_base": {
+        "ARC": 40,
+        "BE": 192,
+        "ML": 88,
+        "SEC": 88,
+        "QA": 112,
+        "SRE": 32
+      },
+      "source_r11_predecessors": "WP-M3-01,WP-M3-02",
+      "exit_evidence": "Pinned config, tool allowlist, idempotency, approval, blocked revoked version",
+      "source_r11_cost_scope": "agent API; tools; QA"
+    },
+    {
+      "wp_id": "WP-M4-01",
+      "stage": "M4",
+      "title": "Observability, аудит и эксплуатационные SLO",
+      "hours_base": {
+        "ARC": 32,
+        "BE": 72,
+        "DE": 32,
+        "SEC": 64,
+        "QA": 80,
+        "SRE": 176
+      },
+      "source_r11_predecessors": "WP-M3-03",
+      "exit_evidence": "Correlated safe events, durable receipts, monitoring/alerts, tamper detection",
+      "source_r11_cost_scope": "telemetry; SIEM; audit"
+    },
+    {
+      "wp_id": "WP-M4-02",
+      "stage": "M4",
+      "title": "Sizing, нагрузка и inference serving",
+      "hours_base": {
+        "ARC": 40,
+        "BE": 64,
+        "DE": 64,
+        "ML": 208,
+        "SEC": 32,
+        "QA": 160,
+        "SRE": 128
+      },
+      "source_r11_predecessors": "WP-M4-01",
+      "exit_evidence": "p50/p95/TTFT/throughput/VRAM, quotas, queue/backpressure, cost/accepted answer",
+      "source_r11_cost_scope": "GPU; benchmark; capacity"
+    },
+    {
+      "wp_id": "WP-M4-03",
+      "stage": "M4",
+      "title": "HA/DR и согласованное восстановление данных",
+      "hours_base": {
+        "ARC": 48,
+        "DE": 144,
+        "SEC": 64,
+        "QA": 128,
+        "SRE": 256
+      },
+      "source_r11_predecessors": "WP-M4-01",
+      "exit_evidence": "Backup/restore on disposable replica; RPO/RTO measured; fail-closed and rebuild",
+      "source_r11_cost_scope": "replicas; backup; recovery drills"
+    },
+    {
+      "wp_id": "WP-M4-04",
+      "stage": "M4",
+      "title": "Поставочная цепочка, IaC и gated CI/CD",
+      "hours_base": {
+        "ARC": 32,
+        "BE": 72,
+        "ML": 40,
+        "SEC": 144,
+        "QA": 96,
+        "SRE": 240
+      },
+      "source_r11_predecessors": "WP-M4-01",
+      "exit_evidence": "Pin digest, signed manifest/provenance, dependency/licence/scans, clean rebuild",
+      "source_r11_cost_scope": "CI runner; registry; SBOM; IaC"
+    },
+    {
+      "wp_id": "WP-M4-05",
+      "stage": "M4",
+      "title": "Production rollout, runbooks и FinOps",
+      "hours_base": {
+        "ARC": 56,
+        "BE": 48,
+        "SEC": 80,
+        "QA": 104,
+        "SRE": 224,
+        "PM": 96,
+        "EXP": 40
+      },
+      "source_r11_predecessors": "WP-M4-02,WP-M4-03,WP-M4-04",
+      "exit_evidence": "SLO/OLA approved, operator drills, incident/release rollback, acceptance + signed risk decision",
+      "source_r11_cost_scope": "support; эксплуатация; onboarding; FinOps"
+    },
+    {
+      "wp_id": "WP-M5-01",
+      "stage": "M5",
+      "title": "Профессиональные профили",
+      "hours_base": {
+        "ARC": 36,
+        "BE": 112,
+        "DE": 72,
+        "ML": 128,
+        "QA": 80,
+        "PM": 72,
+        "EXP": 160
+      },
+      "source_r11_predecessors": "WP-M4-05",
+      "exit_evidence": "Верифицируемые компетенции и пробелы, independent domain review",
+      "source_r11_cost_scope": "эксперты; profile data"
+    },
+    {
+      "wp_id": "WP-M5-02",
+      "stage": "M5",
+      "title": "Экспертная комиссия и разногласия",
+      "hours_base": {
+        "ARC": 32,
+        "BE": 160,
+        "DE": 48,
+        "SEC": 56,
+        "QA": 104,
+        "PM": 56,
+        "EXP": 176
+      },
+      "source_r11_predecessors": "WP-M5-01",
+      "exit_evidence": "Независимые мнения, evidence, dissent/decision records",
+      "source_r11_cost_scope": "review workflows; эксперты"
+    },
+    {
+      "wp_id": "WP-M5-03",
+      "stage": "M5",
+      "title": "Прогноз и leakage-free backtesting",
+      "hours_base": {
+        "ARC": 40,
+        "DE": 144,
+        "ML": 240,
+        "SEC": 32,
+        "QA": 112,
+        "PM": 40,
+        "EXP": 176
+      },
+      "source_r11_predecessors": "WP-M4-05",
+      "exit_evidence": "Temporal split, as-of knowledge, baseline forecast, recorded hypotheses & metrics",
+      "source_r11_cost_scope": "research; datasets; compute"
+    },
+    {
+      "wp_id": "WP-M5-04",
+      "stage": "M5",
+      "title": "Контролируемый экспорт FULL и квалификация",
+      "hours_base": {
+        "ARC": 48,
+        "BE": 168,
+        "DE": 64,
+        "ML": 48,
+        "SEC": 152,
+        "QA": 176,
+        "SRE": 80,
+        "PM": 72,
+        "EXP": 128
+      },
+      "source_r11_predecessors": "WP-M5-01,WP-M5-02,WP-M5-03",
+      "exit_evidence": "Per-member scope/version/review, redaction/export receipt, independent qualification",
+      "source_r11_cost_scope": "export; legal rights review; full QA"
+    }
+  ],
+  "investment_items": [
+    {
+      "id": "C01",
+      "stage": "M2",
+      "class": "CAPEX",
+      "title": "Existing RTX3060 workstation reuse",
+      "qty": 1,
+      "unit_rub_cases": [
+        0,
+        0,
+        0
+      ],
+      "basis": "Existing equipment; incremental procurement zero; no market value estimate",
+      "source_id": "USER_CONTEXT"
+    },
+    {
+      "id": "C02",
+      "stage": "M2",
+      "class": "CAPEX",
+      "title": "Local SSD/backup media",
+      "qty": 2,
+      "unit_rub_cases": [
+        12000,
+        18000,
+        30000
+      ],
+      "basis": "Separate working data and backup; validate retention",
+      "source_id": "ASSUMPTION"
+    },
+    {
+      "id": "C03",
+      "stage": "M2",
+      "class": "CAPEX",
+      "title": "UPS and pilot network isolation",
+      "qty": 1,
+      "unit_rub_cases": [
+        20000,
+        35000,
+        60000
+      ],
+      "basis": "Pilot continuity, not HA",
+      "source_id": "ASSUMPTION"
+    },
+    {
+      "id": "C04",
+      "stage": "M3",
+      "class": "CAPEX",
+      "title": "Separate test/validation worker allowance",
+      "qty": 1,
+      "unit_rub_cases": [
+        180000,
+        280000,
+        420000
+      ],
+      "basis": "Independent test resource, do not claim exact GPU",
+      "source_id": "ASSUMPTION"
+    },
+    {
+      "id": "C05",
+      "stage": "M3",
+      "class": "CAPEX",
+      "title": "Capacity extension for dataset/review store",
+      "qty": 1,
+      "unit_rub_cases": [
+        25000,
+        50000,
+        90000
+      ],
+      "basis": "Budget allowance, workload size to confirm",
+      "source_id": "ASSUMPTION"
+    },
+    {
+      "id": "C06",
+      "stage": "M4",
+      "class": "CAPEX",
+      "title": "GPU serving hosts (budget placeholder, redundant)",
+      "qty": 2,
+      "unit_rub_cases": [
+        550000,
+        900000,
+        1500000
+      ],
+      "basis": "Same 2-unit budget in all cost cases; sufficiency/HA unproven",
+      "source_id": "ASSUMPTION"
+    },
+    {
+      "id": "C07",
+      "stage": "M4",
+      "class": "CAPEX",
+      "title": "Data/application hosts (budget placeholder)",
+      "qty": 3,
+      "unit_rub_cases": [
+        230000,
+        380000,
+        650000
+      ],
+      "basis": "Separate failure-domain design TBD, count not qualified",
+      "source_id": "ASSUMPTION"
+    },
+    {
+      "id": "C08",
+      "stage": "M4",
+      "class": "CAPEX",
+      "title": "Isolated backup/storage appliance",
+      "qty": 1,
+      "unit_rub_cases": [
+        250000,
+        450000,
+        800000
+      ],
+      "basis": "Exclude prior M2/M3 media from new purchase",
+      "source_id": "ASSUMPTION"
+    },
+    {
+      "id": "C09",
+      "stage": "M4",
+      "class": "CAPEX",
+      "title": "Switch/UPS/rack and perimeter integration equipment",
+      "qty": 1,
+      "unit_rub_cases": [
+        200000,
+        350000,
+        650000
+      ],
+      "basis": "Procurement TBD; installation labor in WP",
+      "source_id": "ASSUMPTION"
+    },
+    {
+      "id": "C10",
+      "stage": "M5",
+      "class": "CAPEX",
+      "title": "Additional evaluation / domain worker allowance",
+      "qty": 1,
+      "unit_rub_cases": [
+        180000,
+        350000,
+        650000
+      ],
+      "basis": "Validate demand before spending",
+      "source_id": "ASSUMPTION"
+    },
+    {
+      "id": "C11",
+      "stage": "M5",
+      "class": "CAPEX",
+      "title": "Additional export/archive storage",
+      "qty": 1,
+      "unit_rub_cases": [
+        50000,
+        100000,
+        220000
+      ],
+      "basis": "Increment only",
+      "source_id": "ASSUMPTION"
+    },
+    {
+      "id": "X01",
+      "stage": "M2",
+      "class": "ONE_OFF_EXTERNAL",
+      "title": "Independent sample quality/rights review allowance",
+      "qty": 1,
+      "unit_rub_cases": [
+        50000,
+        100000,
+        180000
+      ],
+      "basis": "External review distinct from internal QA/EXP hours",
+      "source_id": "ASSUMPTION"
+    },
+    {
+      "id": "X02",
+      "stage": "M3",
+      "class": "ONE_OFF_EXTERNAL",
+      "title": "Independent release procedure review allowance",
+      "qty": 1,
+      "unit_rub_cases": [
+        80000,
+        150000,
+        280000
+      ],
+      "basis": "Separate external reviewer",
+      "source_id": "ASSUMPTION"
+    },
+    {
+      "id": "X03",
+      "stage": "M4",
+      "class": "ONE_OFF_EXTERNAL",
+      "title": "Independent security and operational assessment allowance",
+      "qty": 1,
+      "unit_rub_cases": [
+        300000,
+        600000,
+        1200000
+      ],
+      "basis": "Not statutory certification/attestation; scope TBD",
+      "source_id": "ASSUMPTION"
+    },
+    {
+      "id": "X04",
+      "stage": "M5",
+      "class": "ONE_OFF_EXTERNAL",
+      "title": "Independent domain/export evaluation allowance",
+      "qty": 1,
+      "unit_rub_cases": [
+        150000,
+        350000,
+        700000
+      ],
+      "basis": "External experts beyond WP internal EXP",
+      "source_id": "ASSUMPTION"
+    }
+  ],
+  "parallel_productive_fte": {
+    "M2": 3,
+    "M3": 3,
+    "M4": 4,
+    "M5": 4
+  },
+  "build_env_rub_month_cases": {
+    "M2": [
+      12000,
+      25000,
+      45000
+    ],
+    "M3": [
+      20000,
+      40000,
+      70000
+    ],
+    "M4": [
+      40000,
+      80000,
+      150000
+    ],
+    "M5": [
+      30000,
+      60000,
+      110000
+    ]
+  },
+  "ops_hours_endpoint": {
+    "M2": {
+      "SRE": 16,
+      "BE": 12,
+      "SEC": 8,
+      "DE": 8,
+      "ML": 8,
+      "QA": 8,
+      "EXP": 12,
+      "PM": 8
+    },
+    "M3": {
+      "SRE": 24,
+      "BE": 20,
+      "SEC": 16,
+      "DE": 16,
+      "ML": 24,
+      "QA": 16,
+      "EXP": 20,
+      "PM": 12
+    },
+    "M4": {
+      "SRE": 100,
+      "BE": 40,
+      "SEC": 40,
+      "DE": 32,
+      "ML": 48,
+      "QA": 32,
+      "EXP": 36,
+      "PM": 16
+    },
+    "M5": {
+      "SRE": 120,
+      "BE": 52,
+      "SEC": 52,
+      "DE": 40,
+      "ML": 64,
+      "QA": 48,
+      "EXP": 96,
+      "PM": 24
+    }
+  },
+  "nonlabor_month_endpoint": {
+    "M2": {
+      "backup_media_retention": [
+        1000,
+        2500,
+        5000
+      ],
+      "local_connectivity_increment": [
+        1000,
+        2500,
+        5000
+      ],
+      "support_license_allowance": [
+        0,
+        3000,
+        10000
+      ]
+    },
+    "M3": {
+      "backup_media_retention": [
+        2500,
+        5000,
+        10000
+      ],
+      "local_connectivity_increment": [
+        2000,
+        4000,
+        8000
+      ],
+      "support_license_allowance": [
+        0,
+        10000,
+        30000
+      ]
+    },
+    "M4": {
+      "backup_media_retention": [
+        10000,
+        20000,
+        45000
+      ],
+      "local_connectivity_increment": [
+        8000,
+        20000,
+        45000
+      ],
+      "support_license_allowance": [
+        15000,
+        40000,
+        120000
+      ],
+      "facility_maintenance_excluding_power": [
+        20000,
+        45000,
+        90000
+      ]
+    },
+    "M5": {
+      "backup_media_retention": [
+        14000,
+        30000,
+        60000
+      ],
+      "local_connectivity_increment": [
+        10000,
+        25000,
+        55000
+      ],
+      "support_license_allowance": [
+        20000,
+        60000,
+        150000
+      ],
+      "facility_maintenance_excluding_power": [
+        25000,
+        60000,
+        120000
+      ]
+    }
+  },
+  "power_endpoint": {
+    "M2": [
+      0.35,
+      160,
+      1.1
+    ],
+    "M3": [
+      0.7,
+      320,
+      1.15
+    ],
+    "M4": [
+      2.2,
+      720,
+      1.35
+    ],
+    "M5": [
+      2.6,
+      720,
+      1.35
+    ]
+  },
+  "benefit_scenarios": [
+    {
+      "scenario": "PILOT",
+      "requests_per_day": 80,
+      "requests_per_task": 4,
+      "workdays": 20,
+      "acceptance_rate": 0.65,
+      "saved_hours_per_accepted_task": 0.35,
+      "realized_fraction": 0.5,
+      "analyst_loaded_rub_hour": 1400
+    },
+    {
+      "scenario": "DEPARTMENT",
+      "requests_per_day": 400,
+      "requests_per_task": 4,
+      "workdays": 20,
+      "acceptance_rate": 0.75,
+      "saved_hours_per_accepted_task": 0.6,
+      "realized_fraction": 0.65,
+      "analyst_loaded_rub_hour": 1800
+    },
+    {
+      "scenario": "ENTERPRISE_ILLUSTRATIVE",
+      "requests_per_day": 2000,
+      "requests_per_task": 5,
+      "workdays": 20,
+      "acceptance_rate": 0.8,
+      "saved_hours_per_accepted_task": 0.8,
+      "realized_fraction": 0.75,
+      "analyst_loaded_rub_hour": 2200
+    }
+  ],
+  "cloud_gpu_hour_reference_rub": 82.76,
+  "clarifications": {
+    "M1": "sunk historical effort and purchase not estimated; included existing equipment at zero incremental CAPEX",
+    "M2_M5": "incremental WPs; stage investment cumulative, OPEX endpoint not cumulative",
+    "tax": "loaded planning cost, no individual payroll or VAT/tax calculation; procurement quotes/tax treatment TBD",
+    "capacity": "all staffing and hardware assumptions require bench and quotes",
+    "risk": "reserve applies to labor+capex+external+build env as budget contingency; not a statistical confidence interval",
+    "opex": "no capex amortization in cash-style TCO; replacement/depreciation, discounting and inflation excluded",
+    "timeline": "build environment charged lower-bound duration; not calendar commitment or actual historical spending",
+    "benefit": "gross productivity valuation only, not revenue or booked cash savings unless realized; no actual ROI"
+  }
+}

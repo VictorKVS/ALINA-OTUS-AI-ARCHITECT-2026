@@ -1,0 +1,4 @@
+﻿artifact_id;path;symbol_context;line;route_literal;status
+ART-0030;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_secure_http.py;build_server.Handler.do_POST;66;/api/ask;STATIC_LITERAL_NOT_VERIFIED_ENDPOINT
+ART-0032;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_secure_web.py;website.WebHandler.do_GET;45;/api/health;STATIC_LITERAL_NOT_VERIFIED_ENDPOINT
+ART-0032;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_secure_web.py;website.WebHandler.do_GET;52;/;STATIC_LITERAL_NOT_VERIFIED_ENDPOINT

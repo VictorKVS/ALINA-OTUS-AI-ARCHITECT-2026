@@ -1,0 +1,10 @@
+﻿suite;status;passed;total;scope;source_path;sha256;current_qualification
+M1_HISTORICAL;PASS;14;14;"Archived synthetic sequential E2E, real local models/HTTP; not rerun in R10";sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/evidence/m1_final_report.json;003d7875079bd106fd246d8a90ade663ed83650bc13392a90b7dcfd3eb52cbe8;NOT_PERFORMED
+CMP04_HISTORICAL;PASS;15;15;"Archived document processing, OCR and candidate extraction; separate suite";sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/evidence/cmp04_m1_report.json;aeb75cdf912eb03716cc0b1a9eeb0eab831f72b817877bae7035d668efebeb00;NOT_PERFORMED
+CMP13_HISTORICAL;PASS;65;65;"Archived HTTP retest; distinct scope";sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/evidence/cmp13_http_retest_report.json;1e8de1dec3b37f4589210d89a934c4b81980d0298d1951cf794b1580857189f4;NOT_PERFORMED
+STUDIO_HISTORICAL;PASS;25;25;"Frozen Studio acceptance report; actual archive status, not current browser test";sources/demo/releases/ALINA_STUDIO_V04_20261213-214327-395211/evidence/studio_v04_acceptance_report.json;4ec5d0688ccf1e95d97b4369a769a62ff9dd6a089e1d4a02952fe0c15c0e5ee8;NOT_PERFORMED
+STUDIO_R09;PASS;26;26;R09 deterministic frozen Studio functions, no inference;stages/09-mvp/STUDIO_OFFLINE_REPORT.json;7b6e0db7073f7eadc413a005663fe877933f43a39a56a3ed08f366aab0cdf581;NOT_STATED
+DATA_REFERENCE_R07;NOT_STATED;15;15;Synthetic independent reference only;stages/07-knowledge/reference/REFERENCE_CHECK_REPORT.json;7135de46646872323d33927aef30f547eb1d67dea03f085ceb687ffb011c240f;NOT_STATED
+SECURITY_REFERENCE_R08;NOT_STATED;13;13;Synthetic independent reference only;stages/08-security/reference/SECURITY_REFERENCE_REPORT.json;44bc3786713c9d0aae873707042bb895b61b6df0fad51c1fba025a5ac5b57408;NOT_STATED
+HTTP_R10;PASS;38;38;Loopback smoke, no browser;stages/10-evaluation/HTTP_SMOKE_REPORT.json;3f9e93b63fb157000f0470738e722e8ae13fe351c715eeee0e2af1ec788d6ecf;NOT_FULL_ACCEPTANCE
+STUDIO_REPEAT_R10;PASS;26;26;Deterministic functions, no inference;stages/10-evaluation/HTTP_SMOKE_REPORT.json;3f9e93b63fb157000f0470738e722e8ae13fe351c715eeee0e2af1ec788d6ecf;NOT_FULL_ACCEPTANCE

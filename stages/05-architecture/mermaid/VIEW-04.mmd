@@ -1,0 +1,49 @@
+flowchart TB
+  subgraph A[Admission and access]
+    C01[CMP-01 Gateway] --> C02[CMP-02 Policy]
+  end
+  subgraph B[Ingestion and knowledge]
+    C03[CMP-03 Source Registry] --> C04[CMP-04 Parser]
+    C04 --> C05[CMP-05 Evidence]
+    C05 --> C06[CMP-06 Graph]
+    C05 --> C07[CMP-07 Index]
+  end
+  subgraph C[Retrieval and agent]
+    C08[CMP-08 Retrieval Plan] --> C09[CMP-09 Retriever]
+    C09 --> C10[CMP-10 Workflow]
+  end
+  subgraph D[Design and release M3]
+    C11[CMP-11 Prompt Design]
+    C12[CMP-12 RAG Design]
+    C13[CMP-13 Validator] --> C14[CMP-14 KB Lifecycle]
+    C14 --> C15[CMP-15 Agent Config]
+    C11 --> C15
+    C12 --> C15
+    C15 --> C16[CMP-16 Knowledge API]
+  end
+  subgraph E[Cross-cutting]
+    C17[CMP-17 Audit]
+    C18[CMP-18 Provenance]
+  end
+  subgraph F[FULL M5]
+    C19[CMP-19 Profile Factory]
+    C20[CMP-20 Expert Commission]
+    C21[CMP-21 Backtesting]
+    C22[CMP-22 Export]
+  end
+  C01 --> C03
+  C01 --> C08
+  C06 --> C09
+  C07 --> C09
+  C09 --> C02
+  C10 --> C13
+  C13 --> C02
+  C16 --> C02
+  C16 --> C09
+  C19 --> C11
+  C20 --> C13
+  C21 --> C13
+  C15 --> C22
+  C22 --> C02
+  C02 --> C17
+  C14 --> C18

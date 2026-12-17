@@ -1,0 +1,35 @@
+sequenceDiagram
+  actor U as Contributor
+  participant P as CMP-02 Policy
+  participant I as CMP-03/04 Ingestion
+  participant E as CMP-05/06/07 Knowledge
+  participant V as CMP-13 Validator
+  actor H as Reviewer
+  participant K as CMP-14 KB Lifecycle
+  participant C as CMP-15 Config
+  participant A as CMP-17/18 Audit
+  U->>P: Upload permission
+  alt Forbidden
+    P-->>U: Denied
+  else Allowed
+    P-->>I: Admit source
+    I->>I: Quarantine, hash, version, parse
+    alt Invalid input
+      I-->>U: Quarantine or refusal
+    else Valid source
+      I->>E: ContentBlock and locator
+      E->>V: Candidate claims and provenance
+      V->>H: Review evidence and defects
+      H->>P: Reviewer authorization
+      H->>K: Decision with reviewer identity
+      K->>P: Release-time recheck
+      alt Approved and authorized
+        K->>K: Publish new immutable KBVersion
+        K->>C: Version and release receipt
+        K->>A: Audit and provenance
+      else Rejected or unauthorized
+        K->>A: Rejection receipt
+        K-->>U: No release
+      end
+    end
+  end

@@ -1,0 +1,22 @@
+sequenceDiagram
+  actor O as Data Owner
+  participant P as Policy and authoritative metadata
+  participant K as CMP-14 Lifecycle
+  participant R as CMP-09/16 Retrieval
+  participant V as CMP-13 Output PEP
+  participant I as CMP-06/07 Projections
+  participant A as CMP-17/18 Audit
+  O->>P: Authorize revoke
+  P->>K: Commit revoked version or ACL change
+  K->>A: Revoke receipt
+  par Stop future access
+    R->>P: Authoritative permission/version check
+    P-->>R: Deny revoked resource
+  and In-flight result before delivery
+    V->>P: Final serialized release/revoke gate
+    P-->>V: Deny stale permission
+    V->>A: Refusal receipt
+  and Rebuild projections
+    K->>I: Invalidate and rebuild affected indexes
+    I-->>A: Rebuild status
+  end

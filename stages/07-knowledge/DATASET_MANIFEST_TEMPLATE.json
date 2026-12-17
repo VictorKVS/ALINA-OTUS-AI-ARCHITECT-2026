@@ -1,0 +1,20 @@
+{
+  "status": "TEMPLATE_NOT_ADMITTED",
+  "dataset_id": null,
+  "purpose": null,
+  "source_version_refs": [],
+  "group_ids": [],
+  "split_manifest": {
+    "train": [],
+    "dev": [],
+    "test": []
+  },
+  "data_classification": null,
+  "license_or_permission": null,
+  "owner": null,
+  "access_policy_ref": null,
+  "digest": null,
+  "training_eligible": false,
+  "review_receipt": null,
+  "limitations": "Complete and approve before use; disjoint group IDs and temporal boundaries where applicable."
+}

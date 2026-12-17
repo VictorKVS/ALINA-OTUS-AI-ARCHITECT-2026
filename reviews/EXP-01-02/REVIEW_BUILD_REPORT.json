@@ -1,0 +1,15 @@
+{
+  "event": "EXP-01-02",
+  "parent": "EXP-00-02",
+  "status": "RESEARCH_DRAFT_BUSINESS_HYPOTHESES_REVIEW_REQUIRED",
+  "verified_parent_entries": 128,
+  "source_register_entries": 15,
+  "candidate_business_requirements": 7,
+  "proposed_kpis": 10,
+  "checked_markdown_files": 12,
+  "interviews_conducted": false,
+  "functional_tests_run": false,
+  "benchmark_run": false,
+  "publication_approved": false,
+  "created_at": "2026-12-16T15:43:13.625070+03:00"
+}

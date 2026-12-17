@@ -1,0 +1,6 @@
+﻿event;timestamp;mode;actual_status;report_path;sha256;limitations
+EXP-14;;offline-test;NOT_RUN_IN_R14;;;Заполняется на стенде
+EXP-14;;site;NOT_RUN_IN_R14;;;Заполняется на стенде
+EXP-14;;studio;NOT_RUN_IN_R14;;;Заполняется на стенде
+EXP-14;;studio-live;NOT_RUN_IN_R14;;;Заполняется на стенде
+EXP-14;;M1 E2E;NOT_RUN_IN_R14;;;Заполняется на стенде

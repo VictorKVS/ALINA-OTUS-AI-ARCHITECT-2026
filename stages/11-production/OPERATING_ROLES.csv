@@ -1,0 +1,11 @@
+﻿function;accountability;separation_or_handoff;status
+Product/service owner;Scope, budget, SLO and operational go/no-go;approve with IБ and domain reviewer;CANDIDATE_UNASSIGNED
+Architect;ADR, interface boundaries, sizing assumptions, design review;escalate deviations and verify trace;CANDIDATE_UNASSIGNED
+Data owner;Rights, data classification and eligibility, withdrawal;separate from automatic model output;CANDIDATE_UNASSIGNED
+Domain reviewer;Gold label, evidence, exact tuple review;"maker-checker; not auto-approve author";CANDIDATE_UNASSIGNED
+ML/LLMOps engineer;Prompt/RAG/model eval, release candidate, drift;reviewer approves release tuple;CANDIDATE_UNASSIGNED
+Backend/data engineer;Contract implementation, idempotency, storage and migration;review + negative tests;CANDIDATE_UNASSIGNED
+ИБ / DevSecOps;Policy, risk, scan gate, incident triage;"scope exception owned and signed; no silent waiver";CANDIDATE_UNASSIGNED
+SRE/DBA;Deployment, observability, backup/restore, incident response;no unilateral relaxation of ACL;CANDIDATE_UNASSIGNED
+QA;Independent test/benchmark receipts, defect tracking;failed/skipped remain explicit;CANDIDATE_UNASSIGNED
+FinOps;Unique cost register, budget scenario, unit economics;avoid double counting shared infrastructure;CANDIDATE_UNASSIGNED

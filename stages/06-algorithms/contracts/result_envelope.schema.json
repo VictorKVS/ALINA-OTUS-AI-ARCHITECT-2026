@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ALINA domain result envelope candidate",
+  "oneOf": [
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "trace_id",
+        "payload"
+      ],
+      "properties": {
+        "status": {
+          "const": "OK"
+        },
+        "trace_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "payload": {
+          "type": "object"
+        },
+        "receipt_id": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "trace_id"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "DENIED",
+            "BLOCKED",
+            "INVALID",
+            "CONFLICT",
+            "REVIEW_REQUIRED",
+            "NO_EVIDENCE",
+            "TIMEOUT",
+            "CANCELLED",
+            "FAILED"
+          ]
+        },
+        "trace_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "receipt_id": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  ]
+}

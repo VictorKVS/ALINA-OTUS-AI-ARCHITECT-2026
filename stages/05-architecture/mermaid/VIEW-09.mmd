@@ -1,0 +1,23 @@
+erDiagram
+  PRINCIPAL ||--o{ ROLE_BINDING : has
+  ROLE ||--o{ ROLE_BINDING : assigned
+  ROLE ||--o{ ACL_GRANT : grants
+  SOURCE ||--o{ SOURCE_VERSION : versioned
+  SOURCE_VERSION ||--o{ ACL_GRANT : protected
+  SOURCE_VERSION ||--o{ CONTENT_BLOCK : contains
+  CONTENT_BLOCK ||--o{ EVIDENCE_LINK : locates
+  CLAIM ||--o{ EVIDENCE_LINK : supported_by
+  CONTENT_BLOCK ||--o{ VECTOR_REF : projected
+  CLAIM ||--o{ GRAPH_RELATION : participates
+  KNOWLEDGE_BASE ||--o{ KB_VERSION : versioned
+  KB_VERSION ||--o{ KB_SOURCE_MEMBER : includes
+  SOURCE_VERSION ||--o{ KB_SOURCE_MEMBER : referenced
+  KB_VERSION ||--o{ REVIEW_DECISION : reviewed
+  PRINCIPAL ||--o{ REVIEW_DECISION : decides
+  KB_VERSION ||--o{ REVOCATION_RECORD : revoked
+  KB_VERSION ||--o{ AGENT_MANIFEST : bound
+  PROMPT_VERSION ||--o{ AGENT_MANIFEST : configured
+  RAG_PROFILE_VERSION ||--o{ AGENT_MANIFEST : configured
+  PRINCIPAL ||--o{ AGENT_RUN : initiates
+  AGENT_MANIFEST ||--o{ AGENT_RUN : executes
+  AGENT_RUN ||--o{ AUDIT_EVENT : emits

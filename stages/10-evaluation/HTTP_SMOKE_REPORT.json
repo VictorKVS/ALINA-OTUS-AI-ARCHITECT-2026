@@ -1,0 +1,440 @@
+{
+  "scope": "LOCAL_HTTP_NOT_BROWSER_NOT_M1",
+  "status": "PASS",
+  "passed": 38,
+  "total": 38,
+  "tests": [
+    {
+      "id": "HTTP-SITE-START",
+      "scope": "STATIC_SITE",
+      "expected": "Verified child ready banner",
+      "observed": "READY",
+      "status": "PASS",
+      "roundtrip_ms_diagnostic": 0
+    },
+    {
+      "id": "SITE-ASSET-01",
+      "scope": "STATIC_SITE",
+      "expected": "200 + response oracle",
+      "observed": "200 + oracle OK",
+      "status": "PASS",
+      "roundtrip_ms_diagnostic": 62.0
+    },
+    {
+      "id": "SITE-ASSET-02",
+      "scope": "STATIC_SITE",
+      "expected": "200 + response oracle",
+      "observed": "200 + oracle OK",
+      "status": "PASS",
+      "roundtrip_ms_diagnostic": 16.0
+    },
+    {
+      "id": "SITE-ASSET-03",
+      "scope": "STATIC_SITE",
+      "expected": "200 + response oracle",
+      "observed": "200 + oracle OK",
+      "status": "PASS",
+      "roundtrip_ms_diagnostic": 15.0
+    },
+    {
+      "id": "SITE-ASSET-04",
+      "scope": "STATIC_SITE",
+      "expected": "200 + response oracle",
+      "observed": "200 + oracle OK",
+      "status": "PASS",
+      "roundtrip_ms_diagnostic": 16.0
+    },
+    {
+      "id": "SITE-ASSET-05",
+      "scope": "STATIC_SITE",
+      "expected": "200 + response oracle",
+      "observed": "200 + oracle OK",
+      "status": "PASS",
+      "roundtrip_ms_diagnostic": 0.0
+    },
+    {
+      "id": "SITE-ASSET-06",
+      "scope": "STATIC_SITE",
+      "expected": "200 + response oracle",
+      "observed": "200 + oracle OK",
+      "status": "PASS",
+      "roundtrip_ms_diagnostic": 16.0
+    },
+    {
+      "id": "SITE-ASSET-07",
+      "scope": "STATIC_SITE",
+      "expected": "200 + response oracle",
+      "observed": "200 + oracle OK",
+      "status": "PASS",
+      "roundtrip_ms_diagnostic": 15.0
+    },
+    {
+      "id": "SITE-ASSET-08",
+      "scope": "STATIC_SITE",
+      "expected": "200 + response oracle",
+      "observed": "200 + oracle OK",
+      "status": "PASS",
+      "roundtrip_ms_diagnostic": 16.0
+    },
+    {
+      "id": "SITE-ASSET-09",
+      "scope": "STATIC_SITE",
+      "expected": "200 + response oracle",
+      "observed": "200 + oracle OK",
+      "status": "PASS",
+      "roundtrip_ms_diagnostic": 0.0
+    },
+    {
+      "id": "SITE-ASSET-10",
+      "scope": "STATIC_SITE",
+      "expected": "200 + response oracle",
+      "observed": "200 + oracle OK",
+      "status": "PASS",
+      "roundtrip_ms_diagnostic": 16.0
+    },
+    {
+      "id": "SITE-ASSET-11",
+      "scope": "STATIC_SITE",
+      "expected": "200 + response oracle",
+      "observed": "200 + oracle OK",
+      "status": "PASS",
+      "roundtrip_ms_diagnostic": 15.0
+    },
+    {
+      "id": "SITE-ASSET-12",
+      "scope": "STATIC_SITE",
+      "expected": "200 + response oracle",
+      "observed": "200 + oracle OK",
+      "status": "PASS",
+      "roundtrip_ms_diagnostic": 16.0
+    },
+    {
+      "id": "SITE-ASSET-13",
+      "scope": "STATIC_SITE",
+      "expected": "200 + response oracle",
+      "observed": "200 + oracle OK",
+      "status": "PASS",
+      "roundtrip_ms_diagnostic": 0.0
+    },
+    {
+      "id": "SITE-ASSET-14",
+      "scope": "STATIC_SITE",
+      "expected": "200 + response oracle",
+      "observed": "200 + oracle OK",
+      "status": "PASS",
+      "roundtrip_ms_diagnostic": 0.0
+    },
+    {
+      "id": "SITE-ASSET-15",
+      "scope": "STATIC_SITE",
+      "expected": "200 + response oracle",
+      "observed": "200 + oracle OK",
+      "status": "PASS",
+      "roundtrip_ms_diagnostic": 15.0
+    },
+    {
+      "id": "SITE-ASSET-16",
+      "scope": "STATIC_SITE",
+      "expected": "200 + response oracle",
+      "observed": "200 + oracle OK",
+      "status": "PASS",
+      "roundtrip_ms_diagnostic": 16.0
+    },
+    {
+      "id": "SITE-ASSET-17",
+      "scope": "STATIC_SITE",
+      "expected": "200 + response oracle",
+      "observed": "200 + oracle OK",
+      "status": "PASS",
+      "roundtrip_ms_diagnostic": 16.0
+    },
+    {
+      "id": "SITE-ROOT",
+      "scope": "STATIC_SITE",
+      "expected": "200 + response oracle",
+      "observed": "200 + oracle OK",
+      "status": "PASS",
+      "roundtrip_ms_diagnostic": 15.0
+    },
+    {
+      "id": "SITE-MISSING",
+      "scope": "STATIC_SITE",
+      "expected": "404",
+      "observed": "404",
+      "status": "PASS",
+      "roundtrip_ms_diagnostic": 0.0
+    },
+    {
+      "id": "SITE-FOREIGN-HOST",
+      "scope": "STATIC_SITE",
+      "expected": "403",
+      "observed": "403",
+      "status": "PASS",
+      "roundtrip_ms_diagnostic": 16.0
+    },
+    {
+      "id": "SITE-PATH-DENIED",
+      "scope": "STATIC_SITE",
+      "expected": "404",
+      "observed": "404",
+      "status": "PASS",
+      "roundtrip_ms_diagnostic": 16.0
+    },
+    {
+      "id": "HTTP-SITE-STOP",
+      "scope": "STATIC_SITE",
+      "expected": "Own child process stopped",
+      "observed": "1",
+      "status": "PASS",
+      "roundtrip_ms_diagnostic": 0
+    },
+    {
+      "id": "HTTP-STUDIO-START",
+      "scope": "STUDIO_OFFLINE_HTTP",
+      "expected": "Verified child ready banner",
+      "observed": "READY",
+      "status": "PASS",
+      "roundtrip_ms_diagnostic": 0
+    },
+    {
+      "id": "STD-KERNEL-READY",
+      "scope": "STUDIO_OFFLINE_HTTP",
+      "expected": "All frozen offline tests passed",
+      "observed": "PASS",
+      "status": "PASS",
+      "roundtrip_ms_diagnostic": 0
+    },
+    {
+      "id": "STD-ROOT",
+      "scope": "STUDIO_OFFLINE_HTTP",
+      "expected": "200 + response oracle",
+      "observed": "200 + oracle OK",
+      "status": "PASS",
+      "roundtrip_ms_diagnostic": 16.0
+    },
+    {
+      "id": "STD-HEALTH",
+      "scope": "STUDIO_OFFLINE_HTTP",
+      "expected": "200 + response oracle",
+      "observed": "200 + oracle OK",
+      "status": "PASS",
+      "roundtrip_ms_diagnostic": 0.0
+    },
+    {
+      "id": "STD-MODELS-NO-HEADER",
+      "scope": "STUDIO_OFFLINE_HTTP",
+      "expected": "403",
+      "observed": "403",
+      "status": "PASS",
+      "roundtrip_ms_diagnostic": 0.0
+    },
+    {
+      "id": "STD-MODELS-OFFLINE",
+      "scope": "STUDIO_OFFLINE_HTTP",
+      "expected": "503",
+      "observed": "503",
+      "status": "PASS",
+      "roundtrip_ms_diagnostic": 15.0
+    },
+    {
+      "id": "STD-FOREIGN-HOST",
+      "scope": "STUDIO_OFFLINE_HTTP",
+      "expected": "403",
+      "observed": "403",
+      "status": "PASS",
+      "roundtrip_ms_diagnostic": 16.0
+    },
+    {
+      "id": "STD-NO-TRACE-AUTH",
+      "scope": "STUDIO_OFFLINE_HTTP",
+      "expected": "403",
+      "observed": "403",
+      "status": "PASS",
+      "roundtrip_ms_diagnostic": 0.0
+    },
+    {
+      "id": "STD-TRACE-NOT-FOUND",
+      "scope": "STUDIO_OFFLINE_HTTP",
+      "expected": "404",
+      "observed": "404",
+      "status": "PASS",
+      "roundtrip_ms_diagnostic": 16.0
+    },
+    {
+      "id": "STD-MISSING",
+      "scope": "STUDIO_OFFLINE_HTTP",
+      "expected": "404",
+      "observed": "404",
+      "status": "PASS",
+      "roundtrip_ms_diagnostic": 0.0
+    },
+    {
+      "id": "STD-ANALYZE-BLOCKED",
+      "scope": "STUDIO_OFFLINE_HTTP",
+      "expected": "403",
+      "observed": "403",
+      "status": "PASS",
+      "roundtrip_ms_diagnostic": 15.0
+    },
+    {
+      "id": "STD-MODEL-CHECK-BLOCKED",
+      "scope": "STUDIO_OFFLINE_HTTP",
+      "expected": "403",
+      "observed": "403",
+      "status": "PASS",
+      "roundtrip_ms_diagnostic": 0.0
+    },
+    {
+      "id": "STD-UNLISTED-TRAIN-PATH-BLOCKED",
+      "scope": "STUDIO_OFFLINE_HTTP",
+      "expected": "403",
+      "observed": "403",
+      "status": "PASS",
+      "roundtrip_ms_diagnostic": 0.0
+    },
+    {
+      "id": "STD-TRAINING-VALIDATION-BLOCKED",
+      "scope": "STUDIO_OFFLINE_HTTP",
+      "expected": "403",
+      "observed": "403",
+      "status": "PASS",
+      "roundtrip_ms_diagnostic": 16.0
+    },
+    {
+      "id": "HTTP-STUDIO-STOP",
+      "scope": "STUDIO_OFFLINE_HTTP",
+      "expected": "Own child process stopped",
+      "observed": "1",
+      "status": "PASS",
+      "roundtrip_ms_diagnostic": 0
+    }
+  ],
+  "launches": {
+    "site": {
+      "ready_banner_seen": true,
+      "port": 52076,
+      "child_stopped": true
+    },
+    "studio": {
+      "ready_banner_seen": true,
+      "port": 52098,
+      "child_stopped": true
+    }
+  },
+  "studio_repeat": {
+    "passed": 26,
+    "total": 26,
+    "status": "PASS",
+    "scope": "FROZEN_STUDIO_V04_DETERMINISTIC_TESTS_NOT_M1_E2E",
+    "tests": [
+      {
+        "id": "ST-01 ALL_CATEGORIES",
+        "status": "PASS"
+      },
+      {
+        "id": "ST-02 UTF8_OFFSETS",
+        "status": "PASS"
+      },
+      {
+        "id": "ST-03 FABRICATED_QUOTE_DENIED",
+        "status": "PASS"
+      },
+      {
+        "id": "ST-04 UNANCHORED_ENTITY_DENIED",
+        "status": "PASS"
+      },
+      {
+        "id": "ST-05 REVERSED_STEPS_DENIED",
+        "status": "PASS"
+      },
+      {
+        "id": "ST-06 NO_AUTO_APPROVAL",
+        "status": "PASS"
+      },
+      {
+        "id": "ST-07 EMPTY_ABSTAINS",
+        "status": "PASS"
+      },
+      {
+        "id": "ST-08 SOURCE_HASH",
+        "status": "PASS"
+      },
+      {
+        "id": "ST-09 EXPLICIT_NUMBERED_SOURCE",
+        "status": "PASS"
+      },
+      {
+        "id": "ST-10 NO_UNLABELLED_INFERENCE",
+        "status": "PASS"
+      },
+      {
+        "id": "ST-11 NUMBER_GAP_DENIED",
+        "status": "PASS"
+      },
+      {
+        "id": "ST-12 REJECTION_PRESERVED",
+        "status": "PASS"
+      },
+      {
+        "id": "TR-01 CORRELATION",
+        "status": "PASS"
+      },
+      {
+        "id": "TR-02 EVENT_ORDER",
+        "status": "PASS"
+      },
+      {
+        "id": "TR-03 LOCAL_LOG",
+        "status": "PASS"
+      },
+      {
+        "id": "TR-04 MINIMAL_SCHEMA",
+        "status": "PASS"
+      },
+      {
+        "id": "TR-05 NO_UNKNOWN_TRACE",
+        "status": "PASS"
+      },
+      {
+        "id": "TR-06 BOUNDED_EVENTS",
+        "status": "PASS"
+      },
+      {
+        "id": "ML-01 DEFAULT_OPTIONS",
+        "status": "PASS"
+      },
+      {
+        "id": "ML-02 INVALID_OPTIONS_DENIED",
+        "status": "PASS"
+      },
+      {
+        "id": "ML-03 REVIEWED_DATASET",
+        "status": "PASS"
+      },
+      {
+        "id": "ML-04 REVIEW_REQUIRED",
+        "status": "PASS"
+      },
+      {
+        "id": "ML-05 FABRICATED_LABEL_DENIED",
+        "status": "PASS"
+      },
+      {
+        "id": "ML-06 LOCAL_REGISTRY_ONLY",
+        "status": "PASS"
+      },
+      {
+        "id": "ML-07 COMPLETION_CAPABILITY",
+        "status": "PASS"
+      },
+      {
+        "id": "ML-08 REMOTE_DENIED",
+        "status": "PASS"
+      }
+    ]
+  },
+  "browser_ui_test_run": false,
+  "benchmark_run": false,
+  "actual_model_inference": false,
+  "training_run": false
+}

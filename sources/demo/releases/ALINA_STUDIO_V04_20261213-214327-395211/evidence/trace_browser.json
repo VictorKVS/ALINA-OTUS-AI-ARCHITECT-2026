@@ -1,0 +1,283 @@
+{
+  "trace_id": "6c8b2eca67bf1cff1ec309075f330532",
+  "server_trace": {
+    "trace_id": "6c8b2eca67bf1cff1ec309075f330532",
+    "events": [
+      {
+        "trace_id": "6c8b2eca67bf1cff1ec309075f330532",
+        "seq": 1,
+        "time_utc": "2026-12-13T18:43:35.087+00:00",
+        "elapsed_ms": 0,
+        "stage": "ANALYZE_CLICK",
+        "state": "RUNNING",
+        "origin": "CLIENT",
+        "client_elapsed_ms": 0
+      },
+      {
+        "trace_id": "6c8b2eca67bf1cff1ec309075f330532",
+        "seq": 2,
+        "time_utc": "2026-12-13T18:43:35.088+00:00",
+        "elapsed_ms": 0,
+        "stage": "REQUEST_RECEIVED",
+        "state": "RUNNING",
+        "origin": "SERVER"
+      },
+      {
+        "trace_id": "6c8b2eca67bf1cff1ec309075f330532",
+        "seq": 3,
+        "time_utc": "2026-12-13T18:43:35.088+00:00",
+        "elapsed_ms": 0,
+        "stage": "HTTP_REQUEST_START",
+        "state": "RUNNING",
+        "origin": "CLIENT",
+        "client_elapsed_ms": 1
+      },
+      {
+        "trace_id": "6c8b2eca67bf1cff1ec309075f330532",
+        "seq": 4,
+        "time_utc": "2026-12-13T18:43:35.089+00:00",
+        "elapsed_ms": 0,
+        "stage": "INPUT_VALIDATION",
+        "state": "RUNNING",
+        "origin": "SERVER"
+      },
+      {
+        "trace_id": "6c8b2eca67bf1cff1ec309075f330532",
+        "seq": 5,
+        "time_utc": "2026-12-13T18:43:35.090+00:00",
+        "elapsed_ms": 0,
+        "stage": "INPUT_VALIDATION",
+        "state": "OK",
+        "origin": "SERVER"
+      },
+      {
+        "trace_id": "6c8b2eca67bf1cff1ec309075f330532",
+        "seq": 6,
+        "time_utc": "2026-12-13T18:43:35.091+00:00",
+        "elapsed_ms": 0,
+        "stage": "MODEL_LOCK",
+        "state": "OK",
+        "origin": "SERVER"
+      },
+      {
+        "trace_id": "6c8b2eca67bf1cff1ec309075f330532",
+        "seq": 7,
+        "time_utc": "2026-12-13T18:43:35.092+00:00",
+        "elapsed_ms": 0,
+        "stage": "MODEL_CAPABILITY_CHECK",
+        "state": "RUNNING",
+        "origin": "SERVER"
+      },
+      {
+        "trace_id": "6c8b2eca67bf1cff1ec309075f330532",
+        "seq": 8,
+        "time_utc": "2026-12-13T18:43:35.337+00:00",
+        "elapsed_ms": 250,
+        "stage": "MODEL_CAPABILITY_CHECK",
+        "state": "OK",
+        "origin": "SERVER"
+      },
+      {
+        "trace_id": "6c8b2eca67bf1cff1ec309075f330532",
+        "seq": 9,
+        "time_utc": "2026-12-13T18:43:35.337+00:00",
+        "elapsed_ms": 250,
+        "stage": "OLLAMA_WAIT",
+        "state": "RUNNING",
+        "origin": "SERVER"
+      },
+      {
+        "trace_id": "6c8b2eca67bf1cff1ec309075f330532",
+        "seq": 10,
+        "time_utc": "2026-12-13T18:43:49.589+00:00",
+        "elapsed_ms": 14500,
+        "stage": "OLLAMA_RESPONSE",
+        "state": "OK",
+        "origin": "SERVER"
+      },
+      {
+        "trace_id": "6c8b2eca67bf1cff1ec309075f330532",
+        "seq": 11,
+        "time_utc": "2026-12-13T18:43:49.590+00:00",
+        "elapsed_ms": 14500,
+        "stage": "MODEL_JSON_PARSE",
+        "state": "RUNNING",
+        "origin": "SERVER"
+      },
+      {
+        "trace_id": "6c8b2eca67bf1cff1ec309075f330532",
+        "seq": 12,
+        "time_utc": "2026-12-13T18:43:49.590+00:00",
+        "elapsed_ms": 14500,
+        "stage": "MODEL_JSON_PARSE",
+        "state": "OK",
+        "origin": "SERVER"
+      },
+      {
+        "trace_id": "6c8b2eca67bf1cff1ec309075f330532",
+        "seq": 13,
+        "time_utc": "2026-12-13T18:43:49.591+00:00",
+        "elapsed_ms": 14500,
+        "stage": "EVIDENCE_VALIDATION",
+        "state": "RUNNING",
+        "origin": "SERVER"
+      },
+      {
+        "trace_id": "6c8b2eca67bf1cff1ec309075f330532",
+        "seq": 14,
+        "time_utc": "2026-12-13T18:43:49.591+00:00",
+        "elapsed_ms": 14500,
+        "stage": "EVIDENCE_VALIDATION",
+        "state": "OK",
+        "origin": "SERVER",
+        "code": "CANDIDATES_REJECTED"
+      },
+      {
+        "trace_id": "6c8b2eca67bf1cff1ec309075f330532",
+        "seq": 15,
+        "time_utc": "2026-12-13T18:43:49.592+00:00",
+        "elapsed_ms": 14500,
+        "stage": "ALGORITHM_PROVENANCE",
+        "state": "OK",
+        "origin": "SERVER",
+        "code": "EXPLICIT_SOURCE"
+      },
+      {
+        "trace_id": "6c8b2eca67bf1cff1ec309075f330532",
+        "seq": 16,
+        "time_utc": "2026-12-13T18:43:49.592+00:00",
+        "elapsed_ms": 14500,
+        "stage": "RESPONSE_READY",
+        "state": "OK",
+        "origin": "SERVER",
+        "code": "ANALYSIS_COMPLETE",
+        "http_status": 200
+      },
+      {
+        "trace_id": "6c8b2eca67bf1cff1ec309075f330532",
+        "seq": 17,
+        "time_utc": "2026-12-13T18:43:49.593+00:00",
+        "elapsed_ms": 14500,
+        "stage": "HTTP_SENT",
+        "state": "OK",
+        "origin": "SERVER",
+        "http_status": 200
+      },
+      {
+        "trace_id": "6c8b2eca67bf1cff1ec309075f330532",
+        "seq": 18,
+        "time_utc": "2026-12-13T18:43:49.596+00:00",
+        "elapsed_ms": 14515,
+        "stage": "HTTP_RESPONSE_RECEIVED",
+        "state": "INFO",
+        "origin": "CLIENT",
+        "client_elapsed_ms": 14509
+      },
+      {
+        "trace_id": "6c8b2eca67bf1cff1ec309075f330532",
+        "seq": 19,
+        "time_utc": "2026-12-13T18:43:49.597+00:00",
+        "elapsed_ms": 14515,
+        "stage": "JSON_PARSE_START",
+        "state": "RUNNING",
+        "origin": "CLIENT",
+        "client_elapsed_ms": 14510
+      },
+      {
+        "trace_id": "6c8b2eca67bf1cff1ec309075f330532",
+        "seq": 20,
+        "time_utc": "2026-12-13T18:43:49.603+00:00",
+        "elapsed_ms": 14515,
+        "stage": "JSON_PARSE_OK",
+        "state": "INFO",
+        "origin": "CLIENT",
+        "client_elapsed_ms": 14514
+      },
+      {
+        "trace_id": "6c8b2eca67bf1cff1ec309075f330532",
+        "seq": 21,
+        "time_utc": "2026-12-13T18:43:49.605+00:00",
+        "elapsed_ms": 14515,
+        "stage": "UI_RENDER_START",
+        "state": "RUNNING",
+        "origin": "CLIENT",
+        "client_elapsed_ms": 14515
+      },
+      {
+        "trace_id": "6c8b2eca67bf1cff1ec309075f330532",
+        "seq": 22,
+        "time_utc": "2026-12-13T18:43:49.608+00:00",
+        "elapsed_ms": 14515,
+        "stage": "UI_RENDER_OK",
+        "state": "INFO",
+        "origin": "CLIENT",
+        "client_elapsed_ms": 14517
+      },
+      {
+        "trace_id": "6c8b2eca67bf1cff1ec309075f330532",
+        "seq": 23,
+        "time_utc": "2026-12-13T18:43:50.037+00:00",
+        "elapsed_ms": 14953,
+        "stage": "EXPORT_STARTED",
+        "state": "INFO",
+        "origin": "CLIENT",
+        "client_elapsed_ms": 14950
+      }
+    ],
+    "elapsed_ms": 14968,
+    "log_available": true,
+    "event_limit": 120,
+    "truncated": false
+  },
+  "client_events": [
+    {
+      "stage": "ANALYZE_CLICK",
+      "origin": "CLIENT",
+      "state": "INFO",
+      "elapsed_ms": 0
+    },
+    {
+      "stage": "HTTP_REQUEST_START",
+      "origin": "CLIENT",
+      "state": "INFO",
+      "elapsed_ms": 1
+    },
+    {
+      "stage": "HTTP_RESPONSE_RECEIVED",
+      "origin": "CLIENT",
+      "state": "INFO",
+      "elapsed_ms": 14509
+    },
+    {
+      "stage": "JSON_PARSE_START",
+      "origin": "CLIENT",
+      "state": "INFO",
+      "elapsed_ms": 14510
+    },
+    {
+      "stage": "JSON_PARSE_OK",
+      "origin": "CLIENT",
+      "state": "INFO",
+      "elapsed_ms": 14514
+    },
+    {
+      "stage": "UI_RENDER_START",
+      "origin": "CLIENT",
+      "state": "INFO",
+      "elapsed_ms": 14515
+    },
+    {
+      "stage": "UI_RENDER_OK",
+      "origin": "CLIENT",
+      "state": "INFO",
+      "elapsed_ms": 14517
+    },
+    {
+      "stage": "EXPORT_STARTED",
+      "origin": "CLIENT",
+      "state": "INFO",
+      "elapsed_ms": 14950
+    }
+  ],
+  "trace_api_available": true
+}

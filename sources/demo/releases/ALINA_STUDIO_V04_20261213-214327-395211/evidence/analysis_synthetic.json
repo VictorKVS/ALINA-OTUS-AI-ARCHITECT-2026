@@ -1,0 +1,143 @@
+{
+  "trace_id": "6c8b2eca67bf1cff1ec309075f330532",
+  "status": "REVIEW_REQUIRED",
+  "algorithms": [
+    {
+      "name": "Алгоритм подготовки знания",
+      "purpose": "",
+      "conditions": "",
+      "result": "",
+      "evidence": {
+        "quote": "Алгоритм подготовки знания: 1. Прочитать документ. 2. Проверить источник. 3. Сохранить выдержку.",
+        "start_char": 0,
+        "end_char": 96,
+        "start_byte": 0,
+        "end_byte": 171,
+        "occurrences": 1
+      },
+      "steps": [
+        {
+          "action": "Прочитать документ.",
+          "evidence": {
+            "quote": "Прочитать документ.",
+            "start_char": 31,
+            "end_char": 50,
+            "start_byte": 55,
+            "end_byte": 91,
+            "occurrences": 1
+          }
+        },
+        {
+          "action": "Проверить источник.",
+          "evidence": {
+            "quote": "Проверить источник.",
+            "start_char": 54,
+            "end_char": 73,
+            "start_byte": 95,
+            "end_byte": 131,
+            "occurrences": 1
+          }
+        },
+        {
+          "action": "Сохранить выдержку.",
+          "evidence": {
+            "quote": "Сохранить выдержку.",
+            "start_char": 77,
+            "end_char": 96,
+            "start_byte": 135,
+            "end_byte": 171,
+            "occurrences": 1
+          }
+        }
+      ],
+      "origin": "EXPLICIT_NUMBERED_SOURCE"
+    }
+  ],
+  "meanings": [
+    {
+      "statement": "Цель процедуры — прослеживаемость знания",
+      "evidence": {
+        "quote": "Цель процедуры — прослеживаемость знания.",
+        "start_char": 169,
+        "end_char": 210,
+        "start_byte": 305,
+        "end_byte": 383,
+        "occurrences": 1
+      }
+    },
+    {
+      "statement": "Документ содержит выдержку",
+      "evidence": {
+        "quote": "Документ содержит выдержку.",
+        "start_char": 211,
+        "end_char": 238,
+        "start_byte": 384,
+        "end_byte": 435,
+        "occurrences": 1
+      }
+    },
+    {
+      "statement": "Проверка источника повышает прослеживаемость знания",
+      "evidence": {
+        "quote": "Проверка источника повышает прослеживаемость знания.",
+        "start_char": 239,
+        "end_char": 291,
+        "start_byte": 436,
+        "end_byte": 535,
+        "occurrences": 1
+      }
+    }
+  ],
+  "relations": [
+    {
+      "subject": "Документ",
+      "predicate": "содержит",
+      "object": "выдержку",
+      "evidence": {
+        "quote": "Документ содержит выдержку.",
+        "start_char": 211,
+        "end_char": 238,
+        "start_byte": 384,
+        "end_byte": 435,
+        "occurrences": 1
+      }
+    },
+    {
+      "subject": "Проверка источника",
+      "predicate": "повышает",
+      "object": "прослеживаемость знания",
+      "evidence": {
+        "quote": "Проверка источника повышает прослеживаемость знания.",
+        "start_char": 239,
+        "end_char": 291,
+        "start_byte": 436,
+        "end_byte": 535,
+        "occurrences": 1
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "category": "algorithms",
+      "index": 0,
+      "reason": "STEP_NOT_IN_ORDERED_ALGORITHM"
+    }
+  ],
+  "source": {
+    "name": "Учебный пример",
+    "sha256": "63bea4498ed461aa62b035314005871d03fe395b153d9c43d8d16c22a5982391",
+    "characters": 291,
+    "utf8_bytes": 535
+  },
+  "model": "qwen3:8b",
+  "seconds": 14.5,
+  "approved_knowledge": 0,
+  "qualification": "NOT_PERFORMED",
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model_options": {
+    "name": "qwen3:8b",
+    "temperature": 0,
+    "num_ctx": 8192,
+    "num_predict": 2500
+  }
+}

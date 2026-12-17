@@ -1,0 +1,19 @@
+﻿wp_id;stage;title;adr_ids_reference_only;requirement_and_gap_ids;base_estimated_hours;base_wp_labor_rub;cost_source;status
+WP-M2-01;M2;Изолированный стенд и совместимый M1 retest;ADR-SUB-04-01, ADR-SUB-04-10, ADR-SUB-04-11;QG-01, QG-08;236;632000;model/results/WP_COSTS.csv;NOT_APPROVED
+WP-M2-02;M2;Реестр документов, ingestion, OCR и карантин;ADR-SUB-04-02, ADR-SUB-04-03, ADR-SUB-04-07;SR-FR-03, SR-FR-04, SEC-TC-CAND-05;396;1049200;model/results/WP_COSTS.csv;NOT_APPROVED
+WP-M2-03;M2;Авторитетное хранение, индексы и retrieval;ADR-SUB-04-03, ADR-SUB-04-04, ADR-SUB-04-05, ADR-SUB-04-07;SR-FR-06, SR-FR-07, SR-FR-08, SR-FR-09;516;1448400;model/results/WP_COSTS.csv;NOT_APPROVED
+WP-M2-04;M2;API, bounded workflow и evidence validation;ADR-SUB-04-01, ADR-SUB-04-05, ADR-SUB-04-06, ADR-SUB-04-08, ADR-SUB-04-11;SR-FR-01, SR-FR-05, SR-FR-10, SR-FR-13, SR-NFR-03;520;1398400;model/results/WP_COSTS.csv;NOT_APPROVED
+WP-M2-05;M2;ACL, PEP/PDP, egress и negative test baseline;ADR-SUB-04-07, ADR-SUB-04-10;SR-FR-02, SR-NFR-02, SR-NFR-09, SEC-TC-CAND-01, SEC-TC-CAND-02, SEC-TC-CAND-03, QG-04;488;1315200;model/results/WP_COSTS.csv;NOT_APPROVED
+WP-M2-06;M2;Пилот бизнес-эффекта и RAG quality;ADR-SUB-04-04, ADR-SUB-04-08, ADR-SUB-04-11;SR-NFR-01, SR-NFR-04, QG-03, QG-07;328;808800;model/results/WP_COSTS.csv;NOT_APPROVED
+WP-M3-01;M3;Версии prompt/RAG и Knowledge/Model release;ADR-SUB-04-03, ADR-SUB-04-05, ADR-SUB-04-06, ADR-SUB-04-08;SR-FR-11, SR-FR-12, SEC-TC-CAND-06, SEC-TC-CAND-08;528;1458400;model/results/WP_COSTS.csv;NOT_APPROVED
+WP-M3-02;M3;Жизненный цикл знаний, reviewer и отзыв;ADR-SUB-04-03, ADR-SUB-04-07, ADR-SUB-04-08;SR-FR-14, SR-NFR-07, SEC-TC-CAND-04, SEC-TC-CAND-09;552;1447200;model/results/WP_COSTS.csv;NOT_APPROVED
+WP-M3-03;M3;Конфигурации агента, scoped knowledge API и tools;ADR-SUB-04-01, ADR-SUB-04-06, ADR-SUB-04-07, ADR-SUB-04-08;SR-FR-15, SR-FR-16, SEC-TC-CAND-07;552;1492800;model/results/WP_COSTS.csv;NOT_APPROVED
+WP-M4-01;M4;Observability, аудит и эксплуатационные SLO;ADR-SUB-04-07, ADR-SUB-04-09, ADR-SUB-04-10, ADR-SUB-04-11;SR-FR-17, SR-NFR-11, SEC-TC-CAND-10, SEC-TC-CAND-13;456;1244800;model/results/WP_COSTS.csv;NOT_APPROVED
+WP-M4-02;M4;Sizing, нагрузка и inference serving;ADR-SUB-04-04, ADR-SUB-04-05, ADR-SUB-04-06, ADR-SUB-04-09, ADR-SUB-04-11;SR-NFR-05, SEC-TC-CAND-12, QG-05;696;1896800;model/results/WP_COSTS.csv;NOT_APPROVED
+WP-M4-03;M4;HA/DR и согласованное восстановление данных;ADR-SUB-04-01, ADR-SUB-04-03, ADR-SUB-04-09, ADR-SUB-04-10;SR-NFR-08, SEC-TC-CAND-15;640;1755200;model/results/WP_COSTS.csv;NOT_APPROVED
+WP-M4-04;M4;Поставочная цепочка, IaC и gated CI/CD;ADR-SUB-04-01, ADR-SUB-04-05, ADR-SUB-04-07, ADR-SUB-04-09, ADR-SUB-04-10;SR-FR-18, SR-NFR-10, SEC-TC-CAND-11, QG-06;624;1716800;model/results/WP_COSTS.csv;NOT_APPROVED
+WP-M4-05;M4;Production rollout, runbooks и FinOps;ADR-SUB-04-01, ADR-SUB-04-05, ADR-SUB-04-07, ADR-SUB-04-09, ADR-SUB-04-10, ADR-SUB-04-11;SR-NFR-06, SEC-TC-CAND-14;648;1729600;model/results/WP_COSTS.csv;NOT_APPROVED
+WP-M5-01;M5;Профессиональные профили;ADR-SUB-04-08, ADR-SUB-04-12;SR-FR-19;660;1726000;model/results/WP_COSTS.csv;NOT_APPROVED
+WP-M5-02;M5;Экспертная комиссия и разногласия;ADR-SUB-04-08, ADR-SUB-04-12;SR-FR-20;632;1593600;model/results/WP_COSTS.csv;NOT_APPROVED
+WP-M5-03;M5;Прогноз и leakage-free backtesting;ADR-SUB-04-11, ADR-SUB-04-12;SR-FR-21;784;2111200;model/results/WP_COSTS.csv;NOT_APPROVED
+WP-M5-04;M5;Контролируемый экспорт FULL и квалификация;ADR-SUB-04-07, ADR-SUB-04-08, ADR-SUB-04-11, ADR-SUB-04-12;SR-FR-22, SR-NFR-12, SEC-TC-CAND-16, SEC-TC-CAND-17;936;2431200;model/results/WP_COSTS.csv;NOT_APPROVED

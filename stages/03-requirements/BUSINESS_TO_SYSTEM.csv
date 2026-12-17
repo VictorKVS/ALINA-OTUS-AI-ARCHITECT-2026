@@ -1,0 +1,8 @@
+﻿business_id;goal;kpi;system_requirements;status
+BA-CAND-01;Сократить ручной поиск и время подготовки заключения;KPI-01,02;SR-FR-03, SR-FR-04, SR-FR-05, SR-FR-07, SR-FR-09, SR-FR-10, SR-NFR-04;PROPOSED_TRACE_NOT_APPROVED
+BA-CAND-02;Выдать проверяемые утверждения с точной ссылкой на источник;KPI-03,04;SR-FR-03, SR-FR-04, SR-FR-05, SR-FR-06, SR-FR-13, SR-FR-18, SR-NFR-01;PROPOSED_TRACE_NOT_APPROVED
+BA-CAND-03;Не раскрывать запрещённое содержимое и его метаданные;KPI-05;SR-FR-01, SR-FR-02, SR-FR-03, SR-FR-07, SR-FR-09, SR-FR-10, SR-FR-13, SR-FR-17, SR-NFR-02, SR-NFR-09, SR-NFR-11;PROPOSED_TRACE_NOT_APPROVED
+BA-CAND-04;Явно отказаться при отсутствии достаточных доказательств;KPI-06;SR-FR-08, SR-FR-09, SR-FR-10, SR-FR-13, SR-NFR-03;PROPOSED_TRACE_NOT_APPROVED
+BA-CAND-05;Эксперт утверждает знания и конфигурацию агента перед выпуском;KPI-07;SR-FR-11, SR-FR-12, SR-FR-14, SR-FR-15, SR-FR-16, SR-NFR-07;PROPOSED_TRACE_NOT_APPROVED
+BA-CAND-06;Управляемость затрат, повторяемость и масштабирование;KPI-08,09;SR-FR-17, SR-FR-18, SR-NFR-05, SR-NFR-06, SR-NFR-08, SR-NFR-10, SR-NFR-11;PROPOSED_TRACE_NOT_APPROVED
+BA-CAND-07;Подготовить профессиональный пакет знаний для роли и агента;KPI-10;SR-FR-19, SR-FR-20, SR-FR-21, SR-FR-22, SR-NFR-12;PROPOSED_TRACE_NOT_APPROVED

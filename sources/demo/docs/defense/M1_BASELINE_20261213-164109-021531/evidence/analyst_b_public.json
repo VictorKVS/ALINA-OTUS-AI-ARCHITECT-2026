@@ -1,0 +1,36 @@
+{
+  "status": "REVIEW_REQUIRED",
+  "answer": "Project Orion | is | a synthetic ALINA training project [S1]",
+  "sources": [
+    {
+      "id": "110b8fc93579b209dce93cb02951e8d14c9d36e7f227694e40a7ae1c02fc1167",
+      "model": "qwen3:8b",
+      "object": "a synthetic ALINA training project",
+      "status": "REVIEW_REQUIRED",
+      "locator": "bytes=0:52",
+      "subject": "Project Orion",
+      "block_id": "016fbad678f5f2485c848002feaf5705c6bb805f3096ebd4eae76c6ea69b4f4b",
+      "evidence": "Project Orion is a synthetic ALINA training project.",
+      "predicate": "is",
+      "chunk_sha256": "dc59429b53e3ce74ae24e5b93694d4c7eeb55eccbf3ccc0d4cf38852efc6f24f",
+      "llm_evidence": "Project Orion is a synthetic ALINA training project",
+      "lexical_check": "PASS",
+      "source_sha256": "dc59429b53e3ce74ae24e5b93694d4c7eeb55eccbf3ccc0d4cf38852efc6f24f",
+      "fragment_sha256": "dc59429b53e3ce74ae24e5b93694d4c7eeb55eccbf3ccc0d4cf38852efc6f24f",
+      "ref": "S1"
+    }
+  ],
+  "grounding": "SUPPORTED",
+  "qualification": "NOT_PERFORMED",
+  "vector_hits": 1,
+  "graph_expansion": 0,
+  "workflow": "LangGraph",
+  "attempts": 1,
+  "execution_trace": [
+    "PLAN",
+    "GRAPHRAG",
+    "VALIDATE_PASS",
+    "EXPERT_REVIEW"
+  ],
+  "workflow_seconds": 0.8
+}

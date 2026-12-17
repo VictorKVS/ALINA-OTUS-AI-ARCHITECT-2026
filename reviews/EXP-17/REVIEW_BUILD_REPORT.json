@@ -1,0 +1,63 @@
+{
+  "event": "EXP-17",
+  "parent": "EXP-16",
+  "status": "BRANDED_DEMO_LOCAL_HTTP_VERIFIED_BROWSER_REVIEW_REQUIRED",
+  "verified_parent_entries": 400,
+  "previous_offline_report_sha256": "6e5060c7b01cbbbdcfa62a8cafe5ce0939e0e474284c18df6f2fb78c12b3e1b9",
+  "previous_offline_passed": 26,
+  "studio_repeat_passed": 26,
+  "studio_repeat_total": 26,
+  "presentation_overlay_checks_passed": 15,
+  "presentation_overlay_checks_total": 15,
+  "same_favicon": true,
+  "favicon_sha256": "db584e7ba2fbf15daae2e0c7dcf9b3d61f76b6dd7f4357544db11d683d31f995",
+  "checks": [
+    {
+      "mode": "site",
+      "checks": {
+        "page_http_200_and_icon_link": true,
+        "favicon_http_200_svg": true,
+        "unknown_route_denied": true,
+        "foreign_host_denied": true,
+        "direct_index_branded": true,
+        "favicon_head_200": true,
+        "all_historical_site_copies_unchanged": true
+      },
+      "icon_sha256": "db584e7ba2fbf15daae2e0c7dcf9b3d61f76b6dd7f4357544db11d683d31f995"
+    },
+    {
+      "mode": "studio",
+      "checks": {
+        "page_http_200_and_icon_link": true,
+        "favicon_http_200_svg": true,
+        "unknown_route_denied": true,
+        "foreign_host_denied": true,
+        "training_route_denied": true,
+        "studio_source_copy_unchanged": true,
+        "studio_deterministic_26_of_26": true
+      },
+      "icon_sha256": "db584e7ba2fbf15daae2e0c7dcf9b3d61f76b6dd7f4357544db11d683d31f995"
+    }
+  ],
+  "parent_launcher_sha256": "3f8b6c6910b29c07fff970c9bcdd793cbc0bd1a73fd9dd75d86221572401ccfc",
+  "new_launcher_sha256": "63986c78f3810e5a28b4b82d9ff4a7dcc3a5a342df35e048942997fe997b3a62",
+  "historical_sources_modified": false,
+  "browser_visual_retest_run": false,
+  "actual_model_inference": false,
+  "training_run": false,
+  "m1_e2e_rerun": false,
+  "production_qualified": false,
+  "publication_approved": false,
+  "created_at": "2026-12-16T23:42:43.621790+03:00",
+  "folder": "F:\\ALINA_OTUS_SUBMISSION\\ALINA_OTUS_CANDIDATE_20261216-151934-028363_R17",
+  "updated_parent_files": [
+    "ARCHITECT_DIARY.md",
+    "DEVELOPMENT_DIARY.md",
+    "README.md",
+    "stages/09-mvp/QUICKSTART.md",
+    "stages/09-mvp/launch/ALINA_DEMO_LAUNCH.py",
+    "stages/14-defense/DEMO_RUNBOOK.md"
+  ],
+  "diaries_updated": 2,
+  "unchanged_parent_files": 394
+}

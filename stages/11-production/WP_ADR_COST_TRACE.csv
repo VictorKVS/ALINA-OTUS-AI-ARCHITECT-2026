@@ -1,0 +1,67 @@
+﻿work_package;stage;adr_id;adr_title;existing_cost_driver;cost_rule
+WP-M2-01;M2;ADR-SUB-04-01;Модульные границы и физическая композиция;Разработка API и адаптеров, CPU/RAM, DevSecOps, обслуживание сервисов;REFERENCE_NOT_ADDITIVE
+WP-M2-01;M2;ADR-SUB-04-10;Контейнеризация, поставка и восстановление;CI runner, контейнерный registry, GPU/серверы, резервная инфраструктура, эксплуатация;REFERENCE_NOT_ADDITIVE
+WP-M2-01;M2;ADR-SUB-04-11;Сравнительная оценка, экономика и управление зрелостью;Эксперты, тестовые данные, GPU, benchmark, поддержка, лицензии;REFERENCE_NOT_ADDITIVE
+WP-M2-02;M2;ADR-SUB-04-02;Загрузка, нормализация и OCR;CPU/GPU-минуты OCR, объём документов, разметка и review;REFERENCE_NOT_ADDITIVE
+WP-M2-02;M2;ADR-SUB-04-03;Авторитетное хранение и производные индексы;Диски, RAM, backup, репликация, администрирование 1 или 3 хранилищ;REFERENCE_NOT_ADDITIVE
+WP-M2-02;M2;ADR-SUB-04-07;Security by Design: PDP/PEP и ACL производных данных;Разработка IAM/PDP, тестовый корпус прав, журнал, security review;REFERENCE_NOT_ADDITIVE
+WP-M2-03;M2;ADR-SUB-04-03;Авторитетное хранение и производные индексы;Диски, RAM, backup, репликация, администрирование 1 или 3 хранилищ;REFERENCE_NOT_ADDITIVE
+WP-M2-03;M2;ADR-SUB-04-04;Retrieval: vector baseline против GraphRAG;Embedding, построение и хранение графа, rerank, разметка, время запроса;REFERENCE_NOT_ADDITIVE
+WP-M2-03;M2;ADR-SUB-04-05;Локальный inference и выбор модели;GPU-час, электричество, VRAM/серверы, модели/лицензии, обслуживание;REFERENCE_NOT_ADDITIVE
+WP-M2-03;M2;ADR-SUB-04-07;Security by Design: PDP/PEP и ACL производных данных;Разработка IAM/PDP, тестовый корпус прав, журнал, security review;REFERENCE_NOT_ADDITIVE
+WP-M2-04;M2;ADR-SUB-04-01;Модульные границы и физическая композиция;Разработка API и адаптеров, CPU/RAM, DevSecOps, обслуживание сервисов;REFERENCE_NOT_ADDITIVE
+WP-M2-04;M2;ADR-SUB-04-05;Локальный inference и выбор модели;GPU-час, электричество, VRAM/серверы, модели/лицензии, обслуживание;REFERENCE_NOT_ADDITIVE
+WP-M2-04;M2;ADR-SUB-04-06;Ограниченный агентный workflow;Оркестрация, state storage, LLM-вызовы, тестирование переходов;REFERENCE_NOT_ADDITIVE
+WP-M2-04;M2;ADR-SUB-04-08;Валидатор доказательств, Human-in-the-loop, выпуск;Экспертные часы, оценка и разметка, валидатор, хранение версий;REFERENCE_NOT_ADDITIVE
+WP-M2-04;M2;ADR-SUB-04-11;Сравнительная оценка, экономика и управление зрелостью;Эксперты, тестовые данные, GPU, benchmark, поддержка, лицензии;REFERENCE_NOT_ADDITIVE
+WP-M2-05;M2;ADR-SUB-04-07;Security by Design: PDP/PEP и ACL производных данных;Разработка IAM/PDP, тестовый корпус прав, журнал, security review;REFERENCE_NOT_ADDITIVE
+WP-M2-05;M2;ADR-SUB-04-10;Контейнеризация, поставка и восстановление;CI runner, контейнерный registry, GPU/серверы, резервная инфраструктура, эксплуатация;REFERENCE_NOT_ADDITIVE
+WP-M2-06;M2;ADR-SUB-04-04;Retrieval: vector baseline против GraphRAG;Embedding, построение и хранение графа, rerank, разметка, время запроса;REFERENCE_NOT_ADDITIVE
+WP-M2-06;M2;ADR-SUB-04-08;Валидатор доказательств, Human-in-the-loop, выпуск;Экспертные часы, оценка и разметка, валидатор, хранение версий;REFERENCE_NOT_ADDITIVE
+WP-M2-06;M2;ADR-SUB-04-11;Сравнительная оценка, экономика и управление зрелостью;Эксперты, тестовые данные, GPU, benchmark, поддержка, лицензии;REFERENCE_NOT_ADDITIVE
+WP-M3-01;M3;ADR-SUB-04-03;Авторитетное хранение и производные индексы;Диски, RAM, backup, репликация, администрирование 1 или 3 хранилищ;REFERENCE_NOT_ADDITIVE
+WP-M3-01;M3;ADR-SUB-04-05;Локальный inference и выбор модели;GPU-час, электричество, VRAM/серверы, модели/лицензии, обслуживание;REFERENCE_NOT_ADDITIVE
+WP-M3-01;M3;ADR-SUB-04-06;Ограниченный агентный workflow;Оркестрация, state storage, LLM-вызовы, тестирование переходов;REFERENCE_NOT_ADDITIVE
+WP-M3-01;M3;ADR-SUB-04-08;Валидатор доказательств, Human-in-the-loop, выпуск;Экспертные часы, оценка и разметка, валидатор, хранение версий;REFERENCE_NOT_ADDITIVE
+WP-M3-02;M3;ADR-SUB-04-03;Авторитетное хранение и производные индексы;Диски, RAM, backup, репликация, администрирование 1 или 3 хранилищ;REFERENCE_NOT_ADDITIVE
+WP-M3-02;M3;ADR-SUB-04-07;Security by Design: PDP/PEP и ACL производных данных;Разработка IAM/PDP, тестовый корпус прав, журнал, security review;REFERENCE_NOT_ADDITIVE
+WP-M3-02;M3;ADR-SUB-04-08;Валидатор доказательств, Human-in-the-loop, выпуск;Экспертные часы, оценка и разметка, валидатор, хранение версий;REFERENCE_NOT_ADDITIVE
+WP-M3-03;M3;ADR-SUB-04-01;Модульные границы и физическая композиция;Разработка API и адаптеров, CPU/RAM, DevSecOps, обслуживание сервисов;REFERENCE_NOT_ADDITIVE
+WP-M3-03;M3;ADR-SUB-04-06;Ограниченный агентный workflow;Оркестрация, state storage, LLM-вызовы, тестирование переходов;REFERENCE_NOT_ADDITIVE
+WP-M3-03;M3;ADR-SUB-04-07;Security by Design: PDP/PEP и ACL производных данных;Разработка IAM/PDP, тестовый корпус прав, журнал, security review;REFERENCE_NOT_ADDITIVE
+WP-M3-03;M3;ADR-SUB-04-08;Валидатор доказательств, Human-in-the-loop, выпуск;Экспертные часы, оценка и разметка, валидатор, хранение версий;REFERENCE_NOT_ADDITIVE
+WP-M4-01;M4;ADR-SUB-04-07;Security by Design: PDP/PEP и ACL производных данных;Разработка IAM/PDP, тестовый корпус прав, журнал, security review;REFERENCE_NOT_ADDITIVE
+WP-M4-01;M4;ADR-SUB-04-09;Наблюдаемость, SLO и происхождение;Хранилище логов/метрик, сеть, сопровождение и SIEM-интеграция;REFERENCE_NOT_ADDITIVE
+WP-M4-01;M4;ADR-SUB-04-10;Контейнеризация, поставка и восстановление;CI runner, контейнерный registry, GPU/серверы, резервная инфраструктура, эксплуатация;REFERENCE_NOT_ADDITIVE
+WP-M4-01;M4;ADR-SUB-04-11;Сравнительная оценка, экономика и управление зрелостью;Эксперты, тестовые данные, GPU, benchmark, поддержка, лицензии;REFERENCE_NOT_ADDITIVE
+WP-M4-02;M4;ADR-SUB-04-04;Retrieval: vector baseline против GraphRAG;Embedding, построение и хранение графа, rerank, разметка, время запроса;REFERENCE_NOT_ADDITIVE
+WP-M4-02;M4;ADR-SUB-04-05;Локальный inference и выбор модели;GPU-час, электричество, VRAM/серверы, модели/лицензии, обслуживание;REFERENCE_NOT_ADDITIVE
+WP-M4-02;M4;ADR-SUB-04-06;Ограниченный агентный workflow;Оркестрация, state storage, LLM-вызовы, тестирование переходов;REFERENCE_NOT_ADDITIVE
+WP-M4-02;M4;ADR-SUB-04-09;Наблюдаемость, SLO и происхождение;Хранилище логов/метрик, сеть, сопровождение и SIEM-интеграция;REFERENCE_NOT_ADDITIVE
+WP-M4-02;M4;ADR-SUB-04-11;Сравнительная оценка, экономика и управление зрелостью;Эксперты, тестовые данные, GPU, benchmark, поддержка, лицензии;REFERENCE_NOT_ADDITIVE
+WP-M4-03;M4;ADR-SUB-04-01;Модульные границы и физическая композиция;Разработка API и адаптеров, CPU/RAM, DevSecOps, обслуживание сервисов;REFERENCE_NOT_ADDITIVE
+WP-M4-03;M4;ADR-SUB-04-03;Авторитетное хранение и производные индексы;Диски, RAM, backup, репликация, администрирование 1 или 3 хранилищ;REFERENCE_NOT_ADDITIVE
+WP-M4-03;M4;ADR-SUB-04-09;Наблюдаемость, SLO и происхождение;Хранилище логов/метрик, сеть, сопровождение и SIEM-интеграция;REFERENCE_NOT_ADDITIVE
+WP-M4-03;M4;ADR-SUB-04-10;Контейнеризация, поставка и восстановление;CI runner, контейнерный registry, GPU/серверы, резервная инфраструктура, эксплуатация;REFERENCE_NOT_ADDITIVE
+WP-M4-04;M4;ADR-SUB-04-01;Модульные границы и физическая композиция;Разработка API и адаптеров, CPU/RAM, DevSecOps, обслуживание сервисов;REFERENCE_NOT_ADDITIVE
+WP-M4-04;M4;ADR-SUB-04-05;Локальный inference и выбор модели;GPU-час, электричество, VRAM/серверы, модели/лицензии, обслуживание;REFERENCE_NOT_ADDITIVE
+WP-M4-04;M4;ADR-SUB-04-07;Security by Design: PDP/PEP и ACL производных данных;Разработка IAM/PDP, тестовый корпус прав, журнал, security review;REFERENCE_NOT_ADDITIVE
+WP-M4-04;M4;ADR-SUB-04-09;Наблюдаемость, SLO и происхождение;Хранилище логов/метрик, сеть, сопровождение и SIEM-интеграция;REFERENCE_NOT_ADDITIVE
+WP-M4-04;M4;ADR-SUB-04-10;Контейнеризация, поставка и восстановление;CI runner, контейнерный registry, GPU/серверы, резервная инфраструктура, эксплуатация;REFERENCE_NOT_ADDITIVE
+WP-M4-05;M4;ADR-SUB-04-01;Модульные границы и физическая композиция;Разработка API и адаптеров, CPU/RAM, DevSecOps, обслуживание сервисов;REFERENCE_NOT_ADDITIVE
+WP-M4-05;M4;ADR-SUB-04-05;Локальный inference и выбор модели;GPU-час, электричество, VRAM/серверы, модели/лицензии, обслуживание;REFERENCE_NOT_ADDITIVE
+WP-M4-05;M4;ADR-SUB-04-07;Security by Design: PDP/PEP и ACL производных данных;Разработка IAM/PDP, тестовый корпус прав, журнал, security review;REFERENCE_NOT_ADDITIVE
+WP-M4-05;M4;ADR-SUB-04-09;Наблюдаемость, SLO и происхождение;Хранилище логов/метрик, сеть, сопровождение и SIEM-интеграция;REFERENCE_NOT_ADDITIVE
+WP-M4-05;M4;ADR-SUB-04-10;Контейнеризация, поставка и восстановление;CI runner, контейнерный registry, GPU/серверы, резервная инфраструктура, эксплуатация;REFERENCE_NOT_ADDITIVE
+WP-M4-05;M4;ADR-SUB-04-11;Сравнительная оценка, экономика и управление зрелостью;Эксперты, тестовые данные, GPU, benchmark, поддержка, лицензии;REFERENCE_NOT_ADDITIVE
+WP-M5-01;M5;ADR-SUB-04-08;Валидатор доказательств, Human-in-the-loop, выпуск;Экспертные часы, оценка и разметка, валидатор, хранение версий;REFERENCE_NOT_ADDITIVE
+WP-M5-01;M5;ADR-SUB-04-12;FULL: профессиональные профили, комиссия, backtesting, экспорт;Предметные эксперты, источники, исследовательский контур, validation, экспорт и сопровождение;REFERENCE_NOT_ADDITIVE
+WP-M5-02;M5;ADR-SUB-04-08;Валидатор доказательств, Human-in-the-loop, выпуск;Экспертные часы, оценка и разметка, валидатор, хранение версий;REFERENCE_NOT_ADDITIVE
+WP-M5-02;M5;ADR-SUB-04-12;FULL: профессиональные профили, комиссия, backtesting, экспорт;Предметные эксперты, источники, исследовательский контур, validation, экспорт и сопровождение;REFERENCE_NOT_ADDITIVE
+WP-M5-03;M5;ADR-SUB-04-11;Сравнительная оценка, экономика и управление зрелостью;Эксперты, тестовые данные, GPU, benchmark, поддержка, лицензии;REFERENCE_NOT_ADDITIVE
+WP-M5-03;M5;ADR-SUB-04-12;FULL: профессиональные профили, комиссия, backtesting, экспорт;Предметные эксперты, источники, исследовательский контур, validation, экспорт и сопровождение;REFERENCE_NOT_ADDITIVE
+WP-M5-04;M5;ADR-SUB-04-07;Security by Design: PDP/PEP и ACL производных данных;Разработка IAM/PDP, тестовый корпус прав, журнал, security review;REFERENCE_NOT_ADDITIVE
+WP-M5-04;M5;ADR-SUB-04-08;Валидатор доказательств, Human-in-the-loop, выпуск;Экспертные часы, оценка и разметка, валидатор, хранение версий;REFERENCE_NOT_ADDITIVE
+WP-M5-04;M5;ADR-SUB-04-11;Сравнительная оценка, экономика и управление зрелостью;Эксперты, тестовые данные, GPU, benchmark, поддержка, лицензии;REFERENCE_NOT_ADDITIVE
+WP-M5-04;M5;ADR-SUB-04-12;FULL: профессиональные профили, комиссия, backtesting, экспорт;Предметные эксперты, источники, исследовательский контур, validation, экспорт и сопровождение;REFERENCE_NOT_ADDITIVE
+WP-SUB-01;SUBMISSION;ADR-SUB-04-11;Сравнительная оценка, экономика и управление зрелостью;Эксперты, тестовые данные, GPU, benchmark, поддержка, лицензии;REFERENCE_NOT_ADDITIVE

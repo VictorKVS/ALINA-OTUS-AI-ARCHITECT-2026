@@ -1,0 +1,28 @@
+{
+  "event": "EXP-05",
+  "parent": "EXP-04",
+  "status": "ARCHITECTURE_ALBUM_DRAFT_REVIEW_REQUIRED",
+  "verified_parent_entries": 166,
+  "canonical_components_verified": 22,
+  "component_cards": 22,
+  "architecture_views": 12,
+  "mermaid_source_pairs_verified": 12,
+  "system_requirements_mapped": 34,
+  "sr_component_links": 80,
+  "adr_candidates_linked": 12,
+  "historical_artifacts_hash_verified": 39,
+  "historical_scope_counts": {
+    "M1_TESTED_SUBSET": 9,
+    "PARTIAL": 5,
+    "DESIGN_ONLY": 4,
+    "FULL_DESIGN": 4
+  },
+  "json_contract_read": true,
+  "checked_markdown_files": 54,
+  "mermaid_parser_run": false,
+  "mermaid_render_run": false,
+  "functional_tests_run": false,
+  "benchmark_run": false,
+  "publication_approved": false,
+  "created_at": "2026-12-16T16:17:29.166150+03:00"
+}

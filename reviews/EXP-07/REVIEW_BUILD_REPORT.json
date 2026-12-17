@@ -1,0 +1,21 @@
+{
+  "event": "EXP-07",
+  "parent": "EXP-06",
+  "status": "INFORMATION_ARCHITECTURE_DRAFT_REVIEW_REQUIRED",
+  "verified_parent_entries": 258,
+  "data_entity_candidates": 18,
+  "data_quality_rule_candidates": 13,
+  "data_component_links": 57,
+  "historical_artifacts_hash_verified": 22,
+  "reference_checks_passed": 15,
+  "reference_checks_total": 15,
+  "reference_scope": "SYNTHETIC_REFERENCE_ONLY_NOT_ALINA_RUNTIME_NOT_FOR_TRAINING",
+  "checked_markdown_files": 21,
+  "mermaid_render_run": false,
+  "source_code_executed": false,
+  "functional_tests_run": false,
+  "benchmark_run": false,
+  "training_run": false,
+  "publication_approved": false,
+  "created_at": "2026-12-16T16:43:53.291103+03:00"
+}

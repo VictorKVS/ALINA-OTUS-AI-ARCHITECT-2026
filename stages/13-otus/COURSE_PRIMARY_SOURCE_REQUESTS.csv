@@ -1,0 +1,32 @@
+﻿lesson_id;theme;current_source_state;requested_material;status
+U01;Пресейл, контракты, требования;DERIVATIVE_ONLY_PRIMARY_NOT_VERIFIED;Получить оригинальные лекцию, ДЗ, критерии и результат проверки именно этого потока;OPEN
+U02;Оценка, план, риски и смета;DERIVATIVE_ONLY_PRIMARY_NOT_VERIFIED;Получить оригинальные лекцию, ДЗ, критерии и результат проверки именно этого потока;OPEN
+U03;От PoC к Production;DERIVATIVE_ONLY_PRIMARY_NOT_VERIFIED;Получить оригинальные лекцию, ДЗ, критерии и результат проверки именно этого потока;OPEN
+U04;HLD и C4;DERIVATIVE_ONLY_PRIMARY_NOT_VERIFIED;Получить оригинальные лекцию, ДЗ, критерии и результат проверки именно этого потока;OPEN
+U05;LLD: компоненты и взаимодействия;DERIVATIVE_ONLY_PRIMARY_NOT_VERIFIED;Получить оригинальные лекцию, ДЗ, критерии и результат проверки именно этого потока;OPEN
+U06;RAG и продвинутые варианты;DERIVATIVE_ONLY_PRIMARY_NOT_VERIFIED;Получить оригинальные лекцию, ДЗ, критерии и результат проверки именно этого потока;OPEN
+U07;AI Agents и Multi-Agent Systems;DERIVATIVE_ONLY_PRIMARY_NOT_VERIFIED;Получить оригинальные лекцию, ДЗ, критерии и результат проверки именно этого потока;OPEN
+U08;Architecture Decision Records;DERIVATIVE_ONLY_PRIMARY_NOT_VERIFIED;Получить оригинальные лекцию, ДЗ, критерии и результат проверки именно этого потока;OPEN
+U09;Верификация / CTO Challenge;DERIVATIVE_ONLY_PRIMARY_NOT_VERIFIED;Получить оригинальные лекцию, ДЗ, критерии и результат проверки именно этого потока;OPEN
+U10;Техдолг и надзор;DERIVATIVE_ONLY_PRIMARY_NOT_VERIFIED;Получить оригинальные лекцию, ДЗ, критерии и результат проверки именно этого потока;OPEN
+U11;Интеграции и AI-стандарты;DERIVATIVE_ONLY_PRIMARY_NOT_VERIFIED;Получить оригинальные лекцию, ДЗ, критерии и результат проверки именно этого потока;OPEN
+U12;Архитектура данных;DERIVATIVE_ONLY_PRIMARY_NOT_VERIFIED;Получить оригинальные лекцию, ДЗ, критерии и результат проверки именно этого потока;OPEN
+U13;Качество GenAI;DERIVATIVE_ONLY_PRIMARY_NOT_VERIFIED;Получить оригинальные лекцию, ДЗ, критерии и результат проверки именно этого потока;OPEN
+U14;Security by Design;DERIVATIVE_ONLY_PRIMARY_NOT_VERIFIED;Получить оригинальные лекцию, ДЗ, критерии и результат проверки именно этого потока;OPEN
+U15;Observability;DERIVATIVE_ONLY_PRIMARY_NOT_VERIFIED;Получить оригинальные лекцию, ДЗ, критерии и результат проверки именно этого потока;OPEN
+U16;Sizing приложений и данных;DERIVATIVE_ONLY_PRIMARY_NOT_VERIFIED;Получить оригинальные лекцию, ДЗ, критерии и результат проверки именно этого потока;OPEN
+U17;Sizing и инференс LLM;DERIVATIVE_ONLY_PRIMARY_NOT_VERIFIED;Получить оригинальные лекцию, ДЗ, критерии и результат проверки именно этого потока;OPEN
+U18;IaC и CI/CD;DERIVATIVE_ONLY_PRIMARY_NOT_VERIFIED;Получить оригинальные лекцию, ДЗ, критерии и результат проверки именно этого потока;OPEN
+U19;MLOps;DERIVATIVE_ONLY_PRIMARY_NOT_VERIFIED;Получить оригинальные лекцию, ДЗ, критерии и результат проверки именно этого потока;OPEN
+U20;Production deployment;DERIVATIVE_ONLY_PRIMARY_NOT_VERIFIED;Получить оригинальные лекцию, ДЗ, критерии и результат проверки именно этого потока;OPEN
+U21;HA и DR;DERIVATIVE_ONLY_PRIMARY_NOT_VERIFIED;Получить оригинальные лекцию, ДЗ, критерии и результат проверки именно этого потока;OPEN
+U22;Serverless vs Kubernetes;DERIVATIVE_ONLY_PRIMARY_NOT_VERIFIED;Получить оригинальные лекцию, ДЗ, критерии и результат проверки именно этого потока;OPEN
+U23;EDA для AI;DERIVATIVE_ONLY_PRIMARY_NOT_VERIFIED;Получить оригинальные лекцию, ДЗ, критерии и результат проверки именно этого потока;OPEN
+U24;High-load / Low-latency;DERIVATIVE_ONLY_PRIMARY_NOT_VERIFIED;Получить оригинальные лекцию, ДЗ, критерии и результат проверки именно этого потока;OPEN
+U25;Hybrid / Multi-cloud;DERIVATIVE_ONLY_PRIMARY_NOT_VERIFIED;Получить оригинальные лекцию, ДЗ, критерии и результат проверки именно этого потока;OPEN
+U26;Multi-tenancy AI SaaS;DERIVATIVE_ONLY_PRIMARY_NOT_VERIFIED;Получить оригинальные лекцию, ДЗ, критерии и результат проверки именно этого потока;OPEN
+U27;Federated Learning / Privacy;DERIVATIVE_ONLY_PRIMARY_NOT_VERIFIED;Получить оригинальные лекцию, ДЗ, критерии и результат проверки именно этого потока;OPEN
+U28;FinOps архитектура;DERIVATIVE_ONLY_PRIMARY_NOT_VERIFIED;Получить оригинальные лекцию, ДЗ, критерии и результат проверки именно этого потока;OPEN
+U29;Технологический радар;DERIVATIVE_ONLY_PRIMARY_NOT_VERIFIED;Получить оригинальные лекцию, ДЗ, критерии и результат проверки именно этого потока;OPEN
+U30;Ethical AI и Governance;PRIMARY_SLIDE_TEXT_REVIEWED_VISUAL_GAPS_REMAIN;Сверить визуалы 40–41, с.51 и получить проверку домашней работы;OPEN
+U31;API как продукт;DERIVATIVE_ONLY_PRIMARY_NOT_VERIFIED;Получить оригинальные лекцию, ДЗ, критерии и результат проверки именно этого потока;OPEN

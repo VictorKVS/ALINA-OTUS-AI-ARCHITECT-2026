@@ -1,0 +1,258 @@
+﻿=== ПРОВЕРКА ИСХОДНОГО КАТАЛОГА ===
+Путь: C:\Users\1\Downloads\ALINA_OTUS_AI_Architect
+Существует: False
+=== НЕДОСТАЮЩИЕ ДОКУМЕНТЫ ===
+False | C:\Users\1\Downloads\ALINA_OTUS_AI_Architect\docs\requirements\PROJECT_CONCEPT.md
+False | C:\Users\1\Downloads\ALINA_OTUS_AI_Architect\docs\requirements\SYSTEM_SCOPE.md
+False | C:\Users\1\Downloads\ALINA_OTUS_AI_Architect\docs\requirements\RTM.md
+False | C:\Users\1\Downloads\ALINA_OTUS_AI_Architect\docs\architecture\ARCHITECTURE.md
+False | C:\Users\1\Downloads\ALINA_OTUS_AI_Architect\docs\architecture\adr\ADR_REGISTER.md
+False | C:\Users\1\Downloads\ALINA_OTUS_AI_Architect\docs\economics\TCO_MODEL.md
+False | C:\Users\1\Downloads\ALINA_OTUS_AI_Architect\docs\security\THREAT_MODEL.md
+False | C:\Users\1\Downloads\ALINA_OTUS_AI_Architect\docs\testing\TEST_PLAN.md
+False | C:\Users\1\Downloads\ALINA_OTUS_AI_Architect\docs\audit\DEFECT_REGISTER_001.csv
+False | C:\Users\1\Downloads\ALINA_OTUS_AI_Architect\docs\audit\REUSE_INVENTORY_001.md
+False | F:\ALINA_DESIGN_BASELINE\docs\architecture\ALINA_C4_L1_L2_FULL_MVP_v0.1.md
+False | F:\ALINA_DESIGN_BASELINE\docs\architecture\ALINA_PROGRAM_BLOCKS_AND_BUILD_PLAN_v0.1.md
+False | F:\ALINA_DESIGN_BASELINE\docs\architecture\FATHER_ALINA_L3_SEQUENCE_DFD_ER_DEPLOYMENT_v0.1.md
+
+=== F:\ALINA_OTUS_SUBMISSION\ALINA_OTUS_CANDIDATE_20261216-151934-028363\sources\demo\docs\defense\M1_BASELINE_20261213-164109-021531\M1_DEFENSE.md ===
+# ALINA M1 — защищённая платформа анализа корпоративных знаний
+
+## Результат
+- Сквозное испытание DEMO-09.4.3: 14/14 PASS.
+- Обработка документов CMP04 DEMO-09.3.3: 15/15 PASS.
+- Ранее CMP13/HTTP/ACL/observability: 65/65 PASS.
+- Ни одна экспериментальная запись не утверждена как знание.
+- Публичный запрос: 0.8 сек. в одном измерении, не SLA.
+- Найдено векторов: 1; расширение графа: 0 в этом публичном запросе.
+
+## Сценарий
+1. Синтетический TXT → блок с локатором и SHA-256.
+2. Qwen3:8b → структурированное отношение; проверка источника.
+3. Временные PostgreSQL, Neo4j, Qdrant; BGE-M3, 1024.
+4. Контроль прав A и B перед выдачей доказательств.
+5. LangGraph → детерминированное заключение CMP13 или отказ.
+6. Успешное удаление объектов эксперимента.
+
+Фактический открытый ответ: Project Orion | is | a synthetic ALINA training project [S1]
+
+## Честная граница M1
+Код не расширяется до подготовки защиты. Наука/книги/OTUS и ГОСТ —
+методологические основания; точная нормативная применимость и постатейная
+трассировка подлежат отдельной проверке. Не заявляется сертификация.
+Данные синтетические, нет независимой квалификации, нагрузки и полного sandbox.
+Граф в испытании временный; визуализация среза для сайта не является живой БД.
+15/15, 14/14, 65/65 относятся к разным наборам испытаний и не суммируются
+как уникальные тесты. Визуальная приёмка Grafana и корреляция с изолированным
+экспортёром ограничены. Все алгоритмы CMP01–CMP22 не реализованы.
+
+=== F:\ALINA_OTUS_SUBMISSION\ALINA_OTUS_CANDIDATE_20261216-151934-028363\sources\demo\docs\defense\M1_BASELINE_20261213-164109-021531\M1_TRACEABILITY.md ===
+# Матрица прослеживаемости ALINA M1 v0.1
+
+Основание: ALINA_PROGRAM_BLOCKS_AND_BUILD_PLAN_v0.1.md, C4, L3; статусы — рабочий срез, а не полная реализация всех внутренних ALG. Позиции CMP11–16, частичные CMP03/08/14/18 — разрыв между проектным MVP и M1. Детальная RTM на уровне каждого ALG остаётся предметом ревью.
+
+| CMP | Наименование по проекту | Статус M1 | Код/механизм | Испытание | Рабочий срез | Ограничение / развитие |
+| --- | --- | --- | --- | --- | --- | --- |
+| CMP-01 | User/API Gateway | M1_TESTED_SUBSET | demo_secure_http.py | M1-09,10,12,13; CMP13 HTTP | HTTP, аутентификация, отказ без токена | Полный gateway, rate, tenant, upload |
+| CMP-02 | Identity / Policy Engine | M1_TESTED_SUBSET | demo_auth.py; e2e_acl_registry.py; demo_policy.py | M1-06,09–13 | ACL и пересечение разрешений; A/B | Конкурентный отзыв, epoch, production identity |
+| CMP-03 | Source Registry | M1_PARTIAL | demo_cmp04_m1_en.py: fixture_source | M1-02,05; CMP04 PARSE-03,09 | Паспорт синтетического источника, SHA-256 | Реестр редакций, права и неизменяемое долговременное хранилище |
+| CMP-04 | Multimodal Parser | M1_TESTED_SUBSET | demo_cmp04_m1_en.py; demo_cmp04_ocr_en | CMP04 PARSE-01–15; M1-02,03 | PDF, TXT, MD, en-US OCR; сквозной TXT | Sandbox, layout, многоязычный OCR, epoch |
+| CMP-05 | Evidence Extractor | M1_TESTED_SUBSET | demo_knowledge.py; ALINA_M1_FINAL_RETEST_2.py: candidate | M1-04,05; CMP04 PARSE-15 | Qwen3:8b, структурированные отношения, цитата; кандидаты | Общая точность, профиль предметной области, экспертное утверждение |
+| CMP-06 | Graph Builder | M1_TESTED_SUBSET | ALINA_M1_FINAL_RETEST_2.py: isolated Neo4j; demo_storage.py (pattern) | M1-07 | Граф двух отношений, смежность; временные данные | Постоянные snapshots, конфликты, масштабирование |
+| CMP-07 | Embedding / Indexer | M1_TESTED_SUBSET | ALINA_M1_FINAL_RETEST_2.py: BGE-M3/Qdrant; demo_storage.py (pattern) | M1-08 | 2 вектора по 1024, scoped id | Версионность индекса, отзыв, batch isolation |
+| CMP-08 | Retrieval Planner | M1_PARTIAL | demo_workflow.py; e2e_secure_retrieval.py | M1-10–13; CMP13 WF | Фиксированная стратегия, ограниченный workflow | Самостоятельный RetrievalPlan и выбор стратегии |
+| CMP-09 | Graph/Vector Retriever | M1_TESTED_SUBSET | e2e_secure_retrieval.py; isolated_retrieval.py | M1-07,11–13 | Qdrant, Neo4j, фильтрация ACL; публичное расширение 0 | Полные GraphPathProof, cache/summary policy |
+| CMP-10 | Agent Workflow / Planner | M1_TESTED_SUBSET | demo_workflow.py; e2e_secure_workflow.py | M1-10–13; CMP13 WF-01–05 | LangGraph PLAN→GRAPHRAG→VALIDATE→EXPERT_REVIEW | Долговременные checkpoints, инструменты, управление агентами |
+| CMP-11 | Prompt Designer | DESIGN_ONLY_FOR_M1 | Не подтверждено | NOT_PERFORMED | Не включён в сценарий | Конструирование и утверждение PromptCandidate |
+| CMP-12 | RAG Profile Designer | DESIGN_ONLY_FOR_M1 | Не подтверждено | NOT_PERFORMED | Используется фиксированный профиль | Сравнение профилей RAG на DEV/TEST |
+| CMP-13 | Quality/Evidence Validator | M1_TESTED_SUBSET | demo_grounding.py; demo_grounded_answer.py; demo_intent_resolver.py | M1-05,10,12,13; CMP13 65/65 | Строгое сопоставление источника, отказ; ограниченная онтология | Общая семантическая точность, независимая экспертиза |
+| CMP-14 | KB Lifecycle Manager | M1_PARTIAL | candidate REVIEW_REQUIRED | M1-04,05,14 | Кандидат не опубликован, approved=0 | Maker-checker, версия KB, промышленный отзыв |
+| CMP-15 | Agent Config Registry | DESIGN_ONLY_FOR_M1 | Не подтверждено | NOT_PERFORMED | Не включён в сценарий | AgentDesignManifest и rollback |
+| CMP-16 | Agent Knowledge API | DESIGN_ONLY_FOR_M1 | Не подтверждено отдельным API | NOT_PERFORMED | Есть пользовательский HTTP, не AgentBinding | ScopedKnowledge API для агентов |
+| CMP-17 | Observability / Audit | M1_PARTIAL_EARLIER | demo_telemetry.py; cmp17_live_test.py | CMP13 CMP17 15/15; отдельные испытания | OTel, Jaeger, метрики; ранее | Grafana title only в 65/65, correlation/production audit |
+| CMP-18 | Source/Model/Build Provenance | M1_PARTIAL | SHA-256, отчёты, lock-файлы | M1-01,05; CMP04 PARSE-03 | Контроль источников и baseline | Подписанный релиз, SBOM и build provenance |
+| CMP-19 | Professional Profile Factory | TARGET_FULL | Проект | NOT_PERFORMED | Вне M1 | Профили компетенций |
+| CMP-20 | Expert Commissions and Research Lab | TARGET_FULL | Проект | NOT_PERFORMED | Вне M1 | Экспертные комиссии и независимость |
+| CMP-21 | Forecast/Backtesting | TARGET_FULL | Проект | NOT_PERFORMED | Вне M1 | Прогноз и временное тестирование |
+| CMP-22 | Knowledge Package Export | TARGET_FULL | Проект | NOT_PERFORMED | Вне M1 | Контролируемый экспорт |
+
+## Контроль проектных документов
+
+| Файл | Рассмотренный SHA256 | Текущий SHA256 | Статус |
+| --- | --- | --- | --- |
+| ALINA_PROGRAM_BLOCKS_AND_BUILD_PLAN_v0.1.md | 2bf231abdc59ee4b6d120f26e80d54768caf2282782e121df14c4c6e169fb78d | 2bf231abdc59ee4b6d120f26e80d54768caf2282782e121df14c4c6e169fb78d | MATCH |
+| ALINA_C4_L1_L2_FULL_MVP_v0.1.md | fd11e95e15b06cae5ab0a6fee5ee981bdb659e19d0299c1176567b99dbdb2ea3 | fd11e95e15b06cae5ab0a6fee5ee981bdb659e19d0299c1176567b99dbdb2ea3 | MATCH |
+| FATHER_ALINA_L3_SEQUENCE_DFD_ER_DEPLOYMENT_v0.1.md | 3974f27b290c3428afbf23f5ebfe347299d9d530221dfd18e5f99b07a1f1bc13 | 3974f27b290c3428afbf23f5ebfe347299d9d530221dfd18e5f99b07a1f1bc13 | MATCH |
+
+=== F:\ALINA_OTUS_SUBMISSION\ALINA_OTUS_CANDIDATE_20261216-151934-028363\sources\demo\docs\defense\M1_BASELINE_20261213-164109-021531\M1_M5_ROADMAP.md ===
+# Дорожная карта ALINA (предложение для защиты)
+
+| Уровень | Инженерное содержание | Условие перехода |
+|---|---|---|
+| M1 | Проверенный минимальный сквозной сценарий + сайт + комплект защиты | Приёмка владельцем, показ источника, графа, отказа и ограничения |
+| M2 | Повторяемый рабочий прототип: ingestion, профили OCR, постоянное хранение, RTM | Реальный разрешённый корпус, регрессия, управляемые ошибки |
+| M3 | Жизненный цикл знаний и агентов CMP11–16, качество, независимый набор тестов | Версионность, maker-checker, контролируемый выпуск |
+| M4 | Эксплуатационная зрелость: ИБ, нагрузка, восстановление, наблюдаемость и supply chain | Критерии эксплуатации и оценка рисков |
+| M5 | Полная целевая архитектура CMP19–22, проверенные профили, комиссии, прогноз, экспорт | Независимая квалификация по утверждённым критериям |
+
+План предложен; сроки, ресурсы, порядок реализации уровней требуют согласования.
+Никакой уровень не объявляется достигнутым без доказательств.
+
+=== F:\ALINA_OTUS_SUBMISSION\ALINA_OTUS_CANDIDATE_20261216-151934-028363\sources\demo\docs\defense\M1_BASELINE_20261213-164109-021531\evidence\m1_final_report.json ===
+{
+  "stage": "DEMO-09.4.3",
+  "status": "PASS",
+  "tests": [
+    {
+      "id": "M1-01 BASELINE",
+      "status": "PASS"
+    },
+    {
+      "id": "M1-02 REAL_CMP04_NEW_DOCUMENTS",
+      "status": "PASS"
+    },
+    {
+      "id": "M1-03 CMP04_RESULT_SCHEMA",
+      "status": "PASS"
+    },
+    {
+      "id": "M1-04 REAL_CMP05_CANDIDATES",
+      "status": "PASS"
+    },
+    {
+      "id": "M1-05 EXACT_PROVENANCE_AND_GROUNDING",
+      "status": "PASS"
+    },
+    {
+      "id": "M1-06 POSTGRES_AND_ACL",
+      "status": "PASS"
+    },
+    {
+      "id": "M1-07 GRAPH_RELATIONS_AND_ADJACENCY",
+      "status": "PASS"
+    },
+    {
+      "id": "M1-08 BGE_M3_QDRANT",
+      "status": "PASS"
+    },
+    {
+      "id": "M1-09 UNAUTHENTICATED_DENIED",
+      "status": "PASS"
+    },
+    {
+      "id": "M1-10 A_AUTHORIZED_CITED_ANSWER",
+      "status": "PASS"
+    },
+    {
+      "id": "M1-11 B_DENIED_GRAPH_CONTEXT",
+      "status": "PASS"
+    },
+    {
+      "id": "M1-12 B_SAFE_ABSTENTION",
+      "status": "PASS"
+    },
+    {
+      "id": "M1-13 B_PUBLIC_CITED_ANSWER",
+      "status": "PASS"
+    },
+    {
+      "id": "M1-14 ISOLATED_STORAGE_CLEANUP",
+      "status": "PASS"
+    }
+  ],
+  "passed": 14,
+  "total": 14,
+  "scope": "SYNTHETIC_SEQUENTIAL_REAL_HTTP_AND_LOCAL_MODELS",
+  "qualification": "NOT_PERFORMED",
+  "approved_knowledge": 0,
+  "input_formats": [
+    "TXT"
+  ],
+  "cmp05_extraction": "REAL_LLM_STRUCTURED_ONTOLOGY_PROFILE",
+  "previous_attempt": {
+    "run_id": "95046be9e47b4cda",
+    "passed": 3,
+    "total": 14,
+    "error": "TEST_FIXTURE_ORACLE_MISMATCH; model returned full source object"
+  },
+  "ocr": "PREVIOUS_CMP04_15_OF_15_NOT_REEXECUTED",
+  "cleanup": {
+    "postgres_temp_connection": "CLOSED_ROLLED_BACK",
+    "neo4j": "REMOVED",
+    "qdrant": "REMOVED"
+  },
+  "run_id": "e2e2ef2c070549d9",
+  "baseline": {
+    "demo_cmp04_m1_en.py": "52cda37e107e30c4813e39ad645139e9936c5f8073e5683ff179c41cc8344476",
+    "demo_knowledge.py": "d62fd65af2391ba5358fd8d4548ca2f366345d17164022bb5485271c4d95ef25",
+    "demo_storage.py": "fba2c36bebfd1fca0b7a5c11e82c972b5a049b2be157e792c2d3e05c3cbdf02e",
+    "e2e_acl_registry.py": "dc8f90b63c640bad059551e4345378cc3b1f22da2517c59071c12e3a4d6ca1a6",
+    "e2e_secure_retrieval.py": "c73dd51f32d09e63871f0f57c9ff5dbf5ee2a47b82c1028d084cc682a67ff9ec",
+    "demo_graphrag.py": "26b5c6f5133c70cebebd223df1a4fe5f4e48e31b7067f4fe03fe29f2c30e5650",
+    "e2e_secure_workflow.py": "348e8f4f54b9e478a3dbfda78eff5758f8c3e61acb6531da3ac0b446d020d5d0",
+    "demo_workflow.py": "ab5421ade6420aa6abd4966330aa047456e71a536f006e43e122dc0ad43ef1eb",
+    "demo_grounded_answer.py": "ce7fe3230a797d003bf545d829268ed50705a18df4581aef9ad9acc15b2a2b05",
+    "demo_intent_resolver.py": "6b1e787449ae105d8cca36807b25122b11d2fa9d570dcba10ebbc107f54480f1",
+    "demo_secure_http.py": "cddbff3b57714ef03bcda814f5cd07e60511b001d5a39a76c2a1e9291a8ddae8",
+    "docs/architecture/contracts/alina-core-draft.schema.json": "552fd0ed5b5e1d63eb65b0c1a2c16724ca64394bdbe2eb2557aec77f9338031c"
+  },
+  "baseline_mismatches": [],
+  "prior_cmp04": {
+    "sha256": "aeb75cdf912eb03716cc0b1a9eeb0eab831f72b817877bae7035d668efebeb00",
+    "status": "PASS",
+    "passed": 15,
+    "total": 15,
+    "module_sha256": "52cda37e107e30c4813e39ad645139e9936c5f8073e5683ff179c41cc8344476"
+  },
+  "fixture_manifest": {
+    "public_object": "a synthetic ALINA training project",
+    "public_document_sha256": "dc59429b53e3ce74ae24e5b93694d4c7eeb55eccbf3ccc0d4cf38852efc6f24f",
+    "private_value_sha256": "5d19cc0f05032834b1ff329ea7a3b826300cf498c01b1e8b403d02d0f260604e",
+    "previous_oracle_error": "Expected partial object instead of full source value"
+  },
+  "fixture_oracle_regression": "PASS",
+  "cmp05_model_results": {
+    "is": {
+      "mode": "REAL_LOCAL_LLM_EXPLICIT_ONTOLOGY_SCHEMA",
+      "raw_file": "cmp05_public_model.json",
+      "raw_sha256": "ab20b0e0477c47fd71b011f5283d8c6fc3e35a643eaf4d0f0f91110a3e011878",
+      "relation_count": 1
+    },
+    "has confidential code": {
+      "mode": "REAL_LOCAL_LLM_EXPLICIT_ONTOLOGY_SCHEMA",
+      "raw_file": "cmp05_private_model.json",
+      "raw_sha256": "85a5f5763cc4951f0a60eca2bb5b5ed14a6dd87ed066a8053c14e1ecbd0fe9e8",
+      "relation_count": 1
+    }
+  },
+  "cmp05_public_diagnostic": {
+    "source": "Project Orion is a synthetic ALINA training project.",
+    "raw": {
+      "relations": [
+        {
+          "subject": "Project Orion",
+          "predicate": "is",
+          "object": "a synthetic ALINA training project",
+          "evidence": "Project Orion is a synthetic ALINA training project"
+        }
+      ]
+    }
+  },
+  "grounding_results": {
+    "is": "SUPPORTED",
+    "has confidential code": "SUPPORTED"
+  },
+  "isolated_retrieval_sha256": "d406292957b521eb10f3c1c1c69be580a1ea3dd80d410e95169fcd31683e0227",
+  "a_status": "REVIEW_REQUIRED",
+  "b_status": "INSUFFICIENT_EVIDENCE",
+  "b_public_status": "REVIEW_REQUIRED",
+  "runner_sha256": "766ac7d756d7652a91be902fca009b0036277af234885de6fedc00d23d76b4b0",
+  "architecture_note": "M1 bridge only; synthetic candidate knowledge; review not approval; temporary storage; not production qualification."
+}
+
+=== C:\Users\1\Downloads\ALINA_OTUS_AI_Architect\docs\requirements\PROJECT_CONCEPT.md ===
+NOT_FOUND
+
+=== C:\Users\1\Downloads\ALINA_OTUS_AI_Architect\docs\requirements\SYSTEM_SCOPE.md ===
+NOT_FOUND

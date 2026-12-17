@@ -1,0 +1,59 @@
+{
+  "scope": "SYNTHETIC_SECURITY_REFERENCE_ONLY_NOT_ALINA_RUNTIME",
+  "total": 13,
+  "passed": 13,
+  "cases": [
+    {
+      "id": "SEC-REF-01-permit",
+      "status": "PASS"
+    },
+    {
+      "id": "SEC-REF-02-deny-private",
+      "status": "PASS"
+    },
+    {
+      "id": "SEC-REF-03-dependency-intersection",
+      "status": "PASS"
+    },
+    {
+      "id": "SEC-REF-04-empty-lineage",
+      "status": "PASS"
+    },
+    {
+      "id": "SEC-REF-05-unknown-identity",
+      "status": "PASS"
+    },
+    {
+      "id": "SEC-REF-06-tenant-isolation",
+      "status": "PASS"
+    },
+    {
+      "id": "SEC-REF-07-stale-epoch",
+      "status": "PASS"
+    },
+    {
+      "id": "SEC-REF-08-pdp-failure",
+      "status": "PASS"
+    },
+    {
+      "id": "SEC-REF-09-unknown-action",
+      "status": "PASS"
+    },
+    {
+      "id": "SEC-REF-10-tool-schema",
+      "status": "PASS"
+    },
+    {
+      "id": "SEC-REF-11-maker-checker",
+      "status": "PASS"
+    },
+    {
+      "id": "SEC-REF-12-output-deny",
+      "status": "PASS"
+    },
+    {
+      "id": "SEC-REF-13-audit-allowlist",
+      "status": "PASS"
+    }
+  ]
+}

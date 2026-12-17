@@ -1,0 +1,106 @@
+{
+  "stage": "DEMO-09.3.3",
+  "status": "PASS",
+  "tests": [
+    {
+      "id": "PARSE-01 NATIVE_PDF",
+      "status": "PASS"
+    },
+    {
+      "id": "PARSE-02 PAGE_COVERAGE",
+      "status": "PASS"
+    },
+    {
+      "id": "PARSE-03 PROVENANCE",
+      "status": "PASS"
+    },
+    {
+      "id": "PARSE-04 UTF8_BYTE_OFFSETS",
+      "status": "PASS"
+    },
+    {
+      "id": "PARSE-05 MARKDOWN_RAW",
+      "status": "PASS"
+    },
+    {
+      "id": "PARSE-06 REAL_SCANNED_PDF",
+      "status": "PASS"
+    },
+    {
+      "id": "PARSE-07 OCR_REVIEW_GATE",
+      "status": "PASS"
+    },
+    {
+      "id": "PARSE-08 BLANK_NOT_COMPLETE",
+      "status": "PASS"
+    },
+    {
+      "id": "PARSE-09 HASH_MISMATCH",
+      "status": "PASS"
+    },
+    {
+      "id": "PARSE-10 INVALID_UTF8",
+      "status": "PASS"
+    },
+    {
+      "id": "PARSE-11 PAGE_LIMIT",
+      "status": "PASS"
+    },
+    {
+      "id": "PARSE-12 LOCAL_SCOPE_DENY_BEFORE_READ",
+      "status": "PASS"
+    },
+    {
+      "id": "PARSE-13 INVALID_PDF",
+      "status": "PASS"
+    },
+    {
+      "id": "PARSE-14 CMP04_RESULT_SCHEMA",
+      "status": "PASS"
+    },
+    {
+      "id": "PARSE-15 REAL_CMP05_HANDOFF",
+      "status": "PASS"
+    }
+  ],
+  "passed": 15,
+  "total": 15,
+  "qualification": "NOT_PERFORMED",
+  "scope": {
+    "corpus": "GENERATED_SYNTHETIC_ONLY",
+    "sandbox": "NOT_PERFORMED",
+    "cmp02_epoch": "NOT_INTEGRATED",
+    "graph_store": "NOT_MODIFIED",
+    "ocr": "REAL_WINDOWS_OCR_EXPLICIT_EN_US",
+    "ocr_approval": "NOT_PERFORMED",
+    "blank_negative": "CONTROLLED_STUB",
+    "cmp05": "REAL_LOCAL_LLM_CANDIDATE_ONLY"
+  },
+  "core_schema_sha256": "552fd0ed5b5e1d63eb65b0c1a2c16724ca64394bdbe2eb2557aec77f9338031c",
+  "core_schema_matches_reviewed": true,
+  "ocr_profile_hashes": {
+    "ocr.py": "54e5e42984860239fff86194dad899a162c429d2751753e00a080e5383f4f6e7",
+    "ocr.ps1": "d6f863beb96be81b8f205cc3edb74939e47c68a63a4291b94ab29dc193ae379f"
+  },
+  "engine_provenance": {
+    "ocr_py_sha256": "54e5e42984860239fff86194dad899a162c429d2751753e00a080e5383f4f6e7",
+    "ocr_ps1_sha256": "b70f7e1e744d782ae3c43bd911908ad1221b9148aed8cc1517bdd12941e5893d",
+    "platform": "10.0.26300",
+    "engine": "WINDOWS_OCR_EXPLICIT_PROFILE",
+    "language": "en-US",
+    "ocr_profile_hashes": {
+      "ocr.py": "54e5e42984860239fff86194dad899a162c429d2751753e00a080e5383f4f6e7",
+      "ocr.ps1": "d6f863beb96be81b8f205cc3edb74939e47c68a63a4291b94ab29dc193ae379f"
+    },
+    "ocr_model_digest": "NOT_AVAILABLE"
+  },
+  "module_sha256": "52cda37e107e30c4813e39ad645139e9936c5f8073e5683ff179c41cc8344476",
+  "adr": "F:\\ALINA_DEMO\\data\\cmp04-m1\\20261213-151839-114605\\ADR-DEMO-CMP04-002.md",
+  "original_scan_sha256": "c2b633aae7249738849301529ad08774eea6f5e306b0cdb9bc7669a3a99646ff",
+  "ocr_recognized_text": "Project Vega is a training project.",
+  "ocr_non_ascii_codepoints": [],
+  "schema_nonconforming_result_indices": [],
+  "candidate_count": 1,
+  "approved_knowledge": 0,
+  "ocr_defect_status": "CORRECTION_TESTED"
+}

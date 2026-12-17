@@ -1,0 +1,20 @@
+{
+  "event": "EXP-04",
+  "parent": "EXP-03",
+  "status": "TECHNICAL_SPEC_ADR_DRAFT_REVIEW_REQUIRED",
+  "verified_parent_entries": 145,
+  "technical_requirement_candidates": 34,
+  "adr_candidates": 12,
+  "system_requirements_mapped": 34,
+  "requirement_adr_links": 122,
+  "cost_driver_records": 12,
+  "historical_artifacts_hash_verified": 25,
+  "research_ids_mapped": 14,
+  "checked_markdown_files": 31,
+  "new_adrs_approved": 0,
+  "functional_tests_run": false,
+  "benchmark_run": false,
+  "cost_estimate_run": false,
+  "publication_approved": false,
+  "created_at": "2026-12-16T16:06:57.416571+03:00"
+}

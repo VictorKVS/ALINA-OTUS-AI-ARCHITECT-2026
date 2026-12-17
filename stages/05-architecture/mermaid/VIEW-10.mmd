@@ -1,0 +1,12 @@
+flowchart LR
+  S[SourceVersion and ACL] -->|CONTAINS| B[ContentBlock and Locator]
+  B -->|SUPPORTS| E[EvidenceLink]
+  E -->|SUPPORTS| C[Claim candidate]
+  C -->|SUBJECT| X[Entity A]
+  C -->|OBJECT| Y[Entity B]
+  X -->|Relation with claim provenance| Y
+  B -->|DERIVED| V[Vector reference]
+  E -->|MEMBER OF| K[KBVersion candidate]
+  K -->|Review decision| AP[Approved version]
+  S -.->|Revocation invalidates derived access| K
+  S -.->|Version and ACL lineage| V

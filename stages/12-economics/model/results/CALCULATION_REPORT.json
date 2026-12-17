@@ -1,0 +1,537 @@
+{
+  "scope": "SCENARIO_ESTIMATE_NOT_ACTUAL_COST_OR_ROI",
+  "inputs_sha256": "f020088dff3b62f15687a50b8a734328d9e088c83f0d437cb4d14e9d5cd897bc",
+  "calculator_sha256": "1cfefa1778a40ac94fae296e53cee1af86db10e399118a0ee10f7797e1c231a7",
+  "status": "PASS",
+  "passed": 65,
+  "total": 65,
+  "checks": [
+    {
+      "id": "LOW-M2-WP_SUM",
+      "status": "PASS"
+    },
+    {
+      "id": "LOW-M2-INVEST",
+      "status": "PASS"
+    },
+    {
+      "id": "LOW-M2-OPEX_SUM",
+      "status": "PASS"
+    },
+    {
+      "id": "LOW-M2-TCO",
+      "status": "PASS"
+    },
+    {
+      "id": "LOW-M3-WP_SUM",
+      "status": "PASS"
+    },
+    {
+      "id": "LOW-M3-INVEST",
+      "status": "PASS"
+    },
+    {
+      "id": "LOW-M3-OPEX_SUM",
+      "status": "PASS"
+    },
+    {
+      "id": "LOW-M3-TCO",
+      "status": "PASS"
+    },
+    {
+      "id": "LOW-M4-WP_SUM",
+      "status": "PASS"
+    },
+    {
+      "id": "LOW-M4-INVEST",
+      "status": "PASS"
+    },
+    {
+      "id": "LOW-M4-OPEX_SUM",
+      "status": "PASS"
+    },
+    {
+      "id": "LOW-M4-TCO",
+      "status": "PASS"
+    },
+    {
+      "id": "LOW-M5-WP_SUM",
+      "status": "PASS"
+    },
+    {
+      "id": "LOW-M5-INVEST",
+      "status": "PASS"
+    },
+    {
+      "id": "LOW-M5-OPEX_SUM",
+      "status": "PASS"
+    },
+    {
+      "id": "LOW-M5-TCO",
+      "status": "PASS"
+    },
+    {
+      "id": "LOW-CUMULATIVE",
+      "status": "PASS"
+    },
+    {
+      "id": "BASE-M2-WP_SUM",
+      "status": "PASS"
+    },
+    {
+      "id": "BASE-M2-INVEST",
+      "status": "PASS"
+    },
+    {
+      "id": "BASE-M2-OPEX_SUM",
+      "status": "PASS"
+    },
+    {
+      "id": "BASE-M2-TCO",
+      "status": "PASS"
+    },
+    {
+      "id": "BASE-M3-WP_SUM",
+      "status": "PASS"
+    },
+    {
+      "id": "BASE-M3-INVEST",
+      "status": "PASS"
+    },
+    {
+      "id": "BASE-M3-OPEX_SUM",
+      "status": "PASS"
+    },
+    {
+      "id": "BASE-M3-TCO",
+      "status": "PASS"
+    },
+    {
+      "id": "BASE-M4-WP_SUM",
+      "status": "PASS"
+    },
+    {
+      "id": "BASE-M4-INVEST",
+      "status": "PASS"
+    },
+    {
+      "id": "BASE-M4-OPEX_SUM",
+      "status": "PASS"
+    },
+    {
+      "id": "BASE-M4-TCO",
+      "status": "PASS"
+    },
+    {
+      "id": "BASE-M5-WP_SUM",
+      "status": "PASS"
+    },
+    {
+      "id": "BASE-M5-INVEST",
+      "status": "PASS"
+    },
+    {
+      "id": "BASE-M5-OPEX_SUM",
+      "status": "PASS"
+    },
+    {
+      "id": "BASE-M5-TCO",
+      "status": "PASS"
+    },
+    {
+      "id": "BASE-CUMULATIVE",
+      "status": "PASS"
+    },
+    {
+      "id": "HIGH-M2-WP_SUM",
+      "status": "PASS"
+    },
+    {
+      "id": "HIGH-M2-INVEST",
+      "status": "PASS"
+    },
+    {
+      "id": "HIGH-M2-OPEX_SUM",
+      "status": "PASS"
+    },
+    {
+      "id": "HIGH-M2-TCO",
+      "status": "PASS"
+    },
+    {
+      "id": "HIGH-M3-WP_SUM",
+      "status": "PASS"
+    },
+    {
+      "id": "HIGH-M3-INVEST",
+      "status": "PASS"
+    },
+    {
+      "id": "HIGH-M3-OPEX_SUM",
+      "status": "PASS"
+    },
+    {
+      "id": "HIGH-M3-TCO",
+      "status": "PASS"
+    },
+    {
+      "id": "HIGH-M4-WP_SUM",
+      "status": "PASS"
+    },
+    {
+      "id": "HIGH-M4-INVEST",
+      "status": "PASS"
+    },
+    {
+      "id": "HIGH-M4-OPEX_SUM",
+      "status": "PASS"
+    },
+    {
+      "id": "HIGH-M4-TCO",
+      "status": "PASS"
+    },
+    {
+      "id": "HIGH-M5-WP_SUM",
+      "status": "PASS"
+    },
+    {
+      "id": "HIGH-M5-INVEST",
+      "status": "PASS"
+    },
+    {
+      "id": "HIGH-M5-OPEX_SUM",
+      "status": "PASS"
+    },
+    {
+      "id": "HIGH-M5-TCO",
+      "status": "PASS"
+    },
+    {
+      "id": "HIGH-CUMULATIVE",
+      "status": "PASS"
+    },
+    {
+      "id": "M2-ORDER",
+      "status": "PASS"
+    },
+    {
+      "id": "M2-OPEX_ORDER",
+      "status": "PASS"
+    },
+    {
+      "id": "M3-ORDER",
+      "status": "PASS"
+    },
+    {
+      "id": "M3-OPEX_ORDER",
+      "status": "PASS"
+    },
+    {
+      "id": "M4-ORDER",
+      "status": "PASS"
+    },
+    {
+      "id": "M4-OPEX_ORDER",
+      "status": "PASS"
+    },
+    {
+      "id": "M5-ORDER",
+      "status": "PASS"
+    },
+    {
+      "id": "M5-OPEX_ORDER",
+      "status": "PASS"
+    },
+    {
+      "id": "PILOT-BENEFIT_BOUND",
+      "status": "PASS"
+    },
+    {
+      "id": "DEPARTMENT-BENEFIT_BOUND",
+      "status": "PASS"
+    },
+    {
+      "id": "ENTERPRISE_ILLUSTRATIVE-BENEFIT_BOUND",
+      "status": "PASS"
+    },
+    {
+      "id": "GPU-720H-PRICE_ANCHOR",
+      "status": "PASS"
+    },
+    {
+      "id": "ALL_WP_COSTED_ONCE_PER_CASE",
+      "status": "PASS"
+    },
+    {
+      "id": "TCO_ROWS",
+      "status": "PASS"
+    }
+  ],
+  "maturity_rows": [
+    {
+      "case": "LOW",
+      "stage": "M2",
+      "wp_count": 6,
+      "person_hours": 2000,
+      "person_months_120h": 16.67,
+      "parallel_productive_fte_assumed": 3,
+      "build_months_lower_bound": 6,
+      "development_labor_rub": 4554640,
+      "incremental_capex_rub": 44000,
+      "one_off_external_rub": 50000,
+      "build_environment_rub": 72000,
+      "contingency_rub": 472064,
+      "increment_to_maturity_rub": 5192704,
+      "cumulative_investment_from_M1_rub": 5192704,
+      "endpoint_support_labor_rub_month": 149600,
+      "endpoint_nonlabor_rub_month": 2419,
+      "endpoint_opex_rub_month": 152019,
+      "endpoint_opex_12m_rub": 1824228,
+      "tco_12m_after_target_rub": 7016932,
+      "tco_36m_after_target_rub": 10665388
+    },
+    {
+      "case": "LOW",
+      "stage": "M3",
+      "wp_count": 3,
+      "person_hours": 1313,
+      "person_months_120h": 10.94,
+      "parallel_productive_fte_assumed": 3,
+      "build_months_lower_bound": 4,
+      "development_labor_rub": 3007810,
+      "incremental_capex_rub": 205000,
+      "one_off_external_rub": 80000,
+      "build_environment_rub": 80000,
+      "contingency_rub": 337281,
+      "increment_to_maturity_rub": 3710091,
+      "cumulative_investment_from_M1_rub": 8902795,
+      "endpoint_support_labor_rub_month": 269280,
+      "endpoint_nonlabor_rub_month": 6252,
+      "endpoint_opex_rub_month": 275532,
+      "endpoint_opex_12m_rub": 3306384,
+      "tco_12m_after_target_rub": 12209179,
+      "tco_36m_after_target_rub": 18821947
+    },
+    {
+      "case": "LOW",
+      "stage": "M4",
+      "wp_count": 5,
+      "person_hours": 2464,
+      "person_months_120h": 20.53,
+      "parallel_productive_fte_assumed": 4,
+      "build_months_lower_bound": 6,
+      "development_labor_rub": 5704520,
+      "incremental_capex_rub": 2240000,
+      "one_off_external_rub": 300000,
+      "build_environment_rub": 240000,
+      "contingency_rub": 848452,
+      "increment_to_maturity_rub": 9332972,
+      "cumulative_investment_from_M1_rub": 18235767,
+      "endpoint_support_labor_rub_month": 626790,
+      "endpoint_nonlabor_rub_month": 67541,
+      "endpoint_opex_rub_month": 694331,
+      "endpoint_opex_12m_rub": 8331972,
+      "tco_12m_after_target_rub": 26567739,
+      "tco_36m_after_target_rub": 43231683
+    },
+    {
+      "case": "LOW",
+      "stage": "M5",
+      "wp_count": 4,
+      "person_hours": 2420,
+      "person_months_120h": 20.17,
+      "parallel_productive_fte_assumed": 4,
+      "build_months_lower_bound": 6,
+      "development_labor_rub": 5370640,
+      "incremental_capex_rub": 230000,
+      "one_off_external_rub": 150000,
+      "build_environment_rub": 180000,
+      "contingency_rub": 593064,
+      "increment_to_maturity_rub": 6523704,
+      "cumulative_investment_from_M1_rub": 24759471,
+      "endpoint_support_labor_rub_month": 891055,
+      "endpoint_nonlabor_rub_month": 86185,
+      "endpoint_opex_rub_month": 977240,
+      "endpoint_opex_12m_rub": 11726880,
+      "tco_12m_after_target_rub": 36486351,
+      "tco_36m_after_target_rub": 59940111
+    },
+    {
+      "case": "BASE",
+      "stage": "M2",
+      "wp_count": 6,
+      "person_hours": 2484,
+      "person_months_120h": 20.7,
+      "parallel_productive_fte_assumed": 3,
+      "build_months_lower_bound": 7,
+      "development_labor_rub": 6652000,
+      "incremental_capex_rub": 71000,
+      "one_off_external_rub": 100000,
+      "build_environment_rub": 175000,
+      "contingency_rub": 1049700,
+      "increment_to_maturity_rub": 8047700,
+      "cumulative_investment_from_M1_rub": 8047700,
+      "endpoint_support_labor_rub_month": 207200,
+      "endpoint_nonlabor_rub_month": 8739,
+      "endpoint_opex_rub_month": 215939,
+      "endpoint_opex_12m_rub": 2591268,
+      "tco_12m_after_target_rub": 10638968,
+      "tco_36m_after_target_rub": 15821504
+    },
+    {
+      "case": "BASE",
+      "stage": "M3",
+      "wp_count": 3,
+      "person_hours": 1632,
+      "person_months_120h": 13.6,
+      "parallel_productive_fte_assumed": 3,
+      "build_months_lower_bound": 5,
+      "development_labor_rub": 4398400,
+      "incremental_capex_rub": 330000,
+      "one_off_external_rub": 150000,
+      "build_environment_rub": 200000,
+      "contingency_rub": 761760,
+      "increment_to_maturity_rub": 5840160,
+      "cumulative_investment_from_M1_rub": 13887860,
+      "endpoint_support_labor_rub_month": 387200,
+      "endpoint_nonlabor_rub_month": 22091,
+      "endpoint_opex_rub_month": 409291,
+      "endpoint_opex_12m_rub": 4911492,
+      "tco_12m_after_target_rub": 18799352,
+      "tco_36m_after_target_rub": 28622336
+    },
+    {
+      "case": "BASE",
+      "stage": "M4",
+      "wp_count": 5,
+      "person_hours": 3064,
+      "person_months_120h": 25.53,
+      "parallel_productive_fte_assumed": 4,
+      "build_months_lower_bound": 7,
+      "development_labor_rub": 8343200,
+      "incremental_capex_rub": 3740000,
+      "one_off_external_rub": 600000,
+      "build_environment_rub": 560000,
+      "contingency_rub": 1986480,
+      "increment_to_maturity_rub": 15229680,
+      "cumulative_investment_from_M1_rub": 29117540,
+      "endpoint_support_labor_rub_month": 916000,
+      "endpoint_nonlabor_rub_month": 150661,
+      "endpoint_opex_rub_month": 1066661,
+      "endpoint_opex_12m_rub": 12799932,
+      "tco_12m_after_target_rub": 41917472,
+      "tco_36m_after_target_rub": 67517336
+    },
+    {
+      "case": "BASE",
+      "stage": "M5",
+      "wp_count": 4,
+      "person_hours": 3012,
+      "person_months_120h": 25.1,
+      "parallel_productive_fte_assumed": 4,
+      "build_months_lower_bound": 7,
+      "development_labor_rub": 7862000,
+      "incremental_capex_rub": 450000,
+      "one_off_external_rub": 350000,
+      "build_environment_rub": 420000,
+      "contingency_rub": 1362300,
+      "increment_to_maturity_rub": 10444300,
+      "cumulative_investment_from_M1_rub": 39561840,
+      "endpoint_support_labor_rub_month": 1300400,
+      "endpoint_nonlabor_rub_month": 205326,
+      "endpoint_opex_rub_month": 1505726,
+      "endpoint_opex_12m_rub": 18068712,
+      "tco_12m_after_target_rub": 57630552,
+      "tco_36m_after_target_rub": 93767976
+    },
+    {
+      "case": "HIGH",
+      "stage": "M2",
+      "wp_count": 6,
+      "person_hours": 3367,
+      "person_months_120h": 28.06,
+      "parallel_productive_fte_assumed": 3,
+      "build_months_lower_bound": 10,
+      "development_labor_rub": 10824600,
+      "incremental_capex_rub": 120000,
+      "one_off_external_rub": 180000,
+      "build_environment_rub": 450000,
+      "contingency_rub": 2893650,
+      "increment_to_maturity_rub": 14468250,
+      "cumulative_investment_from_M1_rub": 14468250,
+      "endpoint_support_labor_rub_month": 344880,
+      "endpoint_nonlabor_rub_month": 21386,
+      "endpoint_opex_rub_month": 366266,
+      "endpoint_opex_12m_rub": 4395192,
+      "tco_12m_after_target_rub": 18863442,
+      "tco_36m_after_target_rub": 27653826
+    },
+    {
+      "case": "HIGH",
+      "stage": "M3",
+      "wp_count": 3,
+      "person_hours": 2210,
+      "person_months_120h": 18.42,
+      "parallel_productive_fte_assumed": 3,
+      "build_months_lower_bound": 7,
+      "development_labor_rub": 7146360,
+      "incremental_capex_rub": 510000,
+      "one_off_external_rub": 280000,
+      "build_environment_rub": 490000,
+      "contingency_rub": 2106590,
+      "increment_to_maturity_rub": 10532950,
+      "cumulative_investment_from_M1_rub": 25001200,
+      "endpoint_support_labor_rub_month": 637200,
+      "endpoint_nonlabor_rub_month": 53796,
+      "endpoint_opex_rub_month": 690996,
+      "endpoint_opex_12m_rub": 8291952,
+      "tco_12m_after_target_rub": 33293152,
+      "tco_36m_after_target_rub": 49877056
+    },
+    {
+      "case": "HIGH",
+      "stage": "M4",
+      "wp_count": 5,
+      "person_hours": 4149,
+      "person_months_120h": 34.58,
+      "parallel_productive_fte_assumed": 4,
+      "build_months_lower_bound": 9,
+      "development_labor_rub": 13560480,
+      "incremental_capex_rub": 6400000,
+      "one_off_external_rub": 1200000,
+      "build_environment_rub": 1350000,
+      "contingency_rub": 5627620,
+      "increment_to_maturity_rub": 28138100,
+      "cumulative_investment_from_M1_rub": 53139300,
+      "endpoint_support_labor_rub_month": 1491360,
+      "endpoint_nonlabor_rub_month": 348114,
+      "endpoint_opex_rub_month": 1839474,
+      "endpoint_opex_12m_rub": 22073688,
+      "tco_12m_after_target_rub": 75212988,
+      "tco_36m_after_target_rub": 119360364
+    },
+    {
+      "case": "HIGH",
+      "stage": "M5",
+      "wp_count": 4,
+      "person_hours": 4078,
+      "person_months_120h": 33.98,
+      "parallel_productive_fte_assumed": 4,
+      "build_months_lower_bound": 9,
+      "development_labor_rub": 12774840,
+      "incremental_capex_rub": 870000,
+      "one_off_external_rub": 700000,
+      "build_environment_rub": 990000,
+      "contingency_rub": 3833710,
+      "increment_to_maturity_rub": 19168550,
+      "cumulative_investment_from_M1_rub": 72307850,
+      "endpoint_support_labor_rub_month": 2117280,
+      "endpoint_nonlabor_rub_month": 441862,
+      "endpoint_opex_rub_month": 2559142,
+      "endpoint_opex_12m_rub": 30709704,
+      "tco_12m_after_target_rub": 103017554,
+      "tco_36m_after_target_rub": 164436962
+    }
+  ],
+  "benefit_rows": 36
+}

@@ -1,0 +1,9 @@
+﻿gate_id;stage;criterion;wp_refs;evidence_receipt;status
+G0;M2;Approved requirements/ADR/scope/risk;WP-M2-01;TBD;OPEN
+G1;M2/M4;Reviewed source, scans and tests;WP-M2-01,WP-M4-04;TBD;OPEN
+G2;M4;Locked signed build, SBOM, provenance;WP-M4-04;TBD;OPEN
+G3;M2/M3;Integration, ACL, egress, negative/race;WP-M2-05,WP-M3-02,WP-M3-03;TBD;OPEN
+G4;M3;Versioned AI release/approval/revoke;WP-M3-01,WP-M3-02,WP-M3-03;TBD;OPEN
+G5;M4;Measured SLO/restore/audit plus authorized rollout;WP-M4-01,WP-M4-02,WP-M4-03,WP-M4-05;TBD;OPEN
+G6;M5;FULL independent qualification;WP-M5-01,WP-M5-02,WP-M5-03,WP-M5-04;TBD;OPEN
+G7;SUBMISSION;Rights/privacy and explicitly approved content;WP-SUB-01;TBD;OPEN

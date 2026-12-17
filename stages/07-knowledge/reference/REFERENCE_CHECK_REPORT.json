@@ -1,0 +1,67 @@
+{
+  "scope": "SYNTHETIC_REFERENCE_ONLY_NOT_ALINA_RUNTIME_NOT_FOR_TRAINING",
+  "total": 15,
+  "passed": 15,
+  "cases": [
+    {
+      "id": "REF-01-identical-cosine",
+      "status": "PASS"
+    },
+    {
+      "id": "REF-02-orthogonal-cosine",
+      "status": "PASS"
+    },
+    {
+      "id": "REF-03-zero-vector",
+      "status": "PASS"
+    },
+    {
+      "id": "REF-04-dimension",
+      "status": "PASS"
+    },
+    {
+      "id": "REF-05-nonfinite",
+      "status": "PASS"
+    },
+    {
+      "id": "REF-06-prefilter-before-scoring",
+      "status": "PASS"
+    },
+    {
+      "id": "REF-07-missing-grant",
+      "status": "PASS"
+    },
+    {
+      "id": "REF-08-unknown-lineage",
+      "status": "PASS"
+    },
+    {
+      "id": "REF-09-epoch-revoke",
+      "status": "PASS"
+    },
+    {
+      "id": "REF-10-exact-locator",
+      "status": "PASS"
+    },
+    {
+      "id": "REF-11-precision-recall",
+      "status": "PASS"
+    },
+    {
+      "id": "REF-12-empty-denominator",
+      "status": "PASS"
+    },
+    {
+      "id": "REF-13-split-groups",
+      "status": "PASS"
+    },
+    {
+      "id": "REF-14-temporal-cutoff",
+      "status": "PASS"
+    },
+    {
+      "id": "REF-15-version-change",
+      "status": "PASS"
+    }
+  ]
+}

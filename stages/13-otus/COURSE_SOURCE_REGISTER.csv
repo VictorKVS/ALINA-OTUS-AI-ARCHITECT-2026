@@ -1,0 +1,9 @@
+﻿source_id;title;type;locator;limitation
+SRC-OTUS-PUBLIC;Официальная открытая страница курса Архитектор AI-систем;PUBLIC_OFFICIAL_OVERVIEW;https://otus.ru/lessons/ai-architect/;"Проверено 2026-12-16; цели курса и комплексный проект с экономикой. Не точная программа потока и не рубрика."
+SRC-OTUS-MAP;FATHER_OTUS_01-31_ARCHITECTURE_PACK.pdf;USER_DERIVATIVE;с. 3–4;"Названия тем U01–31; сверка в чате, в пакете только исторический производный реестр."
+SRC-OTUS-HISTORY;ART-0089;VERIFIED_ARCHIVE_DERIVATIVE;sources/audit/OTUS_ENGINEERING_REVIEW.md;"Историческая карта; первоисточники не заменяет."
+SRC-OTUS-U30;30. Ethical AI by Design и архитектура для Governance (51 стр.);PRIMARY_TEXT_REVIEWED_IN_CHAT;"с. 1–50 (текст); с. 40–41 без проверки визуалов; с. 51 нет читаемого текста";С. 43 — Model Card + FinOps. Исходный PDF не копируется и локально не проверяется.
+SRC-OTUS-U30-DZ;FATHER_OTUS_30_GOVERNANCE_FINOPS_DZ.pdf;USER_DERIVATIVE;с. 1–2;Учебное решение, не подтверждение преподавателем.
+SRC-OTUS-U20-DZ;OTUS_AI_Architect_Lesson_20_10kRPS_200ms_Production.pdf;USER_DERIVATIVE;с. 1–2;Учебный сценарий нагрузки, не оригинальная формулировка.
+SRC-STANDARDS;ART-0090;VERIFIED_ARCHIVE_REVIEW;sources/audit/GOST_LITERATURE_REVIEW.md;"Обзор ГОСТ/литературы; применимость и соответствие требуют отдельной экспертизы."
+SRC-IMPL;ART-0091;VERIFIED_ARCHIVE_REVIEW;sources/audit/ARCHITECTURE_IMPLEMENTATION_REVIEW.md;Историческая архитектурная оценка, не текущая сертификация.

@@ -1,0 +1,18 @@
+﻿control_id;name;candidate_control;owner_function;target;status
+SEC-CTRL-01;Server identity admission;"Клиентский user/role не доверен; проверка principal, expiration, tenant. M4 IdP/MFA по требованиям.";Gateway/IAM;M2/M4;PROPOSED_NOT_QUALIFIED
+SEC-CTRL-02;Central PDP + distributed PEP;"Deny by default; action, purpose, scope, tenant, policy revision/epoch; fail closed.";IAM/PDP/PEP;M2;PROPOSED_NOT_QUALIFIED
+SEC-CTRL-03;Dependency and output mediation;"Авторизация источника и каждого необходимого graph/node/edge/fragment; pre+post filter и final PEP, без forbidden metadata.";Retrieval/Output;M2;PROPOSED_NOT_QUALIFIED
+SEC-CTRL-04;Versioned cache/projections;"Ключ visibility/scope/version/epoch; stale projection не основание для разрешения; revoke invalidate/rebuild.";Data stores;M2/M3;PROPOSED_NOT_QUALIFIED
+SEC-CTRL-05;Serialized release/revoke;"Authoritative commit и согласованный gate перед первым байтом, ограниченная доставка; уже переданное не отозвать.";Lifecycle/Output;M3;PROPOSED_NOT_QUALIFIED
+SEC-CTRL-06;Ingestion trust and provenance;Quarantine, проверка типов/размера, hash/version/license/source lineage, изолированный parser без выполнения документа.;Ingestion;M2;PROPOSED_NOT_QUALIFIED
+SEC-CTRL-07;Resource budgets;Deadline/size/iterations, cancellation, quotas/backpressure, bounded parser/LLM, no unsafe fallback.;Gateway/workers;M2/M4;PROPOSED_NOT_QUALIFIED
+SEC-CTRL-08;Instruction/data separation;"Недоверенный документ не инструкция; pinned prompt template; LLM только кандидат действий, no policy authority.";Prompt/Workflow;M2/M3;PROPOSED_NOT_QUALIFIED
+SEC-CTRL-09;Tool allowlist + scoped binding;Перечень разрешённых инструментов, schema validation, отдельный PEP перед каждым side effect, idempotency, human approval where required.;Workflow/Agent API;M3;PROPOSED_NOT_QUALIFIED
+SEC-CTRL-10;Local routing and output constraints;Только разрешённый контекст, закрытый output contract, запрет external fallback, запрет partial sensitive stream.;Inference/Validator;M2/M4;PROPOSED_NOT_QUALIFIED
+SEC-CTRL-11;Independent evidence validation;Exact locators и версии, source evidence и критические facts, reject critical defects.;Validator;M2;PROPOSED_NOT_QUALIFIED
+SEC-CTRL-12;Maker-checker release/curation;Independent reviewer и receipt, pinned digest/current version, отдельные DATASET/KB/model approvals.;Review/Lifecycle;M3/M5;PROPOSED_NOT_QUALIFIED
+SEC-CTRL-13;Reduced audit and mandatory receipt;"Allowlist safe metadata, no sensitive raw prompt; protected receipt durably available; audit loss alarm.";Audit;M4;PROPOSED_NOT_QUALIFIED
+SEC-CTRL-14;Integrity and provenance;"Pinned dependencies/model/image, manifest, SBOM, signature verification, version checks; hash not authentication.";Build/provenance;M4;PROPOSED_NOT_QUALIFIED
+SEC-CTRL-15;Availability and failure mode;Health/readiness, rate limits, bounded queues, safe timeout, circuit-break failure, fail closed.;Operations;M4;PROPOSED_NOT_QUALIFIED
+SEC-CTRL-16;Backup/restore and protected audit;"Isolated backups, restore drill, retention, access separation; RPO/RTO approved before rollout.";Operations/Audit;M4;PROPOSED_NOT_QUALIFIED
+SEC-CTRL-17;DevSecOps and dissemination gates;Secret scanning, SAST/SCA/image/SBOM, restricted network egress, dataset rights, explicit public approval, signed release candidate.;Engineering assurance;M2/M4/M5;PROPOSED_NOT_QUALIFIED

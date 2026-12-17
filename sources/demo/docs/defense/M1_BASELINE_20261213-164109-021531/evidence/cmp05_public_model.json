@@ -1,0 +1,10 @@
+{
+  "relations": [
+    {
+      "subject": "Project Orion",
+      "predicate": "is",
+      "object": "a synthetic ALINA training project",
+      "evidence": "Project Orion is a synthetic ALINA training project"
+    }
+  ]
+}

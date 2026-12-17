@@ -1,0 +1,18 @@
+flowchart TB
+  U[Синтетический запрос A/B] --> GW[Демо HTTP / policy CMP-01/02]
+  SRC[Синтетический TXT] --> ING[Регистрация и разбор CMP-03/04]
+  ING --> EV[Кандидаты доказательств CMP-05]
+  EV --> PROJ[Проекции CMP-06/07]
+  PROJ --> SQL[(PostgreSQL)]
+  PROJ --> KG[(Neo4j)]
+  PROJ --> VS[(Qdrant)]
+  GW --> RET[Ограниченный поиск CMP-08/09]
+  RET --> SQL
+  RET --> KG
+  RET --> VS
+  RET --> WF[Ограниченный workflow CMP-10]
+  WF --> LLM[Локальные модель и embeddings]
+  WF --> VAL[Проверка CMP-13]
+  VAL --> OUT[Черновик с источником / отказ]
+  VAL -.->|Кандидат, не выпуск| KB[Частичный lifecycle CMP-14]
+  WF -.-> TR[Частичные trace / provenance CMP-17/18]

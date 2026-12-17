@@ -1,0 +1,26 @@
+flowchart TB
+  subgraph LOCAL[DEP-0 Single controlled host]
+    UI[Local UI / API entry]
+    APP[Modular API IAM Knowledge Agent Review]
+    OCR[Isolated Parser Worker]
+    GPU[Local GPU inference]
+    STORE[(Metadata / Graph / Vector / files)]
+    LOG[(Reduced audit)]
+    UI --> APP
+    APP --> OCR
+    APP --> GPU
+    APP --> STORE
+    APP --> LOG
+  end
+  subgraph PILOT[DEP-1 On-prem pilot candidate]
+    GW[Restricted Gateway and policy]
+    WK[Ingestion Retrieval Review Workers]
+    G1[Dedicated inference host]
+    DB[(Persistent restricted stores)]
+    BK[(Verified backup)]
+    GW --> WK
+    WK --> G1
+    WK --> DB
+    DB --> BK
+  end
+  LOCAL -.->|Qualify M2 then pilot| PILOT

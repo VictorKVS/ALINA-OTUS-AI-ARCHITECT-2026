@@ -1,0 +1,29 @@
+{
+  "scope": "INVENTORY_ONLY_NOT_GPU_PREFLIGHT",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.10",
+  "packages_current_environment": {
+    "torch": "NOT_INSTALLED",
+    "transformers": "NOT_INSTALLED",
+    "peft": "NOT_INSTALLED",
+    "safetensors": "NOT_INSTALLED",
+    "accelerate": "NOT_INSTALLED",
+    "datasets": "NOT_INSTALLED"
+  },
+  "gpu": [
+    {
+      "name": "NVIDIA GeForce RTX 3060",
+      "total_mib": 12288,
+      "free_mib": 10884,
+      "driver": "617.42"
+    }
+  ],
+  "limited_model_roots_scanned": [
+    "F:\\FATHER_MODELS",
+    "F:\\FATHER_MODEL_ZOO_RUNTIME"
+  ],
+  "local_hf_candidates": [],
+  "gpu_training": "NOT_RUN",
+  "cuda_bf16_execution": "NOT_TESTED",
+  "limitations": "Listed roots and first-level directories only; no GPU library imports, downloads or training."
+}

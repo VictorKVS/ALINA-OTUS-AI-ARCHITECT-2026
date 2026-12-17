@@ -1,0 +1,111 @@
+{
+  "studio": {
+    "path": "sources/demo/releases/ALINA_STUDIO_V04_20261213-214327-395211/ALINA_KNOWLEDGE_STUDIO_V04.py",
+    "sha256": "bea9f2becb102e4873d191ebdff35e7a9578abbe8d18a5841c7b0e31c5a49ec5"
+  },
+  "site_files": [
+    {
+      "id": "ART-0065",
+      "path": "sources/demo/docs/defense/ALINA_SITE_M1_20261213-165340-338390/index.html",
+      "relative": "index.html",
+      "sha256": "85c1d0169115846396cbabf1feec7f440f9b0bee743a81ac2f3c8780a20bc7e8"
+    },
+    {
+      "id": "ART-0066",
+      "path": "sources/demo/docs/defense/ALINA_SITE_M1_20261213-165340-338390/hero.jpg",
+      "relative": "hero.jpg",
+      "sha256": "8987105a75d4c974aad12a9133d50d4381ceda5f88e7138edd9cc0aeb4c69d4d"
+    },
+    {
+      "id": "ART-0067",
+      "path": "sources/demo/docs/defense/ALINA_SITE_M1_20261213-165340-338390/site_build_report.json",
+      "relative": "site_build_report.json",
+      "sha256": "d3d98560e69836f16eeadca1026b43b182261e334c593c3f75a3882ac8db49ad"
+    },
+    {
+      "id": "ART-0068",
+      "path": "sources/demo/docs/defense/ALINA_SITE_M1_20261213-165340-338390/SHA256SUMS.csv",
+      "relative": "SHA256SUMS.csv",
+      "sha256": "93685ecfb7adbee930ee08b42e1cd7ddeecafb57d8d0f12a6d0eb0a57e91a9d1"
+    },
+    {
+      "id": "ART-0069",
+      "path": "sources/demo/docs/defense/ALINA_SITE_M1_20261213-165340-338390/evidence/ADR-DEMO-M1-BRIDGE.md",
+      "relative": "evidence/ADR-DEMO-M1-BRIDGE.md",
+      "sha256": "c55608d65e0438ad037ea61bb0d0cd6ebb07820c958d339f903614aaaf618026"
+    },
+    {
+      "id": "ART-0070",
+      "path": "sources/demo/docs/defense/ALINA_SITE_M1_20261213-165340-338390/evidence/analyst_b_public.json",
+      "relative": "evidence/analyst_b_public.json",
+      "sha256": "65c3c5aa9d4847be7da0a3dccfe02087feb0f67cf66400125dfc8172b6610b24"
+    },
+    {
+      "id": "ART-0071",
+      "path": "sources/demo/docs/defense/ALINA_SITE_M1_20261213-165340-338390/evidence/cmp04_m1_report.json",
+      "relative": "evidence/cmp04_m1_report.json",
+      "sha256": "aeb75cdf912eb03716cc0b1a9eeb0eab831f72b817877bae7035d668efebeb00"
+    },
+    {
+      "id": "ART-0072",
+      "path": "sources/demo/docs/defense/ALINA_SITE_M1_20261213-165340-338390/evidence/cmp13_http_retest_report.json",
+      "relative": "evidence/cmp13_http_retest_report.json",
+      "sha256": "1e8de1dec3b37f4589210d89a934c4b81980d0298d1951cf794b1580857189f4"
+    },
+    {
+      "id": "ART-0073",
+      "path": "sources/demo/docs/defense/ALINA_SITE_M1_20261213-165340-338390/evidence/freeze_report.json",
+      "relative": "evidence/freeze_report.json",
+      "sha256": "2bbfbe319075644838730ab91d74e340a09aff4e67df67f983e4445fdd51a643"
+    },
+    {
+      "id": "ART-0074",
+      "path": "sources/demo/docs/defense/ALINA_SITE_M1_20261213-165340-338390/evidence/M1_DEFENSE.md",
+      "relative": "evidence/M1_DEFENSE.md",
+      "sha256": "55d524b242eed3c589d4320126527b819274131571d20b582bedb172f64be9f4"
+    },
+    {
+      "id": "ART-0075",
+      "path": "sources/demo/docs/defense/ALINA_SITE_M1_20261213-165340-338390/evidence/m1_final_report.json",
+      "relative": "evidence/m1_final_report.json",
+      "sha256": "003d7875079bd106fd246d8a90ade663ed83650bc13392a90b7dcfd3eb52cbe8"
+    },
+    {
+      "id": "ART-0076",
+      "path": "sources/demo/docs/defense/ALINA_SITE_M1_20261213-165340-338390/evidence/M1_M5_ROADMAP.md",
+      "relative": "evidence/M1_M5_ROADMAP.md",
+      "sha256": "3fde01e95c14c0b7ea21f6f12928589a46f84d4185315d479aa2e0443e255a97"
+    },
+    {
+      "id": "ART-0077",
+      "path": "sources/demo/docs/defense/ALINA_SITE_M1_20261213-165340-338390/evidence/M1_TRACEABILITY.csv",
+      "relative": "evidence/M1_TRACEABILITY.csv",
+      "sha256": "a94d95f10389eaebf5d3a738243ad59d8d55fd4d5e6a79bc68b9743448683553"
+    },
+    {
+      "id": "ART-0078",
+      "path": "sources/demo/docs/defense/ALINA_SITE_M1_20261213-165340-338390/evidence/M1_TRACEABILITY.md",
+      "relative": "evidence/M1_TRACEABILITY.md",
+      "sha256": "91b80657225ab0fe35579b2d95aedb56e8a1465951a0fc397121f97c29721866"
+    },
+    {
+      "id": "ART-0079",
+      "path": "sources/demo/docs/defense/ALINA_SITE_M1_20261213-165340-338390/evidence/PUBLIC_STEP_BY_STEP.md",
+      "relative": "evidence/PUBLIC_STEP_BY_STEP.md",
+      "sha256": "7d4d7913eaf1e147de2b90d5264c61103280ca6e05598a33e860bf6cbe1adfd5"
+    },
+    {
+      "id": "ART-0080",
+      "path": "sources/demo/docs/defense/ALINA_SITE_M1_20261213-165340-338390/site_desktop.png",
+      "relative": "site_desktop.png",
+      "sha256": "dff54ecadef951b6591e94b2894e9aeaa35d4d2ad2d08f398198cbd2f0f6a250"
+    },
+    {
+      "id": "ART-0081",
+      "path": "sources/demo/docs/defense/ALINA_SITE_M1_20261213-165340-338390/site_mobile.png",
+      "relative": "site_mobile.png",
+      "sha256": "04ff64cead927367fec2c9634b90679e8e827610e21fd5559de868478926230e"
+    }
+  ],
+  "status": "LOCAL_PRIVATE_DEMONSTRATION_ONLY"
+}

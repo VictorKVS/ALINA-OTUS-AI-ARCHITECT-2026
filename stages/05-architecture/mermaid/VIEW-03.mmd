@@ -1,0 +1,63 @@
+flowchart TB
+  U[Аналитик / эксперт] --> WEB[Web UI]
+  WEB --> API[API Gateway CMP-01]
+  AG[Внешний агент] --> KAPI[Agent Knowledge API CMP-16]
+  subgraph CONTROL[Control plane]
+    API
+    IAM[Identity and Policy CMP-02]
+    ORCH[Stateful Orchestrator CMP-08/10]
+    DES[Prompt / RAG Design CMP-11/12]
+    REVIEW[Review and KB release CMP-13/14]
+    CONF[Agent Config Registry CMP-15]
+    KAPI
+    AUD[Audit and Provenance CMP-17/18]
+  end
+  subgraph DATA[Restricted data plane]
+    ING[Ingestion CMP-03/04]
+    EV[Evidence and Index CMP-05/06/07]
+    RET[Authorized Retrieval CMP-09]
+    SERVE[Local LLM Serving]
+    META[(Metadata / ACL / versions)]
+    RAW[(Source object store)]
+    KG[(Graph projection)]
+    VEC[(Vector projection)]
+  end
+  subgraph FULL[FULL functionality M5]
+    P[Profile Factory CMP-19]
+    C[Expert Commission CMP-20]
+    E[Research / Backtesting CMP-21]
+    X[Package Publisher CMP-22]
+  end
+  API --> IAM
+  API --> ING
+  API --> ORCH
+  ING --> RAW
+  ING --> EV
+  EV --> META
+  EV --> KG
+  EV --> VEC
+  EV --> SERVE
+  ORCH --> RET
+  RET --> IAM
+  RET --> META
+  RET --> KG
+  RET --> VEC
+  RET -->|Authorized only| ORCH
+  ORCH --> SERVE
+  ORCH --> REVIEW
+  REVIEW --> IAM
+  REVIEW --> META
+  DES --> CONF
+  REVIEW --> CONF
+  KAPI --> IAM
+  KAPI --> CONF
+  KAPI --> RET
+  API --> AUD
+  IAM --> AUD
+  REVIEW --> AUD
+  P --> DES
+  C --> REVIEW
+  E --> REVIEW
+  CONF --> X
+  REVIEW --> X
+  X --> IAM

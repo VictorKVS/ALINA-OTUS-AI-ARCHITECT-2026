@@ -1,0 +1,272 @@
+{
+  "stage": "STUDIO-04-ACCEPTANCE-R2",
+  "scope": "LIVE_OLLAMA_BROWSER",
+  "status": "PASS",
+  "qualification": "NOT_PERFORMED",
+  "corpus": "SYNTHETIC_ONLY",
+  "gpu_training": "NOT_RUN",
+  "csp": "UNCHANGED",
+  "harness_revision": "R2_LOCATOR_POLLING_NO_WAIT_FOR_FUNCTION_EVAL",
+  "existing_m1": "NOT_MODIFIED",
+  "tests": [
+    {
+      "id": "SITE-01 EXACT_SOURCE_AND_ISOLATED_SERVER",
+      "status": "PASS",
+      "seconds": 0.047
+    },
+    {
+      "id": "SITE-02 KERNEL_REGRESSION",
+      "status": "PASS",
+      "details": {
+        "passed": 26,
+        "total": 26
+      },
+      "seconds": 0.063
+    },
+    {
+      "id": "SITE-03 REAL_LOCAL_REGISTRY",
+      "status": "PASS",
+      "details": {
+        "local_models": 11,
+        "names": [
+          "qwen3:8b",
+          "bge-m3:latest",
+          "ministral-3:8b",
+          "deepseek-r1:7b",
+          "qwen2.5-coder:7b-instruct-q4_K_M",
+          "qwen2.5:7b",
+          "llama3.2:1b",
+          "qwen3-vl:8b-instruct-q4_K_M",
+          "llava:7b",
+          "qwen2.5-coder:1.5b",
+          "qwen2.5:3b"
+        ]
+      },
+      "seconds": 0.25
+    },
+    {
+      "id": "SITE-04 UNKNOWN_MODEL_DENIED",
+      "status": "PASS",
+      "seconds": 0.281
+    },
+    {
+      "id": "SITE-05 LOCAL_HTTP_GUARDS",
+      "status": "PASS",
+      "seconds": 0.203
+    },
+    {
+      "id": "SITE-06 BROWSER_START",
+      "status": "PASS",
+      "seconds": 0.657
+    },
+    {
+      "id": "SITE-07 PAGE_ASSETS_AND_SECTIONS",
+      "status": "PASS",
+      "seconds": 1.734
+    },
+    {
+      "id": "SITE-08 MODEL_REGISTRY_UI",
+      "status": "PASS",
+      "seconds": 0.062
+    },
+    {
+      "id": "SITE-09 MODEL_CAPABILITY_AND_SELECTION",
+      "status": "PASS",
+      "seconds": 0.907
+    },
+    {
+      "id": "SITE-10 SWITCH_SECOND_MODEL",
+      "status": "PASS",
+      "details": {
+        "second_model": "ministral-3:8b",
+        "actual_inference": "primary_model_only"
+      },
+      "seconds": 1.14
+    },
+    {
+      "id": "SITE-11 EMBEDDING_GENERATION_BLOCKED",
+      "status": "PASS",
+      "seconds": 0.813
+    },
+    {
+      "id": "SITE-12 EMPTY_INPUT_HANDLED",
+      "status": "PASS",
+      "seconds": 0.078
+    },
+    {
+      "id": "SITE-13 LIVE_BROWSER_ANALYSIS",
+      "status": "PASS",
+      "details": {
+        "model": "qwen3:8b",
+        "seconds": 14.5,
+        "counts": {
+          "algorithms": 1,
+          "meanings": 3,
+          "relations": 2
+        }
+      },
+      "seconds": 16.109
+    },
+    {
+      "id": "SITE-14 ALL_KNOWLEDGE_CATEGORIES",
+      "status": "PASS",
+      "seconds": 0.0
+    },
+    {
+      "id": "SITE-15 EXACT_QUOTES_OFFSETS_AND_SHA256",
+      "status": "PASS",
+      "details": {
+        "verified_quotes": 9
+      },
+      "seconds": 0.0
+    },
+    {
+      "id": "SITE-16 RESULT_TABS_AND_GRAPH",
+      "status": "PASS",
+      "seconds": 0.578
+    },
+    {
+      "id": "SITE-17 TRACE_CORRELATION_AND_RENDER",
+      "status": "PASS",
+      "seconds": 0.282
+    },
+    {
+      "id": "SITE-18 AGENT_DRAFT_EXPORT",
+      "status": "PASS",
+      "seconds": 0.781
+    },
+    {
+      "id": "SITE-19 NO_AUTOMATIC_TRAIN_APPROVAL",
+      "status": "PASS",
+      "seconds": 0.094
+    },
+    {
+      "id": "SITE-20 REVIEWED_TRAIN_EXAMPLE",
+      "status": "PASS",
+      "seconds": 0.312
+    },
+    {
+      "id": "SITE-21 CROSS_SPLIT_DUPLICATE_DENIED",
+      "status": "PASS",
+      "seconds": 0.391
+    },
+    {
+      "id": "SITE-22 REVIEWED_DATASET_EXPORT",
+      "status": "PASS",
+      "seconds": 4.125
+    },
+    {
+      "id": "SITE-23 MOBILE_LAYOUT",
+      "status": "PASS",
+      "details": {
+        "viewport": 390,
+        "document": 390
+      },
+      "seconds": 1.64
+    },
+    {
+      "id": "SITE-24 NO_UNCAUGHT_BROWSER_ERRORS",
+      "status": "PASS",
+      "seconds": 0.0
+    },
+    {
+      "id": "SITE-25 TRACE_PERSISTED_AND_MINIMIZED",
+      "status": "PASS",
+      "details": {
+        "events": 58
+      },
+      "seconds": 0.0
+    }
+  ],
+  "evidence": {
+    "01_home.png": "51536057393b6bc76529a3d3132b70627b4e059320e7aecd0b4bd5be1acbf9fa",
+    "02_knowledge.png": "40f90f1bd28bbecc038b61d0021811174c2909e86d6ffc9d550476e2bfb2bb40",
+    "03_trace.png": "3dc8f3d7b69aee074dfc819f60c0c4aa249270b6665e2a7b0afb5f5d449fee34",
+    "04_agent.png": "5f6ea5948e4b7c43bd2c52eb8fa62c3474d6eee3e4cf9c197f447aa58a5f6410",
+    "05_models_training.png": "feb72aa3d0b28909d2d7b981ce08f2fba3ce81cc831ad3198982c96e5e2c4204",
+    "06_mobile.png": "d9a43256dc6020bd8bdb2c10e821f80f09a005ca7c512d33b1e5ab81166f10e6",
+    "agent_draft_synthetic.json": "65cfbf0ebb55a78694c26e494aac0be213267460769620b7c657ba1c8a1b6a57",
+    "analysis_synthetic.json": "1f5bebcb400b752442d01a4e4d6d7b0c13412b992a9d22afec772adbf13842e2",
+    "SYNTHETIC_TEST_DATASET_NOT_FOR_TRAINING.json": "e3db5f63a7228ba24293c2e99590cd3ffc9addd5ff1c5a0dd4c837ec22653b74",
+    "trace_browser.json": "f34dc98dda5c001f8057b9f9a109c97e6abc53c6c2e95136ba8901b09b5534d1",
+    "trace_events.jsonl": "2c9fab4a323fcb4bf5baf4224e6cf2c27b419e1b62fba48f9b340f6c2871bfda"
+  },
+  "started_utc": "2026-12-13T18:43:27.395761+00:00",
+  "studio_sha256": "bea9f2becb102e4873d191ebdff35e7a9578abbe8d18a5841c7b0e31c5a49ec5",
+  "isolated_url": "http://127.0.0.1:58530",
+  "browser_channel": "chrome",
+  "selected_model": "qwen3:8b",
+  "ended_utc": "2026-12-13T18:43:58.908411+00:00",
+  "passed": 25,
+  "failed": 0,
+  "skipped": 0,
+  "total": 25,
+  "browser_errors": [],
+  "observed_http": [
+    {
+      "path": "/api/models",
+      "status": 200,
+      "method": "GET"
+    },
+    {
+      "path": "/api/model/check",
+      "status": 200,
+      "method": "POST"
+    },
+    {
+      "path": "/api/model/check",
+      "status": 200,
+      "method": "POST"
+    },
+    {
+      "path": "/api/model/check",
+      "status": 200,
+      "method": "POST"
+    },
+    {
+      "path": "/api/analyze",
+      "status": 200,
+      "method": "POST"
+    },
+    {
+      "path": "/api/training/validate",
+      "status": 200,
+      "method": "POST"
+    },
+    {
+      "path": "/api/training/validate",
+      "status": 200,
+      "method": "POST"
+    },
+    {
+      "path": "/api/training/validate",
+      "status": 200,
+      "method": "POST"
+    },
+    {
+      "path": "/api/training/validate",
+      "status": 200,
+      "method": "POST"
+    },
+    {
+      "path": "/api/training/validate",
+      "status": 200,
+      "method": "POST"
+    },
+    {
+      "path": "/api/training/validate",
+      "status": 200,
+      "method": "POST"
+    },
+    {
+      "path": "/api/training/validate",
+      "status": 200,
+      "method": "POST"
+    },
+    {
+      "path": "/api/training/validate",
+      "status": 200,
+      "method": "POST"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "release": "ALINA Knowledge Studio 0.4",
+  "status": "FROZEN_FUNCTIONAL_BASELINE",
+  "acceptance": "25/25 PASS",
+  "kernel": "26/26 PASS",
+  "scope": "SYNTHETIC_LIVE_OLLAMA_BROWSER",
+  "qualification": "NOT_PERFORMED",
+  "training": "NOT_RUN",
+  "m1": "NOT_MODIFIED",
+  "signed_release": false,
+  "source_sha256": "bea9f2becb102e4873d191ebdff35e7a9578abbe8d18a5841c7b0e31c5a49ec5",
+  "acceptance_script_sha256": "003c4e3e4198ae9420102e873f9e4286b979c6e7d4c0fb7e73e28d3126c0f5db",
+  "acceptance_report_sha256": "4ec5d0688ccf1e95d97b4369a769a62ff9dd6a089e1d4a02952fe0c15c0e5ee8",
+  "evidence_verified": 11,
+  "frozen_at": "2026-12-13T21:58:04"
+}

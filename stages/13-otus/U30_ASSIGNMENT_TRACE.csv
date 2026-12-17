@@ -1,0 +1,6 @@
+﻿assignment_item;source;project_artifact;status;remaining
+Model Card;"U30 с.43; 35–38";MODEL_CARD.md;DRAFT_SYSTEM_CARD;Точная модель, metrics, owner, подпись, карточка поставщика
+FinOps разбор превышения и меры;"U30 с.43; 27";FINOPS_OVERRUN_EXERCISE.md;HYPOTHETICAL_ARITHMETIC;Реальная детализация расходов и A/B эффект
+Governance и audit;U30 с.24–31;"MODEL_CARD.md; ../11-production/LLMOPS_AND_GOVERNANCE.md";DESIGN;Проверить audit integrity, retention, откат, approval
+Fairness, прозрачность, ответственность;"U30 с.13–19; 35–38";"MODEL_CARD.md; ../07-knowledge/KNOWLEDGE_EVALUATION.md";DESIGN;Сегментированная оценка, human review / appeal
+Подтверждение задания;U30 с.43;COURSE_SOURCE_REGISTER.csv;NOT_SUBMITTED_OR_GRADED;Отправить преподавателю и получить обратную связь

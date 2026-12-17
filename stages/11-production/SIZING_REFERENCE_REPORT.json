@@ -1,0 +1,52 @@
+{
+  "scope": "ILLUSTRATIVE_ARITHMETIC_ONLY_NOT_RUNTIME",
+  "tests": [
+    {
+      "id": "PILOT-PEAK",
+      "status": "PASS"
+    },
+    {
+      "id": "PILOT-TOKENS",
+      "status": "PASS"
+    },
+    {
+      "id": "PILOT-VECTOR",
+      "status": "PASS"
+    },
+    {
+      "id": "DEPARTMENT-PEAK",
+      "status": "PASS"
+    },
+    {
+      "id": "DEPARTMENT-TOKENS",
+      "status": "PASS"
+    },
+    {
+      "id": "DEPARTMENT-VECTOR",
+      "status": "PASS"
+    },
+    {
+      "id": "ENTERPRISE_ILLUSTRATIVE-PEAK",
+      "status": "PASS"
+    },
+    {
+      "id": "ENTERPRISE_ILLUSTRATIVE-TOKENS",
+      "status": "PASS"
+    },
+    {
+      "id": "ENTERPRISE_ILLUSTRATIVE-VECTOR",
+      "status": "PASS"
+    },
+    {
+      "id": "PILOT-VECTOR-KNOWN",
+      "status": "PASS"
+    },
+    {
+      "id": "PILOT-TOKENS-KNOWN",
+      "status": "PASS"
+    }
+  ],
+  "passed": 11,
+  "total": 11,
+  "status": "PASS"
+}

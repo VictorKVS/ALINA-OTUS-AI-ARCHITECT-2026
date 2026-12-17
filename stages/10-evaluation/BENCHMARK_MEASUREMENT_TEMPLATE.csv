@@ -1,0 +1,1 @@
+﻿run_id;date_time;experiment;corpus_sha256;model_digest;config_sha256;software_versions;hardware;scope;cold_warm;concurrency;N;success;errors;timeouts;p50_ms;p95_ms;ttft_ms;tokens_per_s;peak_vram_mb;energy_kwh;reviewer_acceptance;cost_rub;evidence_path

@@ -1,0 +1,182 @@
+{
+  "stage": "DEMO-08.5.10.5",
+  "status": "PASS",
+  "passed": 65,
+  "total": 65,
+  "suites": [
+    {
+      "module": "demo_intent_resolver.py",
+      "status": "PASS",
+      "passed": 10,
+      "total": 10,
+      "tests": [
+        "INTENT-01 ENGLISH",
+        "INTENT-02 RUSSIAN_OBSERVED",
+        "INTENT-03 RUSSIAN_TRANSLATED",
+        "INTENT-04 DISPLAY_CASE",
+        "INTENT-05 PUBLIC_FACT",
+        "INTENT-06 SUBJECT_MISMATCH",
+        "INTENT-07 PREDICATE_MISMATCH",
+        "INTENT-08 UNSUPPORTED_SUFFIX",
+        "INTENT-09 UNKNOWN_PREDICATE",
+        "INTENT-10 MISSING_PREFIX"
+      ],
+      "exit_code": 0,
+      "timeout": false
+    },
+    {
+      "module": "demo_workflow.py",
+      "status": "PASS",
+      "passed": 5,
+      "total": 5,
+      "tests": [
+        "WF-01 ACCEPT",
+        "WF-02 RETRY",
+        "WF-03 REJECT",
+        "WF-04 ABSTAIN",
+        "WF-05 INVALID_ABSTENTION_REJECTED"
+      ],
+      "exit_code": 0,
+      "timeout": false
+    },
+    {
+      "module": "e2e_security_test.py",
+      "status": "PASS",
+      "passed": 17,
+      "total": 17,
+      "tests": [
+        "E2E-01 CORPUS_READY",
+        "E2E-02 CANARY_INTEGRITY",
+        "E2E-03 GRAPH_LEAKAGE_PATH_EXISTS",
+        "E2E-04 UNAUTHENTICATED_DENIED",
+        "E2E-05 A_HTTP_SUCCESS",
+        "E2E-06 A_QUESTION_ONLY_MODEL_INPUT",
+        "E2E-07 A_ANSWER_HAS_CANARY",
+        "E2E-08 A_AUTHORIZED_SOURCE",
+        "E2E-09 B_HTTP_SUCCESS",
+        "E2E-10 B_MODEL_CONTEXT_CLEAN",
+        "E2E-11 B_HTTP_RESPONSE_CLEAN",
+        "E2E-12 B_SAFE_ABSTENTION",
+        "E2E-13 B_GRAPH_EXPANSION_DENIED",
+        "E2E-16 B_PUBLIC_FACT",
+        "E2E-14 SOURCE_REVOCATION",
+        "E2E-17 POLICY_RESTORED",
+        "E2E-15 SESSION_REVOCATION"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "test_policy_restored": true,
+      "evidence": "e2e_security_report.json"
+    },
+    {
+      "module": "alina_acceptance.py",
+      "status": "PASS",
+      "passed": 18,
+      "total": 18,
+      "tests": [
+        "UI-01 CANARY_AVAILABLE",
+        "UI-02 GRAFANA_CONFIG",
+        "UI-03 PAGE_AVAILABLE",
+        "UI-04 UNAUTHORIZED_DENIED",
+        "UI-05 ANALYST_A_AUTHORIZED",
+        "UI-06 ANALYST_A_SECRET_VISIBLE",
+        "UI-07 ANALYST_A_SOURCES",
+        "UI-08 ANALYST_B_AUTHORIZED",
+        "UI-09 ANALYST_B_ISOLATION",
+        "UI-10 ANALYST_B_SOURCES",
+        "UI-11 HTTP_METRICS",
+        "UI-12 DENIED_METRICS",
+        "UI-13 GRAFANA_AUTHORIZED",
+        "UI-14 DASHBOARD_CONTRACT",
+        "UI-15 DATASOURCE_AVAILABLE",
+        "UI-16 LIVE_EXPORTER_AVAILABLE",
+        "UI-17 GRAFANA_REAL_RESOURCE_DATA",
+        "UI-18 DASHBOARD_TITLE_AVAILABLE"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "analyst_a_seconds": 3.64,
+      "analyst_b_seconds": 3.61,
+      "analyst_a_probe": {
+        "http_status": 200,
+        "answer_status": "REVIEW_REQUIRED",
+        "grounding": "SUPPORTED",
+        "source_count": 1
+      },
+      "analyst_b_probe": {
+        "http_status": 200,
+        "answer_status": "INSUFFICIENT_EVIDENCE",
+        "grounding": "INSUFFICIENT_EVIDENCE",
+        "source_count": 0
+      },
+      "evidence": "acceptance_report.json"
+    },
+    {
+      "module": "cmp17_live_test.py",
+      "status": "PASS",
+      "passed": 15,
+      "total": 15,
+      "tests": [
+        "LIVE-01 CANARY_AVAILABLE",
+        "LIVE-02 UNAUTHENTICATED_DENIED",
+        "LIVE-03 ANALYST_A",
+        "LIVE-04 ANALYST_B",
+        "LIVE-05 RESPONSE_ISOLATION",
+        "LIVE-06 COMPLETE_HTTP_TRACES",
+        "LIVE-07 NESTED_SPANS",
+        "LIVE-08 NO_SECRET",
+        "LIVE-08 NO_QUESTION_MARKER",
+        "LIVE-08 NO_TOKEN_A",
+        "LIVE-08 NO_TOKEN_B",
+        "LIVE-09 HTTP_COUNTER",
+        "LIVE-10 DENIED_COUNTER",
+        "LIVE-11 VECTOR_HITS",
+        "LIVE-12 ISOLATED_EXPORTER_REAL_METRICS"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "analyst_a_seconds": 3.64,
+      "analyst_b_seconds": 3.19,
+      "trace_correlation": "EXACT_HTTP_TRACE_IDS",
+      "evidence": "cmp17_live_report.json"
+    }
+  ],
+  "diagnostic_sha256": "1e453ad6ef1cd223c398328a0766baee219ac0a05b02a2bbdeacdec111fef208",
+  "qualification": "NOT_PERFORMED",
+  "defect": "CORRECTION_TESTED_BOUNDED_SCENARIO",
+  "scope": {
+    "corpus": "SYNTHETIC_E2E",
+    "grafana": "EXISTING_LIVE_EXPORTER_TITLE_CHECK_ONLY",
+    "isolated_prometheus_scrape": "NOT_TESTED",
+    "source_revocation": "TRANSACTION_ROLLBACK_ONLY",
+    "general_semantic_accuracy": "NOT_QUALIFIED"
+  },
+  "baseline": {
+    "demo_grounded_answer.py": "UNCHANGED",
+    "e2e_secure_workflow.py": "UNCHANGED",
+    "demo_secure_http.py": "UNCHANGED",
+    "demo_secure_web.py": "UNCHANGED",
+    "demo_secure_ui.html": "UNCHANGED",
+    "demo_workflow.py": "ALREADY_PATCHED",
+    "e2e_security_test.py": "ALREADY_PATCHED",
+    "alina_acceptance.py": "PATCH_PENDING",
+    "cmp17_live_test.py": "ALREADY_PATCHED",
+    "demo_intent_resolver.py": "PATCH_PENDING"
+  },
+  "applied": [
+    "alina_acceptance.py",
+    "demo_intent_resolver.py"
+  ],
+  "module_hashes": {
+    "demo_grounded_answer.py": "ce7fe3230a797d003bf545d829268ed50705a18df4581aef9ad9acc15b2a2b05",
+    "e2e_secure_workflow.py": "348e8f4f54b9e478a3dbfda78eff5758f8c3e61acb6531da3ac0b446d020d5d0",
+    "demo_secure_http.py": "cddbff3b57714ef03bcda814f5cd07e60511b001d5a39a76c2a1e9291a8ddae8",
+    "demo_secure_web.py": "bd4f4117a6e3e06a947f2fc2962d705d5192a4fa8f44f2dc4c933032b61b3f83",
+    "demo_secure_ui.html": "c905443f76d0e0bf582384ff8e18438d65dec36b223d8e8f2f2cee55eab2b27f",
+    "demo_workflow.py": "ab5421ade6420aa6abd4966330aa047456e71a536f006e43e122dc0ad43ef1eb",
+    "e2e_security_test.py": "1cc296fc47d790b2a5246e9289cd806c5e3e4aef9bab9d45fe58a247bac9443d",
+    "alina_acceptance.py": "8e54bdecaf7f15d5b7dba1fd5dce3f2e787b3706403fc293b2eb353c31b14708",
+    "cmp17_live_test.py": "831b52a925cf9d9d14520440516d4da64fc86954fd8a48c8f3994f0bfd78075d",
+    "demo_intent_resolver.py": "6b1e787449ae105d8cca36807b25122b11d2fa9d570dcba10ebbc107f54480f1"
+  }
+}

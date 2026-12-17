@@ -1,0 +1,121 @@
+﻿artifact_id;path;qualified_symbol;kind;line_start;line_end;argument_names_only;status
+ART-0016;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/alina_acceptance.py;check;FUNCTION;51;57;name, condition;DECLARATION_ONLY
+ART-0016;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/alina_acceptance.py;sha;FUNCTION;60;61;path;DECLARATION_ONLY
+ART-0016;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/alina_acceptance.py;ask;FUNCTION;126;233;token;DECLARATION_ONLY
+ART-0016;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/alina_acceptance.py;ask.on_request;FUNCTION;159;161;req;DECLARATION_ONLY
+ART-0016;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/alina_acceptance.py;ask.on_response;FUNCTION;163;165;resp;DECLARATION_ONLY
+ART-0016;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/alina_acceptance.py;ask.on_failed;FUNCTION;167;168;req;DECLARATION_ONLY
+ART-0016;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/alina_acceptance.py;ask.on_error;FUNCTION;170;171;error;DECLARATION_ONLY
+ART-0017;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/ALINA_M1_FINAL_RETEST_2.py;sha;FUNCTION;53;54;b;DECLARATION_ONLY
+ART-0017;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/ALINA_M1_FINAL_RETEST_2.py;norm;FUNCTION;56;57;v;DECLARATION_ONLY
+ART-0017;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/ALINA_M1_FINAL_RETEST_2.py;dump;FUNCTION;59;60;path, obj;DECLARATION_ONLY
+ART-0017;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/ALINA_M1_FINAL_RETEST_2.py;candidate;FUNCTION;62;133;knowledge, block, subject, predicate, value, model, evidence_dir, report;DECLARATION_ONLY
+ART-0017;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/ALINA_M1_FINAL_RETEST_2.py;main;FUNCTION;135;453;;DECLARATION_ONLY
+ART-0017;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/ALINA_M1_FINAL_RETEST_2.py;main.check;FUNCTION;157;166;i, condition;DECLARATION_ONLY
+ART-0017;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/ALINA_M1_FINAL_RETEST_2.py;main.request;FUNCTION;168;179;token, question;DECLARATION_ONLY
+ART-0017;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/ALINA_M1_FINAL_RETEST_2.py;main.capture;FUNCTION;331;335;question, principal, connection;DECLARATION_ONLY
+ART-0018;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/cmp17_live_test.py;check;FUNCTION;50;56;name, condition;DECLARATION_ONLY
+ART-0018;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/cmp17_live_test.py;get;FUNCTION;59;61;url;DECLARATION_ONLY
+ART-0018;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/cmp17_live_test.py;prometheus;FUNCTION;64;69;query;DECLARATION_ONLY
+ART-0018;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/cmp17_live_test.py;execute;FUNCTION;89;94;question, principal;DECLARATION_ONLY
+ART-0018;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/cmp17_live_test.py;ask;FUNCTION;118;146;token;DECLARATION_ONLY
+ART-0019;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_auth.py;SessionRegistry;CLASS;25;86;;DECLARATION_ONLY
+ART-0019;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_auth.py;SessionRegistry.__init__;FUNCTION;27;28;self;DECLARATION_ONLY
+ART-0019;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_auth.py;SessionRegistry.issue;FUNCTION;30;48;self, user_id, ttl;DECLARATION_ONLY
+ART-0019;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_auth.py;SessionRegistry.authenticate;FUNCTION;50;78;self, header;DECLARATION_ONLY
+ART-0019;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_auth.py;SessionRegistry.revoke;FUNCTION;80;86;self, token;DECLARATION_ONLY
+ART-0019;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_auth.py;self_test;FUNCTION;89;167;;DECLARATION_ONLY
+ART-0019;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_auth.py;self_test.check;FUNCTION;103;107;name, condition;DECLARATION_ONLY
+ART-0020;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_cmp04_m1_en.py;sha;FUNCTION;47;48;raw;DECLARATION_ONLY
+ART-0020;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_cmp04_m1_en.py;error;FUNCTION;51;52;code;DECLARATION_ONLY
+ART-0020;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_cmp04_m1_en.py;fixture_source;FUNCTION;55;60;path;DECLARATION_ONLY
+ART-0020;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_cmp04_m1_en.py;block;FUNCTION;63;69;source, kind, text, locator, **location;DECLARATION_ONLY
+ART-0020;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_cmp04_m1_en.py;parse_text;FUNCTION;72;88;raw, source;DECLARATION_ONLY
+ART-0020;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_cmp04_m1_en.py;page_blocks;FUNCTION;91;96;source, page, kind, text;DECLARATION_ONLY
+ART-0020;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_cmp04_m1_en.py;parse_pdf;FUNCTION;99;194;raw, source, ocr_reader;DECLARATION_ONLY
+ART-0020;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_cmp04_m1_en.py;parse_document;FUNCTION;197;225;path, source, acl_scope, ocr_reader;DECLARATION_ONLY
+ART-0020;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_cmp04_m1_en.py;handoff;FUNCTION;228;232;result;DECLARATION_ONLY
+ART-0020;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_cmp04_m1_en.py;create_english_profile;FUNCTION;256;296;root, report;DECLARATION_ONLY
+ART-0020;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_cmp04_m1_en.py;create_english_profile.reader;FUNCTION;288;295;path, pages;DECLARATION_ONLY
+ART-0020;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_cmp04_m1_en.py;dump;FUNCTION;300;301;path, value;DECLARATION_ONLY
+ART-0020;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_cmp04_m1_en.py;fixture_pdf;FUNCTION;304;310;path, text;DECLARATION_ONLY
+ART-0020;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_cmp04_m1_en.py;fixture_scan;FUNCTION;313;325;path;DECLARATION_ONLY
+ART-0020;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_cmp04_m1_en.py;exact_text_coverage;FUNCTION;328;340;result, raw;DECLARATION_ONLY
+ART-0020;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_cmp04_m1_en.py;main;FUNCTION;343;580;;DECLARATION_ONLY
+ART-0020;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_cmp04_m1_en.py;main.check;FUNCTION;363;366;name, ok;DECLARATION_ONLY
+ART-0020;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_cmp04_m1_en.py;main.save_result;FUNCTION;368;370;name, result;DECLARATION_ONLY
+ART-0022;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_cmp04_ocr_en/ocr.py;recognize_pdf;FUNCTION;7;36;path, pages;DECLARATION_ONLY
+ART-0023;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_graphrag.py;ollama;FUNCTION;29;50;endpoint, body;DECLARATION_ONLY
+ART-0023;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_graphrag.py;ask;FUNCTION;52;178;question;DECLARATION_ONLY
+ART-0024;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_grounded_answer.py;abstain;FUNCTION;22;33;reason;DECLARATION_ONLY
+ART-0024;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_grounded_answer.py;adapt_evidence;FUNCTION;36;57;source;DECLARATION_ONLY
+ART-0024;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_grounded_answer.py;grounded_answer;FUNCTION;60;184;question, sources, model;DECLARATION_ONLY
+ART-0025;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_grounding.py;normalize;FUNCTION;19;25;value;DECLARATION_ONLY
+ART-0025;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_grounding.py;assess_fact;FUNCTION;28;88;subject, predicate, sources, claimed;DECLARATION_ONLY
+ART-0026;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_intent_resolver.py;norm;FUNCTION;49;55;value;DECLARATION_ONLY
+ART-0026;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_intent_resolver.py;resolve_intent;FUNCTION;57;107;question, subject, predicate;DECLARATION_ONLY
+ART-0026;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_intent_resolver.py;self_test;FUNCTION;110;131;;DECLARATION_ONLY
+ART-0027;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_knowledge.py;extract;FUNCTION;17;42;text;DECLARATION_ONLY
+ART-0027;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_knowledge.py;validate;FUNCTION;44;52;item, text;DECLARATION_ONLY
+ART-0027;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_knowledge.py;main;FUNCTION;54;119;;DECLARATION_ONLY
+ART-0028;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_monitored_web.py;run;FUNCTION;19;47;;DECLARATION_ONLY
+ART-0028;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_monitored_web.py;run.sampler;FUNCTION;28;31;;DECLARATION_ONLY
+ART-0029;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_policy.py;Principal;CLASS;21;23;;DECLARATION_ONLY
+ART-0029;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_policy.py;authorize;FUNCTION;31;62;principal, action, grounds;DECLARATION_ONLY
+ART-0029;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_policy.py;self_test;FUNCTION;64;104;;DECLARATION_ONLY
+ART-0030;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_secure_http.py;execute;FUNCTION;27;29;question, principal;DECLARATION_ONLY
+ART-0030;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_secure_http.py;build_server;FUNCTION;32;114;registry, executor, port;DECLARATION_ONLY
+ART-0030;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_secure_http.py;build_server.Handler;CLASS;34;112;;DECLARATION_ONLY
+ART-0030;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_secure_http.py;build_server.Handler.log_message;FUNCTION;36;37;self, *args;DECLARATION_ONLY
+ART-0030;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_secure_http.py;build_server.Handler.reply;FUNCTION;39;53;self, status, body;DECLARATION_ONLY
+ART-0030;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_secure_http.py;build_server.Handler.do_POST;FUNCTION;56;112;self;DECLARATION_ONLY
+ART-0030;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_secure_http.py;self_test;FUNCTION;117;241;;DECLARATION_ONLY
+ART-0030;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_secure_http.py;self_test.probe;FUNCTION;126;131;question, principal;DECLARATION_ONLY
+ART-0030;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_secure_http.py;self_test.request;FUNCTION;147;176;token, body, origin, path;DECLARATION_ONLY
+ART-0030;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_secure_http.py;self_test.check;FUNCTION;178;182;name, condition;DECLARATION_ONLY
+ART-0032;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_secure_web.py;execute;FUNCTION;26;28;question, principal;DECLARATION_ONLY
+ART-0032;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_secure_web.py;website;FUNCTION;31;70;registry, port, executor;DECLARATION_ONLY
+ART-0032;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_secure_web.py;website.WebHandler;CLASS;36;67;;DECLARATION_ONLY
+ART-0032;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_secure_web.py;website.WebHandler.do_GET;FUNCTION;38;67;self;DECLARATION_ONLY
+ART-0032;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_secure_web.py;self_test;FUNCTION;73;178;;DECLARATION_ONLY
+ART-0032;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_secure_web.py;self_test.probe;FUNCTION;79;81;question, principal;DECLARATION_ONLY
+ART-0032;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_secure_web.py;self_test.check;FUNCTION;97;102;name, condition;DECLARATION_ONLY
+ART-0032;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_secure_web.py;self_test.request;FUNCTION;104;132;method, path, auth;DECLARATION_ONLY
+ART-0032;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_secure_web.py;main;FUNCTION;181;198;;DECLARATION_ONLY
+ART-0034;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_telemetry.py;measure;FUNCTION;124;153;operation;DECLARATION_ONLY
+ART-0034;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_telemetry.py;sample_resources;FUNCTION;156;182;;DECLARATION_ONLY
+ART-0034;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_telemetry.py;instrument;FUNCTION;210;221;operation;DECLARATION_ONLY
+ART-0034;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_telemetry.py;instrument.decorate;FUNCTION;214;219;function;DECLARATION_ONLY
+ART-0034;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_telemetry.py;instrument.decorate.wrapped;FUNCTION;216;218;*args, **kwargs;DECLARATION_ONLY
+ART-0034;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_telemetry.py;observe_http;FUNCTION;224;231;status;DECLARATION_ONLY
+ART-0034;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_telemetry.py;observe_retrieval;FUNCTION;234;236;vector_count, graph_count;DECLARATION_ONLY
+ART-0034;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_telemetry.py;self_test;FUNCTION;239;428;;DECLARATION_ONLY
+ART-0034;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_telemetry.py;self_test.check;FUNCTION;253;259;name, condition;DECLARATION_ONLY
+ART-0034;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_telemetry.py;self_test.get;FUNCTION;261;263;url;DECLARATION_ONLY
+ART-0035;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_workflow.py;State;CLASS;29;34;;DECLARATION_ONLY
+ART-0035;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_workflow.py;is_abstention;FUNCTION;36;42;result;DECLARATION_ONLY
+ART-0035;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_workflow.py;build_workflow;FUNCTION;45;156;retriever;DECLARATION_ONLY
+ART-0035;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_workflow.py;build_workflow.plan;FUNCTION;48;52;state;DECLARATION_ONLY
+ART-0035;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_workflow.py;build_workflow.retrieve;FUNCTION;54;59;state;DECLARATION_ONLY
+ART-0035;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_workflow.py;build_workflow.validate;FUNCTION;62;85;state;DECLARATION_ONLY
+ART-0035;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_workflow.py;build_workflow.route;FUNCTION;87;97;state;DECLARATION_ONLY
+ART-0035;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_workflow.py;build_workflow.accept;FUNCTION;99;102;state;DECLARATION_ONLY
+ART-0035;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_workflow.py;build_workflow.abstain;FUNCTION;104;116;state;DECLARATION_ONLY
+ART-0035;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_workflow.py;build_workflow.reject;FUNCTION;118;126;state;DECLARATION_ONLY
+ART-0035;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_workflow.py;run;FUNCTION;158;186;question, retriever;DECLARATION_ONLY
+ART-0035;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_workflow.py;self_test;FUNCTION;188;235;;DECLARATION_ONLY
+ART-0040;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/e2e_acl_registry.py;connect;FUNCTION;28;36;;DECLARATION_ONLY
+ART-0040;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/e2e_acl_registry.py;initialize;FUNCTION;38;45;conn;DECLARATION_ONLY
+ART-0040;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/e2e_acl_registry.py;allowed_ids;FUNCTION;48;63;conn, principal;DECLARATION_ONLY
+ART-0041;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/e2e_secure_retrieval.py;retrieve;FUNCTION;27;132;question, principal, conn;DECLARATION_ONLY
+ART-0042;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/e2e_secure_workflow.py;secure_ask;FUNCTION;30;60;question, principal, conn;DECLARATION_ONLY
+ART-0042;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/e2e_secure_workflow.py;secure_ask.protected_retriever;FUNCTION;32;51;query;DECLARATION_ONLY
+ART-0043;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/e2e_security_test.py;main;FUNCTION;33;344;;DECLARATION_ONLY
+ART-0043;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/e2e_security_test.py;main.check;FUNCTION;50;55;name, condition;DECLARATION_ONLY
+ART-0043;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/e2e_security_test.py;main.capture;FUNCTION;57;62;endpoint, body;DECLARATION_ONLY
+ART-0043;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/e2e_security_test.py;main.execute;FUNCTION;64;73;question, principal;DECLARATION_ONLY
+ART-0043;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/e2e_security_test.py;main.request;FUNCTION;75;104;token, question;DECLARATION_ONLY
+ART-0043;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/e2e_security_test.py;main.contains_secret;FUNCTION;106;109;value;DECLARATION_ONLY
+ART-0043;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/e2e_security_test.py;main.question_only;FUNCTION;198;220;query;DECLARATION_ONLY
+ART-0043;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/e2e_security_test.py;main.proper_abstention;FUNCTION;222;232;result;DECLARATION_ONLY
+ART-0045;sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/ocr.py;recognize_pdf;FUNCTION;7;36;path, pages;DECLARATION_ONLY

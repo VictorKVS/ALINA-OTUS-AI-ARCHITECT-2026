@@ -1,0 +1,499 @@
+{
+  "status": "PROPOSED_NOT_RUNTIME_VALIDATED",
+  "historical_reference": "ART-0091",
+  "note": "Domain ports, not public REST endpoints. Payload names are new candidates, not actual schema.",
+  "ports": [
+    {
+      "port_id": "PORT-CAND-01",
+      "component": "CMP-01",
+      "historical_method": "admit(request, ctx)",
+      "historical_output": "JobReceipt",
+      "historical_origin": "HISTORICAL_LLD_CANDIDATE",
+      "candidate_payload_fields": [
+        "request",
+        "idempotency_key"
+      ],
+      "candidate_result_fields": [
+        "job_id",
+        "request_digest",
+        "trace_id",
+        "admission_status"
+      ],
+      "context": "trusted_context.schema.json; server generated",
+      "result_envelope": "result_envelope.schema.json",
+      "negative_boundary": "Неверный метод, схема или идентификатор отклоняются; внутренние сведения не выдаются.",
+      "test_id": "TC-FR-01",
+      "status": "PROPOSED_NOT_RUNTIME_VALIDATED"
+    },
+    {
+      "port_id": "PORT-CAND-02",
+      "component": "CMP-02",
+      "historical_method": "decide(ctx, resource, action)",
+      "historical_output": "PolicyDecision",
+      "historical_origin": "HISTORICAL_LLD_CANDIDATE",
+      "candidate_payload_fields": [
+        "resource_ref",
+        "action",
+        "dependency_refs"
+      ],
+      "candidate_result_fields": [
+        "decision",
+        "policy_revision",
+        "epoch",
+        "receipt_id"
+      ],
+      "context": "trusted_context.schema.json; server generated",
+      "result_envelope": "result_envelope.schema.json",
+      "negative_boundary": "Чужой, отозванный либо отсутствующий scope: deny; ни содержимое, ни закрытые метаданные не возвращаются.",
+      "test_id": "TC-FR-02",
+      "status": "PROPOSED_NOT_RUNTIME_VALIDATED"
+    },
+    {
+      "port_id": "PORT-CAND-03",
+      "component": "CMP-03",
+      "historical_method": "register(handle, ctx)",
+      "historical_output": "SourceVersionRef",
+      "historical_origin": "HISTORICAL_LLD_CANDIDATE",
+      "candidate_payload_fields": [
+        "artifact_handle",
+        "classification",
+        "source_id",
+        "edition"
+      ],
+      "candidate_result_fields": [
+        "source_version_id",
+        "sha256",
+        "locator_base",
+        "receipt_id"
+      ],
+      "context": "trusted_context.schema.json; server generated",
+      "result_envelope": "result_envelope.schema.json",
+      "negative_boundary": "Повторная загрузка идентичного файла не создаёт независимых доказательств; неверная версия отклоняется.",
+      "test_id": "TC-FR-03",
+      "status": "PROPOSED_NOT_RUNTIME_VALIDATED"
+    },
+    {
+      "port_id": "PORT-CAND-04",
+      "component": "CMP-04",
+      "historical_method": "parse(source, profile, ctx)",
+      "historical_output": "ContentBlock[], coverage",
+      "historical_origin": "HISTORICAL_LLD_CANDIDATE",
+      "candidate_payload_fields": [
+        "source_version_ref",
+        "parser_profile"
+      ],
+      "candidate_result_fields": [
+        "content_blocks",
+        "coverage",
+        "defects"
+      ],
+      "context": "trusted_context.schema.json; server generated",
+      "result_envelope": "result_envelope.schema.json",
+      "negative_boundary": "Повреждённый или неподдерживаемый вход помещается в карантин/отклоняется, без фиктивного текста.",
+      "test_id": "TC-FR-04",
+      "status": "PROPOSED_NOT_RUNTIME_VALIDATED"
+    },
+    {
+      "port_id": "PORT-CAND-05",
+      "component": "CMP-05",
+      "historical_method": "extract(blocks, profile, ctx)",
+      "historical_output": "ClaimCandidate[]",
+      "historical_origin": "HISTORICAL_LLD_CANDIDATE",
+      "candidate_payload_fields": [
+        "content_blocks",
+        "domain_profile"
+      ],
+      "candidate_result_fields": [
+        "claim_candidates",
+        "evidence_links",
+        "unresolved"
+      ],
+      "context": "trusted_context.schema.json; server generated",
+      "result_envelope": "result_envelope.schema.json",
+      "negative_boundary": "Неподтверждённое утверждение не получает статус подтверждённого.",
+      "test_id": "TC-FR-05",
+      "status": "PROPOSED_NOT_RUNTIME_VALIDATED"
+    },
+    {
+      "port_id": "PORT-CAND-06",
+      "component": "CMP-06",
+      "historical_method": "apply(delta, revision, ctx)",
+      "historical_output": "GraphRevision",
+      "historical_origin": "HISTORICAL_LLD_CANDIDATE",
+      "candidate_payload_fields": [
+        "graph_delta",
+        "expected_revision"
+      ],
+      "candidate_result_fields": [
+        "graph_revision",
+        "conflicts",
+        "provenance_digest"
+      ],
+      "context": "trusted_context.schema.json; server generated",
+      "result_envelope": "result_envelope.schema.json",
+      "negative_boundary": "Ребро без допустимого источника либо с отозванной видимостью не используется.",
+      "test_id": "TC-FR-06",
+      "status": "PROPOSED_NOT_RUNTIME_VALIDATED"
+    },
+    {
+      "port_id": "PORT-CAND-07",
+      "component": "CMP-07",
+      "historical_method": "build_index(block_ids, revision, ctx)",
+      "historical_output": "IndexManifest",
+      "historical_origin": "HISTORICAL_LLD_CANDIDATE",
+      "candidate_payload_fields": [
+        "block_ids",
+        "source_revision",
+        "embedding_model_ref"
+      ],
+      "candidate_result_fields": [
+        "index_manifest",
+        "vector_count",
+        "projection_revision",
+        "digest"
+      ],
+      "context": "trusted_context.schema.json; server generated",
+      "result_envelope": "result_envelope.schema.json",
+      "negative_boundary": "После отзыва источник исключается из разрешённой выдачи; сбой индекса не открывает доступ.",
+      "test_id": "TC-FR-07",
+      "status": "PROPOSED_NOT_RUNTIME_VALIDATED"
+    },
+    {
+      "port_id": "PORT-CAND-08",
+      "component": "CMP-08",
+      "historical_method": "plan(query, kb, ctx, budget)",
+      "historical_output": "RetrievalPlan",
+      "historical_origin": "HISTORICAL_LLD_CANDIDATE",
+      "candidate_payload_fields": [
+        "query",
+        "kb_version_ref",
+        "budget"
+      ],
+      "candidate_result_fields": [
+        "retrieval_plan",
+        "mode",
+        "top_k",
+        "max_hops",
+        "deadline"
+      ],
+      "context": "trusted_context.schema.json; server generated",
+      "result_envelope": "result_envelope.schema.json",
+      "negative_boundary": "Превышение лимита либо отсутствие подходящей стратегии приводит к контролируемому завершению.",
+      "test_id": "TC-FR-08",
+      "status": "PROPOSED_NOT_RUNTIME_VALIDATED"
+    },
+    {
+      "port_id": "PORT-CAND-09",
+      "component": "CMP-09",
+      "historical_method": "retrieve(plan, ctx)",
+      "historical_output": "EvidenceContext",
+      "historical_origin": "HISTORICAL_LLD_CANDIDATE",
+      "candidate_payload_fields": [
+        "retrieval_plan"
+      ],
+      "candidate_result_fields": [
+        "evidence_context",
+        "graph_path_proof",
+        "source_revisions",
+        "policy_epoch"
+      ],
+      "context": "trusted_context.schema.json; server generated",
+      "result_envelope": "result_envelope.schema.json",
+      "negative_boundary": "Недоступные узлы, ребра, фрагменты и метаданные не попадают в ответ, даже при совпадении запроса.",
+      "test_id": "TC-FR-09",
+      "status": "PROPOSED_NOT_RUNTIME_VALIDATED"
+    },
+    {
+      "port_id": "PORT-CAND-10",
+      "component": "CMP-10",
+      "historical_method": "execute(task, config, ctx)",
+      "historical_output": "DraftReport",
+      "historical_origin": "HISTORICAL_LLD_CANDIDATE",
+      "candidate_payload_fields": [
+        "task",
+        "agent_config_ref",
+        "budget"
+      ],
+      "candidate_result_fields": [
+        "agent_run_id",
+        "draft_report",
+        "step_receipts",
+        "run_status"
+      ],
+      "context": "trusted_context.schema.json; server generated",
+      "result_envelope": "result_envelope.schema.json",
+      "negative_boundary": "Нет доказательств/превышен бюджет/запрещён tool: контролируемый отказ, никакого автоодобрения.",
+      "test_id": "TC-FR-10",
+      "status": "PROPOSED_NOT_RUNTIME_VALIDATED"
+    },
+    {
+      "port_id": "PORT-CAND-11",
+      "component": "CMP-11",
+      "historical_method": "propose_prompt(requirement, kb, ctx)",
+      "historical_output": "PromptTemplateVersion",
+      "historical_origin": "HISTORICAL_LLD_CANDIDATE",
+      "candidate_payload_fields": [
+        "agent_requirement",
+        "kb_version_ref",
+        "approved_template_ref"
+      ],
+      "candidate_result_fields": [
+        "prompt_version",
+        "allowed_tools",
+        "digest",
+        "status"
+      ],
+      "context": "trusted_context.schema.json; server generated",
+      "result_envelope": "result_envelope.schema.json",
+      "negative_boundary": "Неутверждённая или несовместимая версия не выпускается.",
+      "test_id": "TC-FR-11",
+      "status": "PROPOSED_NOT_RUNTIME_VALIDATED"
+    },
+    {
+      "port_id": "PORT-CAND-12",
+      "component": "CMP-12",
+      "historical_method": "propose_rag(requirement, dev, ctx)",
+      "historical_output": "RAGProfileVersion",
+      "historical_origin": "HISTORICAL_LLD_CANDIDATE",
+      "candidate_payload_fields": [
+        "agent_requirement",
+        "dev_dataset_ref",
+        "candidate_modes",
+        "evaluation_criteria"
+      ],
+      "candidate_result_fields": [
+        "rag_profile_version",
+        "dev_metrics",
+        "frozen_digest",
+        "eval_plan"
+      ],
+      "context": "trusted_context.schema.json; server generated",
+      "result_envelope": "result_envelope.schema.json",
+      "negative_boundary": "Конфигурация без независимого критерия оценивания не проходит release gate.",
+      "test_id": "TC-FR-12",
+      "status": "PROPOSED_NOT_RUNTIME_VALIDATED"
+    },
+    {
+      "port_id": "PORT-CAND-13",
+      "component": "CMP-13",
+      "historical_method": "evaluate(candidate, sealed_test, ctx)",
+      "historical_output": "ReviewDecision",
+      "historical_origin": "HISTORICAL_LLD_CANDIDATE",
+      "candidate_payload_fields": [
+        "candidate_ref",
+        "sealed_test_ref",
+        "candidate_digest"
+      ],
+      "candidate_result_fields": [
+        "review_decision",
+        "defects",
+        "evidence_metrics",
+        "receipt_digest"
+      ],
+      "context": "trusted_context.schema.json; server generated",
+      "result_envelope": "result_envelope.schema.json",
+      "negative_boundary": "Поддельная ссылка, конфликт прав или отсутствие достаточных доказательств приводит к отказу/эскалации.",
+      "test_id": "TC-FR-13",
+      "status": "PROPOSED_NOT_RUNTIME_VALIDATED"
+    },
+    {
+      "port_id": "PORT-CAND-14",
+      "component": "CMP-14",
+      "historical_method": "publish(candidate, review, ctx)",
+      "historical_output": "KBVersion",
+      "historical_origin": "HISTORICAL_LLD_CANDIDATE",
+      "candidate_payload_fields": [
+        "kb_candidate_ref",
+        "review_receipt",
+        "expected_active_version"
+      ],
+      "candidate_result_fields": [
+        "kb_version_ref",
+        "release_receipt",
+        "revocation_status"
+      ],
+      "context": "trusted_context.schema.json; server generated",
+      "result_envelope": "result_envelope.schema.json",
+      "negative_boundary": "Публикация без reviewer запрещена; отзыв исключает производные знания из новой выдачи.",
+      "test_id": "TC-FR-14",
+      "status": "PROPOSED_NOT_RUNTIME_VALIDATED"
+    },
+    {
+      "port_id": "PORT-CAND-15",
+      "component": "CMP-15",
+      "historical_method": "bind_config(kb,prompt,rag,model,policy,receipt,ctx)",
+      "historical_output": "AgentDesignManifest",
+      "historical_origin": "HISTORICAL_LLD_CANDIDATE",
+      "candidate_payload_fields": [
+        "kb_version_ref",
+        "prompt_version_ref",
+        "rag_profile_ref",
+        "model_ref",
+        "policy_ref",
+        "review_receipt"
+      ],
+      "candidate_result_fields": [
+        "agent_manifest_ref",
+        "version_tuple",
+        "manifest_digest",
+        "compatibility_result"
+      ],
+      "context": "trusted_context.schema.json; server generated",
+      "result_envelope": "result_envelope.schema.json",
+      "negative_boundary": "Запуск на неутверждённой или отозванной конфигурации запрещён.",
+      "test_id": "TC-FR-15",
+      "status": "PROPOSED_NOT_RUNTIME_VALIDATED"
+    },
+    {
+      "port_id": "PORT-CAND-16",
+      "component": "CMP-16",
+      "historical_method": "query_agent(binding, query, ctx)",
+      "historical_output": "ScopedRetrievalResponse",
+      "historical_origin": "HISTORICAL_LLD_CANDIDATE",
+      "candidate_payload_fields": [
+        "agent_binding_ref",
+        "query"
+      ],
+      "candidate_result_fields": [
+        "scoped_evidence",
+        "version_ref",
+        "receipt_id"
+      ],
+      "context": "trusted_context.schema.json; server generated",
+      "result_envelope": "result_envelope.schema.json",
+      "negative_boundary": "Вызов вне scope, подмена версии или прямой обход PDP отклоняются.",
+      "test_id": "TC-FR-16",
+      "status": "PROPOSED_NOT_RUNTIME_VALIDATED"
+    },
+    {
+      "port_id": "PORT-CAND-17",
+      "component": "CMP-17",
+      "historical_method": "record(event,ctx)",
+      "historical_output": "AuditReceipt",
+      "historical_origin": "HISTORICAL_LLD_CANDIDATE",
+      "candidate_payload_fields": [
+        "event_type",
+        "trace_id",
+        "allowlisted_metadata"
+      ],
+      "candidate_result_fields": [
+        "audit_receipt",
+        "event_digest",
+        "record_status"
+      ],
+      "context": "trusted_context.schema.json; server generated",
+      "result_envelope": "result_envelope.schema.json",
+      "negative_boundary": "Пропуск обязательного события обнаруживается; секреты и закрытый текст не попадают в логи.",
+      "test_id": "TC-FR-17",
+      "status": "PROPOSED_NOT_RUNTIME_VALIDATED"
+    },
+    {
+      "port_id": "PORT-CAND-18",
+      "component": "CMP-18",
+      "historical_method": "attest(artifact,build,ctx)",
+      "historical_output": "ProvenanceManifest",
+      "historical_origin": "HISTORICAL_LLD_CANDIDATE",
+      "candidate_payload_fields": [
+        "artifact_refs",
+        "build_ref",
+        "model_refs",
+        "dependency_manifest"
+      ],
+      "candidate_result_fields": [
+        "provenance_manifest",
+        "sbom_ref",
+        "integrity_status"
+      ],
+      "context": "trusted_context.schema.json; server generated",
+      "result_envelope": "result_envelope.schema.json",
+      "negative_boundary": "Изменение хеша/версии выявляется; непроверенная сборка не утверждается.",
+      "test_id": "TC-FR-18",
+      "status": "PROPOSED_NOT_RUNTIME_VALIDATED"
+    },
+    {
+      "port_id": "PORT-CAND-19",
+      "component": "CMP-19",
+      "historical_method": "curate_profile(role,evidence)",
+      "historical_output": "reviewed MethodPackage",
+      "historical_origin": "FULL_DERIVED_DETAIL_CANDIDATE",
+      "candidate_payload_fields": [
+        "role_profile_ref",
+        "evidence_refs"
+      ],
+      "candidate_result_fields": [
+        "method_package_ref",
+        "competency_gaps",
+        "review_status"
+      ],
+      "context": "trusted_context.schema.json; server generated",
+      "result_envelope": "result_envelope.schema.json",
+      "negative_boundary": "Неподтверждённая компетенция отмечается как пробел, а не утверждённый факт.",
+      "test_id": "TC-FR-19",
+      "status": "PROPOSED_NOT_RUNTIME_VALIDATED"
+    },
+    {
+      "port_id": "PORT-CAND-20",
+      "component": "CMP-20",
+      "historical_method": "evaluate_hypotheses(mandates,evidence)",
+      "historical_output": "separate opinions",
+      "historical_origin": "FULL_DERIVED_DETAIL_CANDIDATE",
+      "candidate_payload_fields": [
+        "expert_mandates",
+        "evidence_refs"
+      ],
+      "candidate_result_fields": [
+        "separate_opinions",
+        "conflict_records",
+        "review_receipt"
+      ],
+      "context": "trusted_context.schema.json; server generated",
+      "result_envelope": "result_envelope.schema.json",
+      "negative_boundary": "Мнения без независимой проверки не считаются консенсусом.",
+      "test_id": "TC-FR-20",
+      "status": "PROPOSED_NOT_RUNTIME_VALIDATED"
+    },
+    {
+      "port_id": "PORT-CAND-21",
+      "component": "CMP-21",
+      "historical_method": "backtest(data,cutoff,model)",
+      "historical_output": "temporal split metrics",
+      "historical_origin": "FULL_DERIVED_DETAIL_CANDIDATE",
+      "candidate_payload_fields": [
+        "dataset_ref",
+        "availability_cutoff",
+        "model_ref"
+      ],
+      "candidate_result_fields": [
+        "forecast",
+        "temporal_metrics",
+        "split_manifest"
+      ],
+      "context": "trusted_context.schema.json; server generated",
+      "result_envelope": "result_envelope.schema.json",
+      "negative_boundary": "Утечка будущих данных или нарушение временной границы делает тест недействительным.",
+      "test_id": "TC-FR-21",
+      "status": "PROPOSED_NOT_RUNTIME_VALIDATED"
+    },
+    {
+      "port_id": "PORT-CAND-22",
+      "component": "CMP-22",
+      "historical_method": "export(approved_manifest,scope)",
+      "historical_output": "signed package",
+      "historical_origin": "FULL_DERIVED_DETAIL_CANDIDATE",
+      "candidate_payload_fields": [
+        "approved_manifest_ref",
+        "export_scope"
+      ],
+      "candidate_result_fields": [
+        "package_ref",
+        "signed_manifest",
+        "delivery_receipt"
+      ],
+      "context": "trusted_context.schema.json; server generated",
+      "result_envelope": "result_envelope.schema.json",
+      "negative_boundary": "Запрещённый элемент или отсутствующее разрешение блокирует экспорт.",
+      "test_id": "TC-FR-22",
+      "status": "PROPOSED_NOT_RUNTIME_VALIDATED"
+    }
+  ]
+}

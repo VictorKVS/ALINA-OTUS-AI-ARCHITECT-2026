@@ -1,0 +1,55 @@
+﻿case;stage;wp_id;title;person_hours;labor_rub
+LOW;M2;WP-M2-01;Изолированный стенд и совместимый M1 retest;192;437750
+LOW;M2;WP-M2-02;Реестр документов, ingestion, OCR и карантин;320;720375
+LOW;M2;WP-M2-03;Авторитетное хранение, индексы и retrieval;414;988125
+LOW;M2;WP-M2-04;API, bounded workflow и evidence validation;418;956165
+LOW;M2;WP-M2-05;ACL, PEP/PDP, egress и negative test baseline;392;898365
+LOW;M2;WP-M2-06;Пилот бизнес-эффекта и RAG quality;264;553860
+LOW;M3;WP-M3-01;Версии prompt/RAG и Knowledge/Model release;425;997560
+LOW;M3;WP-M3-02;Жизненный цикл знаний, reviewer и отзыв;444;989655
+LOW;M3;WP-M3-03;Конфигурации агента, scoped knowledge API и tools;444;1020595
+LOW;M4;WP-M4-01;Observability, аудит и эксплуатационные SLO;367;852210
+LOW;M4;WP-M4-02;Sizing, нагрузка и inference serving;560;1297440
+LOW;M4;WP-M4-03;HA/DR и согласованное восстановление данных;515;1201050
+LOW;M4;WP-M4-04;Поставочная цепочка, IaC и gated CI/CD;501;1172065
+LOW;M4;WP-M4-05;Production rollout, runbooks и FinOps;521;1181755
+LOW;M5;WP-M5-01;Профессиональные профили;530;1178525
+LOW;M5;WP-M5-02;Экспертная комиссия и разногласия;508;1089105
+LOW;M5;WP-M5-03;Прогноз и leakage-free backtesting;629;1439560
+LOW;M5;WP-M5-04;Контролируемый экспорт FULL и квалификация;753;1663450
+BASE;M2;WP-M2-01;Изолированный стенд и совместимый M1 retest;236;632000
+BASE;M2;WP-M2-02;Реестр документов, ingestion, OCR и карантин;396;1049200
+BASE;M2;WP-M2-03;Авторитетное хранение, индексы и retrieval;516;1448400
+BASE;M2;WP-M2-04;API, bounded workflow и evidence validation;520;1398400
+BASE;M2;WP-M2-05;ACL, PEP/PDP, egress и negative test baseline;488;1315200
+BASE;M2;WP-M2-06;Пилот бизнес-эффекта и RAG quality;328;808800
+BASE;M3;WP-M3-01;Версии prompt/RAG и Knowledge/Model release;528;1458400
+BASE;M3;WP-M3-02;Жизненный цикл знаний, reviewer и отзыв;552;1447200
+BASE;M3;WP-M3-03;Конфигурации агента, scoped knowledge API и tools;552;1492800
+BASE;M4;WP-M4-01;Observability, аудит и эксплуатационные SLO;456;1244800
+BASE;M4;WP-M4-02;Sizing, нагрузка и inference serving;696;1896800
+BASE;M4;WP-M4-03;HA/DR и согласованное восстановление данных;640;1755200
+BASE;M4;WP-M4-04;Поставочная цепочка, IaC и gated CI/CD;624;1716800
+BASE;M4;WP-M4-05;Production rollout, runbooks и FinOps;648;1729600
+BASE;M5;WP-M5-01;Профессиональные профили;660;1726000
+BASE;M5;WP-M5-02;Экспертная комиссия и разногласия;632;1593600
+BASE;M5;WP-M5-03;Прогноз и leakage-free backtesting;784;2111200
+BASE;M5;WP-M5-04;Контролируемый экспорт FULL и квалификация;936;2431200
+HIGH;M2;WP-M2-01;Изолированный стенд и совместимый M1 retest;321;1032360
+HIGH;M2;WP-M2-02;Реестр документов, ingestion, OCR и карантин;537;1707480
+HIGH;M2;WP-M2-03;Авторитетное хранение, индексы и retrieval;698;2351880
+HIGH;M2;WP-M2-04;API, bounded workflow и evidence validation;705;2276640
+HIGH;M2;WP-M2-05;ACL, PEP/PDP, egress и negative test baseline;661;2138640
+HIGH;M2;WP-M2-06;Пилот бизнес-эффекта и RAG quality;445;1317600
+HIGH;M3;WP-M3-01;Версии prompt/RAG и Knowledge/Model release;715;2369400
+HIGH;M3;WP-M3-02;Жизненный цикл знаний, reviewer и отзыв;747;2350200
+HIGH;M3;WP-M3-03;Конфигурации агента, scoped knowledge API и tools;748;2426760
+HIGH;M4;WP-M4-01;Observability, аудит и эксплуатационные SLO;619;2029320
+HIGH;M4;WP-M4-02;Sizing, нагрузка и inference serving;942;3080880
+HIGH;M4;WP-M4-03;HA/DR и согласованное восстановление данных;866;2850360
+HIGH;M4;WP-M4-04;Поставочная цепочка, IaC и gated CI/CD;845;2790840
+HIGH;M4;WP-M4-05;Production rollout, runbooks и FinOps;877;2809080
+HIGH;M5;WP-M5-01;Профессиональные профили;894;2806200
+HIGH;M5;WP-M5-02;Экспертная комиссия и разногласия;856;2591400
+HIGH;M5;WP-M5-03;Прогноз и leakage-free backtesting;1061;3427920
+HIGH;M5;WP-M5-04;Контролируемый экспорт FULL и квалификация;1267;3949320

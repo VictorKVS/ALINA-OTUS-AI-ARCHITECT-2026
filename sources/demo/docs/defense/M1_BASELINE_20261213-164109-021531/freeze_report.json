@@ -1,0 +1,72 @@
+{
+  "stage": "DEMO-10.1",
+  "status": "FROZEN_FUNCTIONAL_BASELINE",
+  "scope": "FUNCTIONAL_M1_BASELINE_ONLY",
+  "qualification": "NOT_PERFORMED",
+  "tests_rerun": false,
+  "errors": [],
+  "warnings": [],
+  "m1": {
+    "run_id": "e2e2ef2c070549d9",
+    "passed": 14,
+    "total": 14,
+    "sha256": "003d7875079bd106fd246d8a90ade663ed83650bc13392a90b7dcfd3eb52cbe8"
+  },
+  "cmp04": {
+    "passed": 15,
+    "total": 15,
+    "sha256": "aeb75cdf912eb03716cc0b1a9eeb0eab831f72b817877bae7035d668efebeb00"
+  },
+  "cmp13": {
+    "passed": 65,
+    "total": 65,
+    "sha256": "1e8de1dec3b37f4589210d89a934c4b81980d0298d1951cf794b1580857189f4",
+    "scope": {
+      "corpus": "SYNTHETIC_E2E",
+      "grafana": "EXISTING_LIVE_EXPORTER_TITLE_CHECK_ONLY",
+      "isolated_prometheus_scrape": "NOT_TESTED",
+      "source_revocation": "TRANSACTION_ROLLBACK_ONLY",
+      "general_semantic_accuracy": "NOT_QUALIFIED"
+    }
+  },
+  "public_question": {
+    "answer": "Project Orion | is | a synthetic ALINA training project [S1]",
+    "workflow_seconds": 0.8,
+    "vector_hits": 1,
+    "graph_expansion": 0
+  },
+  "pinned_code_mismatches": [],
+  "additional_code_current_hashes": {
+    "demo_auth.py": "f86de612eff78da274387d479e1130fec4f181af76cd6c4a1d6ebd6e7ed3a1e2",
+    "demo_policy.py": "3f5834758356588b44212713aa398b4b0d1cab65e97d8d66b1802bb4c31a19d8",
+    "demo_grounding.py": "56695a459833682116ed746a12b8b6558cdfa56d910b99f049e996e2465b4ed5",
+    "demo_telemetry.py": "9df2b7568a75b19977dc4b943d74fc2af5574102a13cf3b02ea00ca5c021aed2",
+    "ocr.py": "54e5e42984860239fff86194dad899a162c429d2751753e00a080e5383f4f6e7",
+    "ocr.ps1": "b70f7e1e744d782ae3c43bd911908ad1221b9148aed8cc1517bdd12941e5893d",
+    "demo_cmp04_ocr_en/ocr.py": "54e5e42984860239fff86194dad899a162c429d2751753e00a080e5383f4f6e7",
+    "demo_cmp04_ocr_en/ocr.ps1": "d6f863beb96be81b8f205cc3edb74939e47c68a63a4291b94ab29dc193ae379f",
+    "demo_monitored_web.py": "a4ab5cbb9805b367594e2a845715fe34d935434c79ee48a79a70b34e80048f5d"
+  },
+  "design_review": [
+    {
+      "file": "ALINA_PROGRAM_BLOCKS_AND_BUILD_PLAN_v0.1.md",
+      "reviewed_sha256": "2bf231abdc59ee4b6d120f26e80d54768caf2282782e121df14c4c6e169fb78d",
+      "current_sha256": "2bf231abdc59ee4b6d120f26e80d54768caf2282782e121df14c4c6e169fb78d",
+      "state": "MATCH"
+    },
+    {
+      "file": "ALINA_C4_L1_L2_FULL_MVP_v0.1.md",
+      "reviewed_sha256": "fd11e95e15b06cae5ab0a6fee5ee981bdb659e19d0299c1176567b99dbdb2ea3",
+      "current_sha256": "fd11e95e15b06cae5ab0a6fee5ee981bdb659e19d0299c1176567b99dbdb2ea3",
+      "state": "MATCH"
+    },
+    {
+      "file": "FATHER_ALINA_L3_SEQUENCE_DFD_ER_DEPLOYMENT_v0.1.md",
+      "reviewed_sha256": "3974f27b290c3428afbf23f5ebfe347299d9d530221dfd18e5f99b07a1f1bc13",
+      "current_sha256": "3974f27b290c3428afbf23f5ebfe347299d9d530221dfd18e5f99b07a1f1bc13",
+      "state": "MATCH"
+    }
+  ],
+  "matrix_rows": 22,
+  "directory": "F:\\ALINA_DEMO\\docs\\defense\\M1_BASELINE_20261213-164109-021531"
+}

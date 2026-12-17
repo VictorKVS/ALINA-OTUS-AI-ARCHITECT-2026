@@ -1,0 +1,9 @@
+﻿outcome_id;paraphrased_public_course_outcome_or_related_theme;lesson_ids_derived_map;project_output;remaining
+OUT-01;Требования, проектирование от PoC до Production;U01 U02 U03 U09 U10;Паспорт, BR/SR, WBS, gates;Согласование и промышленная приёмка
+OUT-02;HLD/LLD и архитектурные решения;U04 U05 U08;C4, контракты, ADR;Рендер и согласование ADR
+OUT-03;RAG, агенты и MAS;U06 U07 U12;Граф/вектор, evidence, workflow;Сравнительный eval и полноценный MAS
+OUT-04;Интеграции, обработка и хранение данных;U11 U12 U23 U31;Data lineage и API;Тест production integrations
+OUT-05;Качество, ИБ, наблюдаемость;U13 U14 U15 U30;Threat model, узкие evidence, SLO и Model Card;Benchmark, security qualification, SLA
+OUT-06;Sizing, inference и масштабирование;U16 U17 U20 U21 U22 U24 U25 U26 U27;Capacity hypotheses и варианты;Измерения, restore, production deployment
+OUT-07;MLOps, IaC и CI/CD;U18 U19 U29;LLMOps и pipeline design;Воспроизводимый CI и эксплуатационный выпуск
+OUT-08;Экономика и комплексное решение;U02 U28 U29 U30;R12 TCO, maturity, FinOps exercise;Фактические затраты, ценность, согласование

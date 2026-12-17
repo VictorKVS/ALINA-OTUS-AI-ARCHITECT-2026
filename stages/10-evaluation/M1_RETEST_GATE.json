@@ -1,0 +1,16 @@
+{
+  "status": "NOT_READY_FOR_AUTOMATIC_M1_RETEST",
+  "missing_current_python_package_specs": [
+    "neo4j",
+    "qdrant_client"
+  ],
+  "current_python": "3.10.11",
+  "baseline_match": true,
+  "prior_report_identity_matches": true,
+  "services_probed": false,
+  "isolated_test_database_verified": false,
+  "dependency_versions_verified": false,
+  "cleanup_verified_current_run": false,
+  "original_retest_executed": false,
+  "env_content_read_or_copied": false
+}
