@@ -20,6 +20,36 @@
 
 ---
 
+<!-- ALINA-SHOWCASE-BEGIN -->
+
+## ALINA — визуальная демонстрация системы
+
+### Главная страница платформы
+
+![ALINA](media/screenshots/01_site.png)
+
+### ALINA Knowledge Studio
+
+![Knowledge Studio](media/screenshots/02_studio.png)
+
+### От знаний к интеллектуальным агентам
+
+| Формирование базы знаний | Проектирование агента |
+|---|---|
+| ![Knowledge](media/screenshots/03_knowledge.png) | ![Agent](media/screenshots/04_agent.png) |
+| **Конфигурация агента** | **Трассировка операций** |
+| ![Agent Draft](media/screenshots/05_agent_draft.png) | ![Trace](media/screenshots/06_trace.png) |
+| **Модели и обучение** | **Мобильный интерфейс** |
+| ![Models](media/screenshots/07_models.png) | ![Mobile](media/screenshots/08_mobile.png) |
+
+Скриншоты демонстрационной сборки R17 от 17.12.2026.
+Интерфейс Studio не является подтверждением полной промышленной реализации.
+
+<!-- ALINA-SHOWCASE-END -->
+
+---
+
+
 # ALINA — защищённый AI-аналитик корпоративных знаний
 
 **Выпускной проект OTUS AI-Архитектор · Виктор Куличенко**
@@ -132,4 +162,5 @@ M4: сценарные OPEX 1,07 млн руб./мес., TCO за последу
 [Инструкция запуска](stages/09-mvp/QUICKSTART.md).
 
 Архив M1 и frozen Studio неизменны; статус полной квалификации и гейтов сдачи не изменён.
+
 
