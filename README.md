@@ -20,6 +20,14 @@
 
 ---
 
+## Выпускной архитектурный альбом
+
+**[ALINA Architecture Defense — открыть маршрут защиты](https://github.com/VictorKVS/ALINA-OTUS-AI-ARCHITECT-2026/tree/docs/architecture-defense/docs/architecture-defense)**
+
+Расширенные материалы защиты развиваются в отдельной ветке. Выпуск v1.0.0-otus сохранён.
+
+---
+
 <!-- ALINA-SHOWCASE-BEGIN -->
 
 ## ALINA — визуальная демонстрация системы
