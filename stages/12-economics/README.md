@@ -102,3 +102,8 @@ TCO, FinOps, трудозатраты, инфраструктура.
 
 ### R18.3 — рыночный срез 22.12.2026 и паспорта формул
 [Рыночный срез](MARKET_RESEARCH_R18.md) · [Реестр формул](FORMULA_REGISTER_R18.md) · [Параметры](market_20261222/PRICE_INPUTS.json).
+
+
+## Связь с Product Management
+
+[Дашборд продуктовой экономики](../02-business/product_management/PRODUCT_DASHBOARD.html) использует R12 MATURITY_COSTS и ASSUMPTIONS; разделяет клиентский TCO, экономический эффект, прайсы конкурентов и независимые гипотезы выручки поставщика. [Методика](../02-business/product_management/PRODUCT_MANAGEMENT.md). 36/36 сверка расчётов по четырём метрикам; рыночная квалификация не завершена.

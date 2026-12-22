@@ -49,3 +49,8 @@ AS-IS / TO-BE, пользователи, KPI и ценность.
 [Маршрут всех этапов](../15-retrospective/PROJECT_ROUTE.md) · [Итоговое заключение](../15-retrospective/FINAL_CONCLUSION.md) · [Гейты сдачи](../15-retrospective/READINESS_GATES.md) · [Уроки](../15-retrospective/LESSONS_AND_REUSE.md) · [Дневники архитектора](../../ARCHITECT_DIARY.md) и [разработчика](../../DEVELOPMENT_DIARY.md).
 
 7 бизнес-требований, 10 KPI-гипотез; интервью не проведены.
+
+
+## Product Management — R18.3-PM
+
+[Продуктовая стратегия и рыночное исследование](product_management/PRODUCT_MANAGEMENT.md) · [Интерактивный локальный HTML](product_management/PRODUCT_DASHBOARD.html) · [Реестр](product_management/COMPETITOR_REGISTER.json) · [Проверки](product_management/TEST_REPORT.txt). Сегментация, Job-to-be-done, косвенные/прямые конкуренты, MVP→M5, коммерческие гипотезы, TAM/SAM/SOM pending, связь KPI и экономики R12/R18. В GitHub HTML доступен как файл; после pull открыть в браузере локально.

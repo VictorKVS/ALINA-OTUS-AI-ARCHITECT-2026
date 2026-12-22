@@ -1,0 +1,281 @@
+{
+  "as_of": "2026-12-22",
+  "status": "PUBLIC_SOURCE_REVIEW_NOT_BENCHMARK",
+  "competitors": [
+    {
+      "name": "ALINA",
+      "class": "Собственная разработка",
+      "market": "MVP",
+      "deployment": "Локальный MVP подтверждён; полный air-gap не квалифицирован",
+      "knowledge": "Синтетический тест GraphRAG с расширением 1; цитируемый факт",
+      "security": "13/13 unit/HTTP и 5/5 live A/B в узком сценарии, не production",
+      "price": "R12/R18 — собственная себестоимость; цена продажи не установлена",
+      "source": "../../../reviews/EXP-18/R18_02_LIVE_ACCEPTANCE.md",
+      "action": "Определить платёжеспособный спрос и подтвердить качество на реальных разрешённых задачах."
+    },
+    {
+      "name": "Jay Knowledge Hub / Just AI",
+      "class": "Прямой конкурент",
+      "market": "РФ",
+      "deployment": "On-prem / приватное облако заявлены",
+      "knowledge": "RAG, ссылки на первоисточник, корпоративная база знаний",
+      "security": "Контроль доступа заявлен; точная семантика производных узлов и отзыв не проверены",
+      "price": "Цена по запросу / не найдена в открытом описании",
+      "source": "https://just-ai.com/products/ai-baza-znaniy/",
+      "action": "Проверить единый тест A/B, поузловой ACL, HIL, состав КП, локальный LLM."
+    },
+    {
+      "name": "Naumen KMS Copilot",
+      "class": "Прямой конкурент",
+      "market": "РФ",
+      "deployment": "Редакция / конфигурация закрытого контура — запросить",
+      "knowledge": "RAG и ответы с источниками, рабочее место оператора",
+      "security": "Политики доступа/GraphRAG в выбранной версии не проверены",
+      "price": "Расчёт стоимости у поставщика",
+      "source": "https://www.naumen.ru/products/kms/tour/",
+      "action": "Целевая ниша: справки ИБ вместо только сервисного ответа; запросить и проверить."
+    },
+    {
+      "name": "Ragia",
+      "class": "Прямой конкурент",
+      "market": "РФ",
+      "deployment": "Отдельный On-Prem тариф по запросу",
+      "knowledge": "RAG, ассистенты, база знаний, роли и SSO в описании",
+      "security": "SSO/LDAP/Keycloak заявлены; права узлов, отзыв и egress не проверены",
+      "price": "Облачные пакеты 6 900–89 900 ₽/мес; On-Prem — индивидуально",
+      "source": "https://ragia.ru/price/",
+      "action": "Сравнить предложение на одинаковом корпусе и запросить On-Prem КП."
+    },
+    {
+      "name": "RAGFlow",
+      "class": "Платформа для build/buy",
+      "market": "Международный",
+      "deployment": "Self-host Docker Compose, локальные модели; enterprise On-Prem",
+      "knowledge": "Парсинг документов, retrieval, открываемые цитаты",
+      "security": "Сквозной ACL/отзыв в целевой редакции не проверен",
+      "price": "Enterprise custom; облачные планы не эквивалентны закрытому контуру",
+      "source": "https://ragflow.io/docs",
+      "action": "Контрольный baseline парсинга и retrieval, а не только внешний конкурент."
+    },
+    {
+      "name": "Dify",
+      "class": "Платформа для build/buy",
+      "market": "Международный",
+      "deployment": "Community/Enterprise self-host, поддержка локальных моделей",
+      "knowledge": "Workflow, RAG, knowledge pipeline, агенты",
+      "security": "Enterprise SSO/управление ролями заявлены; node/edge ACL и отзыв не проверены",
+      "price": "Cloud $59/$159 в месяц за workspace; enterprise custom; условия лицензии отдельно",
+      "source": "https://dify.ai/pricing/dify-enterprise",
+      "action": "Сравнить время настройки, правила лицензирования, адаптацию HITL и контроль доступа."
+    },
+    {
+      "name": "Glean",
+      "class": "Корпоративный поиск",
+      "market": "Международный",
+      "deployment": "Закрытый локальный air-gap не подтверждён источниками",
+      "knowledge": "Enterprise graph, RAG, межсистемный поиск/коннекторы",
+      "security": "Синхронизация разрешений источников документирована; эквивалентность узловому ACL не проверена",
+      "price": "Публичный сопоставимый тариф не установлен",
+      "source": "https://docs.glean.com/connectors/connectors-power-glean",
+      "action": "Референс permission-aware enterprise search, не заявлять превосходство."
+    },
+    {
+      "name": "Microsoft 365 Copilot Business",
+      "class": "Корпоративный помощник",
+      "market": "Международный",
+      "deployment": "Облачный M365; не эквивалент air-gap",
+      "knowledge": "Корпоративный поиск, grounding и интеграция приложений",
+      "security": "Enterprise Data Protection заявлена; графовый ACL в нашем сценарии не проверен",
+      "price": "От $18/польз./мес при годовом обязательстве; исходный $21, условия акции и лицензии отдельно",
+      "source": "https://www.microsoft.com/en-us/copilot/pricing/business",
+      "action": "Сравнивать только разрешённый SaaS-сценарий; полную локальную платформу не сравнивать с подпиской."
+    },
+    {
+      "name": "Digital Core",
+      "class": "Услуга внедрения",
+      "market": "РФ",
+      "deployment": "Точная модель размещения и конфигурация по договору",
+      "knowledge": "RAG-база знаний и ответы с источниками; заявлены пакеты внедрения",
+      "security": "Роли в бизнес-пакете; сквозной ACL не проверен",
+      "price": "От 24 900 / 49 900 / 89 900 ₽ разово; обновление от 7 900 ₽/мес",
+      "source": "https://digital-core.ru/ai/baza-znaniy/",
+      "action": "Референс бюджетного небольшого пилота, не промышленная GraphRAG платформа."
+    },
+    {
+      "name": "Microsoft GraphRAG",
+      "class": "Технический референс",
+      "market": "Международный",
+      "deployment": "Исследовательская библиотека; окружение и LLM выбирает интегратор",
+      "knowledge": "Извлечение графовых структур из текста, retrieval",
+      "security": "Продуктовый ACL/контур — задача интеграции; проект largely maintenance mode по README",
+      "price": "Не тариф готового продукта; инфраструктура и инженерная работа отдельно",
+      "source": "https://github.com/microsoft/graphrag",
+      "action": "Сравнить графовый retrieval и стоимость построения/обновления индекса."
+    },
+    {
+      "name": "Neo4j GraphRAG Python",
+      "class": "Технический референс",
+      "market": "Международный",
+      "deployment": "Python toolkit; Ollama и локальные embeddings среди опций",
+      "knowledge": "Конструирование графа, vector/graph retrieval; Text2Cypher",
+      "security": "Контроль полномочий всей цепочки требует отдельной интеграции",
+      "price": "Не тариф готового продукта; редакция СУБД, лицензия и ресурсы отдельно",
+      "source": "https://neo4j.com/docs/neo4j-graphrag-python/current/",
+      "action": "Компонент нашей архитектуры и альтернатива собственной реализации retrieval."
+    },
+    {
+      "name": "Cloud.ru Evolution Foundation Models",
+      "class": "Компонент облачного решения",
+      "market": "РФ",
+      "deployment": "Облачный сервис; не эквивалент закрытому контуру",
+      "knowledge": "LLM-инференс и агентные сценарии, не вся RAG платформа",
+      "security": "Графовая авторизация заказчика не подтверждается тарифом",
+      "price": "Start 2 400 / Pro 12 000 / Max 24 000 ₽/мес; подписка на модель по условиям провайдера",
+      "source": "https://cloud.ru/blog/predstavil-novye-instrumenty-upravleniya-stoimostyu-potrebleniya-llm",
+      "action": "Сравнить разрешённый облачный baseline только как компонент затрат."
+    },
+    {
+      "name": "Ручная работа эксперта",
+      "class": "Заменитель",
+      "market": "Внутри предприятия",
+      "deployment": "Существующий процесс без ALINA",
+      "knowledge": "Поиск, сопоставление, справка, экспертное решение",
+      "security": "Зависит от действующих организационных контролей; baseline не измерен",
+      "price": "Фактические часы × полная ставка; измерить на парном пилоте",
+      "source": "../KPI_AND_EXPERIMENT.md",
+      "action": "Главный baseline для времени, принятия, стоимости результата."
+    }
+  ],
+  "prices": [
+    {
+      "vendor": "Ragia",
+      "plan": "Пилот",
+      "currency": "RUB",
+      "amount": 6900,
+      "unit": "month",
+      "category": "subscription",
+      "scope": "до 10 пользователей / 20 документов; не On-Prem",
+      "source": "https://ragia.ru/price/"
+    },
+    {
+      "vendor": "Ragia",
+      "plan": "Старт",
+      "currency": "RUB",
+      "amount": 14900,
+      "unit": "month",
+      "category": "subscription",
+      "scope": "до 22 / 200 документов; не On-Prem",
+      "source": "https://ragia.ru/price/"
+    },
+    {
+      "vendor": "Ragia",
+      "plan": "Бизнес",
+      "currency": "RUB",
+      "amount": 34900,
+      "unit": "month",
+      "category": "subscription",
+      "scope": "до 300 / 2000 документов; не On-Prem",
+      "source": "https://ragia.ru/price/"
+    },
+    {
+      "vendor": "Ragia",
+      "plan": "Про",
+      "currency": "RUB",
+      "amount": 89900,
+      "unit": "month",
+      "category": "subscription",
+      "scope": "до 1000 / 500 ГБ; не On-Prem",
+      "source": "https://ragia.ru/price/"
+    },
+    {
+      "vendor": "Cloud.ru",
+      "plan": "Start",
+      "currency": "RUB",
+      "amount": 2400,
+      "unit": "month",
+      "category": "model",
+      "scope": "подписка на LLM, не платформа",
+      "source": "https://cloud.ru/blog/predstavil-novye-instrumenty-upravleniya-stoimostyu-potrebleniya-llm"
+    },
+    {
+      "vendor": "Cloud.ru",
+      "plan": "Pro",
+      "currency": "RUB",
+      "amount": 12000,
+      "unit": "month",
+      "category": "model",
+      "scope": "подписка на LLM, не платформа",
+      "source": "https://cloud.ru/blog/predstavil-novye-instrumenty-upravleniya-stoimostyu-potrebleniya-llm"
+    },
+    {
+      "vendor": "Cloud.ru",
+      "plan": "Max",
+      "currency": "RUB",
+      "amount": 24000,
+      "unit": "month",
+      "category": "model",
+      "scope": "подписка на LLM, не платформа",
+      "source": "https://cloud.ru/blog/predstavil-novye-instrumenty-upravleniya-stoimostyu-potrebleniya-llm"
+    },
+    {
+      "vendor": "Digital Core",
+      "plan": "Старт",
+      "currency": "RUB",
+      "amount": 24900,
+      "unit": "once",
+      "category": "implementation",
+      "scope": "от; 100 подготовленных страниц, 20 вопросов",
+      "source": "https://digital-core.ru/ai/baza-znaniy/"
+    },
+    {
+      "vendor": "Digital Core",
+      "plan": "Рабочая база",
+      "currency": "RUB",
+      "amount": 49900,
+      "unit": "once",
+      "category": "implementation",
+      "scope": "от; 500 страниц, 40 тестов",
+      "source": "https://digital-core.ru/ai/baza-znaniy/"
+    },
+    {
+      "vendor": "Digital Core",
+      "plan": "Бизнес",
+      "currency": "RUB",
+      "amount": 89900,
+      "unit": "once",
+      "category": "implementation",
+      "scope": "от; 3000 страниц, 2 источника",
+      "source": "https://digital-core.ru/ai/baza-znaniy/"
+    },
+    {
+      "vendor": "Dify",
+      "plan": "Professional",
+      "currency": "USD",
+      "amount": 59,
+      "unit": "month",
+      "category": "workspace",
+      "scope": "3 участника, 500 knowledge documents, без налогов",
+      "source": "https://dify.ai/pricing/dify-cloud"
+    },
+    {
+      "vendor": "Dify",
+      "plan": "Team",
+      "currency": "USD",
+      "amount": 159,
+      "unit": "month",
+      "category": "workspace",
+      "scope": "50 участников, 5000 knowledge documents, без налогов",
+      "source": "https://dify.ai/pricing/dify-cloud"
+    },
+    {
+      "vendor": "Microsoft 365",
+      "plan": "Copilot Business",
+      "currency": "USD",
+      "amount": 18,
+      "unit": "seat_month",
+      "category": "seat",
+      "scope": "акционная цена, annual commitment, от; исходная $21",
+      "source": "https://www.microsoft.com/en-us/copilot/pricing/business"
+    }
+  ]
+}

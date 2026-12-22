@@ -1,0 +1,8 @@
+PASS initial rendering contract
+PASS class/search filters
+PASS tariff filters
+PASS 36/36 R18 scenario reconciliation (4 metrics each)
+PASS zero adoption and base M4
+PASS vendor calculator positive and zero contribution
+PASS offline static dependency and source contract
+BROWSER VISUAL/UI E2E: NOT_RUN (Chromium executable unavailable); mock DOM only.
