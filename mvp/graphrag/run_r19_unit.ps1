@@ -1,7 +1,7 @@
 $ErrorActionPreference = 'Stop'
 Set-Location $PSScriptRoot
 $stamp = Get-Date -Format 'yyyyMMdd-HHmmss-fff'
-$out = Join-Path $PSScriptRoot "evidence\EXP-19\unit-$stamp"
+$out = Join-Path $PSScriptRoot "evidence\EXP-19\http-$stamp"
 New-Item -ItemType Directory -Path $out -Force | Out-Null
 $log = Join-Path $out 'unit-tests.log'
 $commit = git rev-parse HEAD
@@ -12,14 +12,15 @@ if ($LASTEXITCODE -ne 0) { throw 'Python unavailable' }
 $old = $ErrorActionPreference
 try {
     $ErrorActionPreference = 'Continue'
-    python -m unittest discover -s tests -p test_r19_stream.py -v 2>&1 | Tee-Object -FilePath $log
-    $code = $LASTEXITCODE
+    $proc = Start-Process -FilePath (Get-Command python -CommandType Application).Source -ArgumentList @('-m','unittest','discover','-s','tests','-p','test_r19*.py','-v') -NoNewWindow -Wait -PassThru -RedirectStandardOutput (Join-Path $out 'stdout.log') -RedirectStandardError (Join-Path $out 'stderr.log')
+    $code = $proc.ExitCode
+    Get-Content (Join-Path $out 'stdout.log'), (Join-Path $out 'stderr.log') | Tee-Object -FilePath $log
 } finally {
     $ErrorActionPreference = $old
 }
 $report = [ordered]@{
     experiment = 'EXP-19'
-    scope = 'UNIT_SYNTHETIC'
+    scope = 'UNIT_AND_HTTP_CONTROLLED'
     timestamp = (Get-Date).ToUniversalTime().ToString('o')
     commit = "$commit"
     tracked_changes = $dirty
