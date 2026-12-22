@@ -1,0 +1,6 @@
+id;source;priority;status;requirements;adr;planned_test;planned_artifact;owner_role
+TR-01;Отзыв пункт 1;P0_BEFORE_DEFENSE;OPEN;SR-FR-18 SR-NFR-09;ADR-SUB-04-01 ADR-SUB-04-03 ADR-SUB-04-05 ADR-SUB-04-10;G18-01;MVP runbook + dependency lock + Compose + свежий E2E report;Архитектор и разработчик
+TR-02;Отзыв пункт 2;P0_BEFORE_DEFENSE;OPEN;SR-FR-02 SR-FR-06 SR-FR-09 SR-FR-10 SR-FR-13 SR-NFR-02;ADR-SUB-04-04 ADR-SUB-04-07 ADR-SUB-04-08;G18-02 R18-GR-01 R18-GR-02 R18-GR-03;Graph expansion A/B report + trace + regression;Разработчик и ИБ/QA
+TR-03;Отзыв пункт 3;P0_BEFORE_DEFENSE;OPEN;SR-NFR-04 SR-NFR-06;ADR-SUB-04-11;G18-03;BUSINESS_CASE + калькулятор + sensitivity;Архитектор и бизнес-аналитик
+TR-04A;Отзыв пункт 4;P2_AFTER_DEFENSE;BACKLOG;SR-FR-02 SR-FR-13 SR-NFR-02 SR-NFR-05;ADR-SUB-04-07 ADR-SUB-04-08;TBD;ADR и streaming security tests;Архитектор и ИБ
+TR-04B;Отзыв пункт 4;P2_AFTER_DEFENSE;BACKLOG;SR-FR-11 SR-FR-12 SR-FR-13 SR-NFR-01;ADR-SUB-04-06 ADR-SUB-04-08 ADR-SUB-04-11;TBD;Rubric judge eval и human agreement;Архитектор и QA

@@ -263,3 +263,15 @@
 - Следующий шаг: открыть обе страницы и проверить иконки в браузере.
 
 [Отчёт EXP-17](reviews/EXP-17/REVIEW_BUILD_REPORT.json) · [Результат 26/26](reviews/EXP-17/STUDIO_RETEST_REPORT.json) · [Запуск](stages/09-mvp/launch/ALINA_DEMO_LAUNCH.py)
+
+## EXP-18 — внешняя рецензия OTUS
+
+22.12.2026 (МСК). Источник и база: отзыв преподавателя; main 9c5a289fea5d0b582bb9cc701bef1eb138782c02. Ответственный: Виктор Куличенко.
+
+- Выполнено: read-only проверка дерева main (490 записей, не truncated), README, обоих дневников, R09/R10 runbook, исторического M1_DEFENSE.md и R12 FinOps. Найдены demo_graphrag.py и e2e_security_test.py в snapshot; Compose/requirements.txt в дереве не найдены. Нулевое расширение подтверждено историческим отчётом. Сценарная оценка payback уже есть в R12, требует явного бизнес-кейса.
+- Изменения документации: новый reviews/EXP-18 с отзывом, планом и реестром; дополнены оба дневника, реестр замечаний курса и ссылка на фактическую рецензию. Фиксируется отдельная ветка, без изменения main/релиза/sources.
+- TR-01 → инвентаризация импортов, pinning, Compose, безопасная конфигурация и clean start; TR-02 → synthetic A/B graph expansion, negative oracle, regression; TR-03 → проверяемый калькулятор и sensitivity. TR-04A/B → backlog, не реализация.
+- Тесты: функциональные G18-01/02/03 ещё NOT_RUN; код не менялся, стенд не запускался. E2E 14/14 и другие показатели остаются историческими. Новое evidence: только документальная регистрация; контрольные суммы обновлённых документов — в SHA256SUMS.txt, базовый manifest сохранён. SHA runtime evidence отсутствует до исполнения.
+- Ограничения: текущий шаг не подтверждает работоспособность Compose, graph expansion, измеренный ROI, прохождение защиты. Следующий шаг WP-R18-01: read-only preflight локального стенда после согласования запуска.
+
+[Отзыв](reviews/EXP-18/REVIEW.md) · [План](reviews/EXP-18/CHANGE_PLAN.md) · [Реестр](reviews/EXP-18/TEACHER_FINDINGS.csv) · [Архитектор EXP-18](ARCHITECT_DIARY.md#exp-18--внешняя-рецензия-otus).
