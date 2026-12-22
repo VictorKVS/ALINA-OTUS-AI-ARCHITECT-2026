@@ -43,3 +43,7 @@
 ## 5. Оценка качества и производительности
 
 [Программа экспериментов](BENCHMARK_PROTOCOL.md) · [План RAG evaluation](../07-knowledge/KNOWLEDGE_EVALUATION.md) · [KPI бизнеса](../02-business/KPI_AND_EXPERIMENT.md). Историческое время одного публичного сценария не равно p95/нагрузочному тесту. Финансовая оценка этапа 12 обязана применять сценарные допущения, пока нет измерений.
+
+## R18.2 — отдельный живой тест GraphRAG (22.12.2026)
+
+5/5 PASS по [R18.2](../../reviews/EXP-18/R18_02_LIVE_ACCEPTANCE.md), SHA-256 проверен. Не суммировать с M1, CMP04, Studio и 13 unit/HTTP. A graph expansion=1; B и после отзыва A не получают закрытое доказательство; cleanup подтверждён. Qualification NOT_PERFORMED.

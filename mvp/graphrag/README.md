@@ -92,3 +92,7 @@ docker compose stop
 По консольному выводу пользователя от 22.12.2026 контейнеры были Running, но PORTS содержал только 5432/tcp, 7687/tcp, 6333/tcp; run_live.py завершился ConnectionTimeout. Проблема соответствует описанию [Moby #53256](https://github.com/moby/moby/discussions/53256). Для Windows host-side runner выбран обычный bridge + строго loopback port mappings согласно [Docker Desktop networking](https://docs.docker.com/desktop/features/networking/). Исходящие соединения контейнеров не блокируются этой сетью автоматически, поэтому air-gap не подтверждён.
 
 При переходе со старой сети остановить только проект alina-r18 командой `docker compose --project-name alina-r18 down` (без -v), затем получить новую ревизию и выполнить DEPLOY.ps1. Именованные тома и .env сохраняются. Перед живым тестом DEPLOY проверяет фактические host mappings и TCP. Если ошибка, сообщается имя сервиса, без вывода секретов. Повторный запуск ожидается.
+
+## Фактическое испытание R18.2 (22.12.2026)
+
+Выполнено на Windows владельца: 5/5 PASS, graph_expansion=1 для A, B и отзыв A — отказ. [Отчёт, ограничения и SHA-256](../../reviews/EXP-18/R18_02_LIVE_ACCEPTANCE.md). Исторические указания NOT_RUN выше относятся к прежним ревизиям. Независимый clean machine и offline kit ещё не проверены.

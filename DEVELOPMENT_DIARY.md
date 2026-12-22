@@ -289,3 +289,7 @@
 ## EXP-18.1b — исправление Docker port mapping
 
 22.12.2026. Пользователь сообщил успешный DEPLOY preflight и 13/13 unit PASS, но live FAILED ConnectionTimeout (evidence/20261222T190437913863Z/R18_LIVE_REPORT.json ещё не получен). Docker PORTS показал лишь внутренние порты. Исправлен Compose bridge; добавлены проверки port mapping/TCP и диагностика failed_service. YAML/compileall/TCP positive/negative PASS в локальной проверке, Windows Docker повтор NOT_RUN. [Дефект](reviews/EXP-18/R18_01_NETWORK_DEFECT.md). G18-01/02 OPEN, .env, тома и другие проекты не удалять. Далее down только alina-r18 без -v, pull, DEPLOY.ps1.
+
+## EXP-18.2 — получение и сверка доказательств
+
+22.12.2026. Оригинальный R18_LIVE_REPORT.json и SHA256SUMS.txt получены от владельца, SHA-256 совпадает b3b756d1a2c7aaf53de62e06a666a82c1bb78ec6dff9fe94aaaf3ac39329b8b0. JSON 5/5 PASS, A expansion=1 и цитата, B/отзыв — отказ, cleanup SQL/Neo4j/Qdrant PASS. Сверены все 12 source hashes (CRLF Windows), оригиналы зафиксированы байт-в-байт. 13/13 unit и 3/3 TCP из пользовательской консоли — отдельные результаты. [Протокол](reviews/EXP-18/R18_02_LIVE_ACCEPTANCE.md). DEF-R18-01 CLOSED_LOCAL. Не повтор исторического M1 и не промышленная приёмка. Следом TR-03.

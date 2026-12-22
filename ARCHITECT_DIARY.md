@@ -313,3 +313,7 @@
 ## EXP-18.1b — устранение DEF-R18-01
 
 22.12.2026. Первый живой запуск на Windows FAILED ConnectionTimeout при Running контейнерах без host port mappings. Для host-side Python выбран обычный bridge проекта с сохранением строго loopback port bindings; риск egress отдельно отмечен, air-gap не подтверждён. Источник и альтернативы: [DEF-R18-01](reviews/EXP-18/R18_01_NETWORK_DEFECT.md). SR-FR-18, SR-NFR-09, ADR-SUB-04-10. Критерий: фактическая публикация трёх портов, TCP и live report. Повторный запуск ожидается.
+
+## EXP-18.2 — проверка живого GraphRAG
+
+22.12.2026. По отчёту владельца и проверенной SHA-256: A vector-only graph_expansion=0/отказ; A GraphRAG graph_expansion=1, подтверждённый факт с S2; B и отозванный A — отказ, закрытое доказательство отсутствует. 5/5 PASS, cleanup трёх хранилищ подтверждён JSON. 12/12 хешей исходников соответствуют коммиту после CRLF. TR-01 LOCAL_PASS_REVIEW_PENDING, TR-02 PASS_MVP_SCOPE_REVIEW_PENDING, DEF-R18-01 CLOSED_LOCAL. Не независимая квалификация, не benchmark; seed-only fixture, TLS/egress/clean-machine остаются ограничениями. [Отчёт испытания](reviews/EXP-18/R18_02_LIVE_ACCEPTANCE.md). Следом TR-03 — коммерческий бизнес-кейс.

@@ -1,0 +1,92 @@
+{
+  "commit": "d90ba5015062e50be53670ed9c5c6b5107510a5a",
+  "method": "SHA256 of Git UTF-8 bytes and exact LF-to-CRLF conversion; Windows checkout line ending normalization is not a source modification",
+  "matched": 12,
+  "total": 12,
+  "checks": [
+    {
+      "p": "run_live.py",
+      "expected": "f241e4ebad8e927c6ed8898805901dcc248edb5b3bdc53d07ffe22c28d12247c",
+      "raw": "0127351bcdf9035403b56dc9d30e12c46ab9c21ffe182b152c90014cab2d2d39",
+      "crlf": "f241e4ebad8e927c6ed8898805901dcc248edb5b3bdc53d07ffe22c28d12247c",
+      "match": "CRLF"
+    },
+    {
+      "p": "src/demo_auth.py",
+      "expected": "dcb8c46c306239fd8e9737fe9f496e9b9b6af2902d9af7888bbc05b909c4c1c7",
+      "raw": "f86de612eff78da274387d479e1130fec4f181af76cd6c4a1d6ebd6e7ed3a1e2",
+      "crlf": "dcb8c46c306239fd8e9737fe9f496e9b9b6af2902d9af7888bbc05b909c4c1c7",
+      "match": "CRLF"
+    },
+    {
+      "p": "src/demo_grounded_answer.py",
+      "expected": "ce7fe3230a797d003bf545d829268ed50705a18df4581aef9ad9acc15b2a2b05",
+      "raw": "ae3313281766d43bbd599c1b469c5c2813f337b350da8ca251388d8be16bcca1",
+      "crlf": "ce7fe3230a797d003bf545d829268ed50705a18df4581aef9ad9acc15b2a2b05",
+      "match": "CRLF"
+    },
+    {
+      "p": "src/demo_grounding.py",
+      "expected": "e23e9ba7c9de4fcfb10a94a5abca17d847d019f5de2fdb662a8e0e78986f5baa",
+      "raw": "56695a459833682116ed746a12b8b6558cdfa56d910b99f049e996e2465b4ed5",
+      "crlf": "e23e9ba7c9de4fcfb10a94a5abca17d847d019f5de2fdb662a8e0e78986f5baa",
+      "match": "CRLF"
+    },
+    {
+      "p": "src/demo_intent_resolver.py",
+      "expected": "af982fd64e6395eaa47c77275cc89dfbbd998ec2f7f58df5dd54baacc8542810",
+      "raw": "6b1e787449ae105d8cca36807b25122b11d2fa9d570dcba10ebbc107f54480f1",
+      "crlf": "af982fd64e6395eaa47c77275cc89dfbbd998ec2f7f58df5dd54baacc8542810",
+      "match": "CRLF"
+    },
+    {
+      "p": "src/demo_policy.py",
+      "expected": "cbd3e320d43fbc6338993314129c48eb5ae728e3427d98e1f19721e031b774fc",
+      "raw": "3f5834758356588b44212713aa398b4b0d1cab65e97d8d66b1802bb4c31a19d8",
+      "crlf": "cbd3e320d43fbc6338993314129c48eb5ae728e3427d98e1f19721e031b774fc",
+      "match": "CRLF"
+    },
+    {
+      "p": "src/demo_secure_http.py",
+      "expected": "f1314c393da4616d191a2d1c04b3d9001160ac167a10bc43f0fdc54984b29e81",
+      "raw": "d49d048d87542b26719afc56c239f5f290a2ace0ad10b1a0bab6e2b2a288e13d",
+      "crlf": "f1314c393da4616d191a2d1c04b3d9001160ac167a10bc43f0fdc54984b29e81",
+      "match": "CRLF"
+    },
+    {
+      "p": "src/demo_telemetry.py",
+      "expected": "4f7dae24a8958f60345af3bdeb18550670ed913efaf6511e7144bc0b76d03a50",
+      "raw": "a52e34aeb0fec449fecc265301c0334558909fdb519e95827992635d60339859",
+      "crlf": "4f7dae24a8958f60345af3bdeb18550670ed913efaf6511e7144bc0b76d03a50",
+      "match": "CRLF"
+    },
+    {
+      "p": "src/demo_workflow.py",
+      "expected": "80237811edb06e5aeba54812aa0061b42e339b387c22e97cd59c8c78fe2e120d",
+      "raw": "ab5421ade6420aa6abd4966330aa047456e71a536f006e43e122dc0ad43ef1eb",
+      "crlf": "80237811edb06e5aeba54812aa0061b42e339b387c22e97cd59c8c78fe2e120d",
+      "match": "CRLF"
+    },
+    {
+      "p": "src/r18_core.py",
+      "expected": "e152a3c9f7615cc8bec3d94a87c217c5dde143de459c164455af38b208f73297",
+      "raw": "b978a5b40bd8c5afdf0d4b629e49caff69c8bbab64c3c89dd7c89d63b0495e52",
+      "crlf": "e152a3c9f7615cc8bec3d94a87c217c5dde143de459c164455af38b208f73297",
+      "match": "CRLF"
+    },
+    {
+      "p": "src/r18_http.py",
+      "expected": "86ca28e6544d75fec80ab8f30d87fada58b6969090c2d6d192a9d3ae087aef65",
+      "raw": "4a5168e54d9d24b93d6f4462b007ada4b7e469d471d40971fbba73c5dd99d94b",
+      "crlf": "86ca28e6544d75fec80ab8f30d87fada58b6969090c2d6d192a9d3ae087aef65",
+      "match": "CRLF"
+    },
+    {
+      "p": "src/r18_live.py",
+      "expected": "89cfb300027c7a2d06829e6b01eab25fd2f74cec32ca11d67740b33f247e07d1",
+      "raw": "0c25e47471cbebfb3f2f153eb12b3b656fc14fa4dc232cfbcfac867f3c5630c4",
+      "crlf": "89cfb300027c7a2d06829e6b01eab25fd2f74cec32ca11d67740b33f247e07d1",
+      "match": "CRLF"
+    }
+  ]
+}
