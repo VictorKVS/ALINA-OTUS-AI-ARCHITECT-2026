@@ -9,3 +9,4 @@ PASS invalid volume/margin/lost-client gates
 PASS zero-customer fixed cost retained
 PASS offline static dependency and source contract
 BROWSER VISUAL/UI E2E: NOT_RUN (Chromium executable unavailable); mock DOM only.
+R18.3-PM.2: PASS 10 unique signals, 13 watchlist entries, source/limitation fields, static rendering and reciprocal product dashboard links; existing mock DOM regression repeated. No live browser verification or scheduled collection.

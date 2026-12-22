@@ -1,0 +1,251 @@
+{
+  "as_of": "2026-12-22",
+  "status": "MANUAL_SNAPSHOT",
+  "grades": {
+    "A": "Первичный документ/официальный артефакт; факт только в его пределах",
+    "B": "Заявление поставщика/руководства; независимая проверка нужна",
+    "C": "Вторичный источник; лид до проверки первичного"
+  },
+  "signals": [
+    {
+      "id": "CI-01",
+      "company": "Glean",
+      "date": "2026-05-28",
+      "kind": "Финансы",
+      "grade": "B",
+      "metric": "ARR",
+      "value": 300000000,
+      "unit": "USD/год",
+      "source": "https://www.glean.com/press/glean-surpasses-300m-arr-unrivaled-enterprise-context-fuels-ai-adoption",
+      "fact": "Компания объявила ARR $300 млн против $100 млн 15 месяцев ранее.",
+      "inference": "Рост в 3 раза за 15 месяцев — признак спроса и масштабирования.",
+      "limit": "Не аудированная нами выручка; прибыль, количество клиентов и себестоимость не раскрыты.",
+      "next_step": "Проверять новые пресс-релизы, число клиентов и определения ARR.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "CI-02",
+      "company": "Microsoft 365 Copilot Business",
+      "date": "FY2026 Q4",
+      "kind": "Спрос",
+      "grade": "B",
+      "metric": "Оплачиваемые места",
+      "value": 30000000,
+      "unit": "мест, нижняя граница",
+      "source": "https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q4",
+      "fact": "Руководство сообщило о более чем 30 млн платных мест Microsoft 365 Copilot (все редакции).",
+      "inference": "Корпоративная монетизация по местам имеет масштаб.",
+      "limit": "Не число клиентов Business; нельзя умножать на один прайс ради фактической выручки.",
+      "next_step": "Следить за quarterly earnings и изменениями seat/usage billing.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "CI-03",
+      "company": "Microsoft 365 Copilot Business",
+      "date": "FY2026",
+      "kind": "Финансы",
+      "grade": "A",
+      "metric": "Выручка сегмента",
+      "value": 139996000000,
+      "unit": "USD/год",
+      "source": "https://www.microsoft.com/investor/reports/ar26/",
+      "fact": "Сегмент Productivity and Business Processes: $139,996 млрд выручки и $83,879 млрд операционной прибыли.",
+      "inference": "Операционная маржа сегмента около 59,9%; масштаб ресурсов конкурента.",
+      "limit": "Это весь сегмент, не Copilot; не переносить маржу в модель ALINA.",
+      "next_step": "Читать сегментные раскрытия и примечания в 10-K/10-Q.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "CI-04",
+      "company": "Neo4j GraphRAG Python",
+      "date": "2024-11-19",
+      "kind": "Финансы",
+      "grade": "B",
+      "metric": "ARR компании",
+      "value": 200000000,
+      "unit": "USD/год, нижняя граница",
+      "source": "https://neo4j.com/press-releases/neo4j-revenue-milestone-2024/",
+      "fact": "Neo4j объявила о превышении $200 млн ARR.",
+      "inference": "Графовые технологии имеют коммерческий рынок.",
+      "limit": "Историческая цифра компании, не выручка GraphRAG Python; актуализировать.",
+      "next_step": "Искать новые disclosures, клиенты/отрасли и предложения on-prem.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "CI-05",
+      "company": "Naumen KMS Copilot",
+      "date": "2026-11-06",
+      "kind": "Кейсы",
+      "grade": "B",
+      "metric": "Сотрудники",
+      "value": 6500,
+      "unit": "человек",
+      "source": "https://www.naumen.ru/events/news/7977/",
+      "fact": "Naumen сообщает о 6500 сотрудниках Билайна и снижении AHT на 4,5%.",
+      "inference": "Масштаб внедрения и процессная KPI для сравнительного эксперимента.",
+      "limit": "Методика не проверена; не переносить 4,5% на справки ALINA.",
+      "next_step": "Запросить базу AHT, объем, стоимость часа, период и независимое подтверждение.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "CI-06",
+      "company": "Naumen KMS Copilot",
+      "date": "2026-03-18",
+      "kind": "Закупки",
+      "grade": "A",
+      "metric": "НМЦ лицензий",
+      "value": 6601400,
+      "unit": "RUB, без НДС",
+      "source": "https://zakupki.updk.ru/purchases/158404/?special_version=N",
+      "fact": "ГлавУпДК, №32615811201: лицензия KMS&LMS, указан исполнитель ПАНТЕОН АЙТИ.",
+      "inference": "Рыночный ориентир бюджетов на лицензирование для данного заказчика.",
+      "limit": "Не подтверждены цена договора, срок, количество мест и оплата; KMS&LMS шире ALINA.",
+      "next_step": "ЕИС: найти договор, спецификацию, исполнение, количество и срок лицензий.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "CI-07",
+      "company": "Naumen KMS Copilot",
+      "date": "2026-08-31",
+      "kind": "Закупки",
+      "grade": "A",
+      "metric": "НМЦ установки/настройки",
+      "value": 15194939.64,
+      "unit": "RUB, с НДС 22%",
+      "source": "https://zakupki.updk.ru/purchases/165027/",
+      "fact": "ГлавУпДК, №32616338552: работы по установке/настройке KMS&LMS, до 230 рабочих дней.",
+      "inference": "Нужна отдельная модель разового внедрения и приемки.",
+      "limit": "Не подтверждены договор/оплата и связь объемов с предыдущей лицензией; разный НДС.",
+      "next_step": "ЕИС: результаты, договор, ТЗ, исполнение; нормализовать НДС и объем.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "CI-08",
+      "company": "Microsoft 365 Copilot Business",
+      "date": "2025-12-09",
+      "kind": "Закупки",
+      "grade": "C",
+      "metric": "Цена договора по агрегатору",
+      "value": 56555,
+      "unit": "GBP, с VAT",
+      "source": "https://opencontracts.uk/contract/digital-licences-for-microsoft-copilot-05f20a",
+      "fact": "Агрегатор ссылается на notice 081156-2025: 175 годовых лицензий, £56 555, South Downs National Park Authority.",
+      "inference": "£323,17/место/год, £26,93/место/мес при указанном составе.",
+      "limit": "Первичный notice не открылся; редакция, условия и платежи не проверены; не подставлять в базовый расчет.",
+      "next_step": "Открыть https://www.find-tender.service.gov.uk/Notice/081156-2025 и проверить условия.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "CI-09",
+      "company": "Glean",
+      "date": "Дата кейса не установлена",
+      "kind": "Кейсы",
+      "grade": "B",
+      "metric": "ROI по заявлению вендора",
+      "value": 5,
+      "unit": "раз",
+      "source": "https://www.glean.com/resources/customer-stories/duolingo",
+      "fact": "Glean приводит кейс Duolingo: 5x ROI, более $1,1 млн годовой экономии времени, 1,5+ часа/неделю.",
+      "inference": "Измерять время на поиск знания на базе контрольной группы.",
+      "limit": "Не подтверждены знаменатель ROI, стоимость, причинность и денежная реализация времени.",
+      "next_step": "Запросить baseline, период и методику; использовать как гипотезу, не доказательство.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "CI-10",
+      "company": "RAGFlow",
+      "date": "2026-12-07",
+      "kind": "Технологии",
+      "grade": "A",
+      "metric": "Релиз",
+      "value": "v1.1.0",
+      "unit": "версия",
+      "source": "https://github.com/infiniflow/ragflow/releases",
+      "fact": "Релиз содержит новые OCR/модели и standalone single-process mode.",
+      "inference": "Конкурирует по мультимодальности и простоте запуска; проверить аналогичные требования ALINA.",
+      "limit": "Release notes не доказывают качество, безопасность, клиентов и деньги.",
+      "next_step": "Сравнить релиз с предшествующим; измерить OCR, ресурсы и ACL на своем тесте.",
+      "checked": "2026-12-22"
+    }
+  ],
+  "watchlist": [
+    {
+      "company": "ALINA",
+      "source": "../../../reviews/EXP-18/R18_02_LIVE_ACCEPTANCE.md",
+      "status": "Требуется исследование",
+      "next": "Определить платёжеспособный спрос и подтвердить качество на реальных разрешённых задачах."
+    },
+    {
+      "company": "Jay Knowledge Hub / Just AI",
+      "source": "https://just-ai.com/products/ai-baza-znaniy/",
+      "status": "Требуется исследование",
+      "next": "Проверить единый тест A/B, поузловой ACL, HIL, состав КП, локальный LLM."
+    },
+    {
+      "company": "Naumen KMS Copilot",
+      "source": "https://www.naumen.ru/products/kms/tour/",
+      "status": "Есть сигналы",
+      "next": "Целевая ниша: справки ИБ вместо только сервисного ответа; запросить и проверить."
+    },
+    {
+      "company": "Ragia",
+      "source": "https://ragia.ru/price/",
+      "status": "Требуется исследование",
+      "next": "Сравнить предложение на одинаковом корпусе и запросить On-Prem КП."
+    },
+    {
+      "company": "RAGFlow",
+      "source": "https://ragflow.io/docs",
+      "status": "Есть сигналы",
+      "next": "Контрольный baseline парсинга и retrieval, а не только внешний конкурент."
+    },
+    {
+      "company": "Dify",
+      "source": "https://dify.ai/pricing/dify-enterprise",
+      "status": "Требуется исследование",
+      "next": "Сравнить время настройки, правила лицензирования, адаптацию HITL и контроль доступа."
+    },
+    {
+      "company": "Glean",
+      "source": "https://docs.glean.com/connectors/connectors-power-glean",
+      "status": "Есть сигналы",
+      "next": "Референс permission-aware enterprise search, не заявлять превосходство."
+    },
+    {
+      "company": "Microsoft 365 Copilot Business",
+      "source": "https://www.microsoft.com/en-us/copilot/pricing/business",
+      "status": "Есть сигналы",
+      "next": "Сравнивать только разрешённый SaaS-сценарий; полную локальную платформу не сравнивать с подпиской."
+    },
+    {
+      "company": "Digital Core",
+      "source": "https://digital-core.ru/ai/baza-znaniy/",
+      "status": "Требуется исследование",
+      "next": "Референс бюджетного небольшого пилота, не промышленная GraphRAG платформа."
+    },
+    {
+      "company": "Microsoft GraphRAG",
+      "source": "https://github.com/microsoft/graphrag",
+      "status": "Требуется исследование",
+      "next": "Сравнить графовый retrieval и стоимость построения/обновления индекса."
+    },
+    {
+      "company": "Neo4j GraphRAG Python",
+      "source": "https://neo4j.com/docs/neo4j-graphrag-python/current/",
+      "status": "Есть сигналы",
+      "next": "Компонент нашей архитектуры и альтернатива собственной реализации retrieval."
+    },
+    {
+      "company": "Cloud.ru Evolution Foundation Models",
+      "source": "https://cloud.ru/blog/predstavil-novye-instrumenty-upravleniya-stoimostyu-potrebleniya-llm",
+      "status": "Требуется исследование",
+      "next": "Сравнить разрешённый облачный baseline только как компонент затрат."
+    },
+    {
+      "company": "Ручная работа эксперта",
+      "source": "../KPI_AND_EXPERIMENT.md",
+      "status": "Требуется исследование",
+      "next": "Главный baseline для времени, принятия, стоимости результата."
+    }
+  ]
+}

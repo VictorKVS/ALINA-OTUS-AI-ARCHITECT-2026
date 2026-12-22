@@ -59,3 +59,7 @@ AS-IS / TO-BE, пользователи, KPI и ценность.
 ### R18.3-PM.1 — паспорт входов поставщика
 
 [Словарь 18 переменных](product_management/VENDOR_INPUT_REGISTER.json) · [Обоснование формул и программа сбора данных](product_management/VENDOR_ECONOMICS_METHOD.md). Выручка, вклад и безубыточность выводятся из исходных параметров, не пустых агрегатов. Не подтверждённая смета и не цена предложения.
+
+### R18.3-PM.2 — мониторинг конкурентов
+
+[Дашборд разведки](product_management/COMPETITOR_MONITOR.html) · [Реестр сигналов](product_management/COMPETITIVE_SIGNALS.json) · [Методика](product_management/COMPETITIVE_INTELLIGENCE.md). Ручной срез с финансовыми раскрытиями, закупками, кейсами и технологическими сигналами; не автоматический мониторинг.
