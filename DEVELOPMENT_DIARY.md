@@ -293,3 +293,11 @@
 ## EXP-18.2 — получение и сверка доказательств
 
 22.12.2026. Оригинальный R18_LIVE_REPORT.json и SHA256SUMS.txt получены от владельца, SHA-256 совпадает b3b756d1a2c7aaf53de62e06a666a82c1bb78ec6dff9fe94aaaf3ac39329b8b0. JSON 5/5 PASS, A expansion=1 и цитата, B/отзыв — отказ, cleanup SQL/Neo4j/Qdrant PASS. Сверены все 12 source hashes (CRLF Windows), оригиналы зафиксированы байт-в-байт. 13/13 unit и 3/3 TCP из пользовательской консоли — отдельные результаты. [Протокол](reviews/EXP-18/R18_02_LIVE_ACCEPTANCE.md). DEF-R18-01 CLOSED_LOCAL. Не повтор исторического M1 и не промышленная приёмка. Следом TR-03.
+
+## EXP-18.3 — воспроизводимый бизнес-калькулятор
+
+22.12.2026. Добавлены BUSINESS_CASE_R18.md, business_case.py (Decimal, без сети/сторонних пакетов), 36 сценариев CSV, 4 стресс-сценария CSV, отчёт сверки со старым R12, 11 тестов. Запущены python business_case.py: R12 RECONCILIATION 36/36 PASS и python -m unittest discover: 11/11 PASS. Исходная смета и R12 результаты неизменны. SHA-256 входных файлов в протоколе, новых документов в манифесте. Нулевые знаменатели и отрицательная окупаемость обработаны. TR-03 SCENARIO_MODEL_PASS_MARKET_PARTIAL_REVIEW_PENDING, не measured ROI/cashflow. [Протокол расчёта](stages/12-economics/business_case/results/CALCULATION_REPORT.json), [тесты](stages/12-economics/business_case/results/TEST_REPORT.txt). Следующий шаг — рыночная привязка.
+
+
+### R18.3 — рыночный срез 22.12.2026 и паспорта формул
+Добавлены PRICE_INPUTS.json (P01–P05), market_20261222/calculate_market.py, 32 VM/24 local/18 labor/36 business, 5/5 arithmetic tests PASS. Старые R12 входы неизменны. Источники и формулы трассированы; 15% условная ставка. [Результаты](stages/12-economics/market_20261222/results). TR-03 MARKET_PARTIAL, не measured/cashflow. Далее сбор недостающих цен и сравнительные измерения.

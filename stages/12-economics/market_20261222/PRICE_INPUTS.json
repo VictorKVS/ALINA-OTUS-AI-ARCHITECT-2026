@@ -1,0 +1,44 @@
+{
+  "as_of": "2026-12-22",
+  "currency": "RUB",
+  "pricing_status": "PUBLIC_LIST_PRICE_NOT_BINDING_QUOTE",
+  "sources": {
+    "P01": {"publisher": "Selectel", "url": "https://selectel.ru/services/cloud/servers/gpu/", "basis": "Online GPU VM configurator; VAT 22% included, selected configurations only; region/availability and full bill must be confirmed"},
+    "P02": {"publisher": "Cloud.ru", "url": "https://cdn.cloud.ru/docs/legal/tariffs/evolution/current-version/evolution-compute-gpu.pdf", "basis": "Evolution Compute GPU, tariff version 260918, rows 18, 19, 20, 22, 38; VAT 22% included"},
+    "P03": {"publisher": "Gigaspot", "url": "https://gigaspot.ru/desktops/graphic-stations/data-science", "basis": "Catalog workstation N1 Plus (Ryzen 9 9950X, RTX 5090 32GB, 128GB RAM); VAT not verified; not redundant server"},
+    "P04": {"publisher": "Хабр Карьера", "url": "https://habr.com/ru/specials/1060148/", "basis": "2026 H1 survey, Saint Petersburg monthly median; not employer cost, tax basis not established for conversion"},
+    "P05": {"publisher": "Хабр Карьера", "url": "https://habr.com/ru/companies/habr_career/articles/1122408/", "basis": "2026 year review, H1 Russia 191000 and SPb 200000 median; not December payroll"}
+  },
+  "cloud_vm": [
+    {"id":"S-L4","source":"P01","configuration":"L4 24GB, 8 vCPU, 32GB RAM","price_hour":69.52},
+    {"id":"S-A5000","source":"P01","configuration":"A5000 24GB, 8 vCPU, 32GB RAM","price_hour":80.05},
+    {"id":"S-A100","source":"P01","configuration":"A100 40GB, 6 vCPU, 87GB RAM","price_hour":244.28},
+    {"id":"C-A10040","source":"P02","configuration":"A100 40GB PCI, 24 vCPU, 220GB RAM","price_hour":256.20},
+    {"id":"C-A100","source":"P02","configuration":"A100 PCI, 20 vCPU, 125GB RAM","price_hour":317.20},
+    {"id":"C-H100","source":"P02","configuration":"H100 PCI, 20 vCPU, 110GB RAM","price_hour":549.00},
+    {"id":"C-H10094","source":"P02","configuration":"H100 94GB PCI, 20 vCPU, 110GB RAM","price_hour":646.60},
+    {"id":"C-4A10040","source":"P02","configuration":"4 x A100 40GB PCI, 96 vCPU, 880GB RAM","price_hour":1024.80}
+  ],
+  "workstation": {"source":"P03","price_rub":1450600},
+  "salary_spb": [
+    {"role":"Software architect","salary_month":508000,"source":"P04"},
+    {"role":"Backend developer","salary_month":251000,"source":"P04"},
+    {"role":"Administrator","salary_month":200000,"source":"P04"},
+    {"role":"Information security specialist","salary_month":151000,"source":"P04"},
+    {"role":"Analyst","salary_month":180000,"source":"P04"},
+    {"role":"IT all","salary_month":200000,"source":"P05"}
+  ],
+  "assumptions": {
+    "billable_hours": [40,160,320,720],
+    "productive_hours_month":120,
+    "salary_to_loaded_proxy_factors":[1.2,1.4,1.6],
+    "electricity_rub_kwh":[8,12,18],
+    "existing_pc_kw":0.35,
+    "existing_pc_facility_factor":1.1,
+    "new_workstation_kw":0.65,
+    "new_workstation_facility_factor":1.2,
+    "new_workstation_support_month":5000,
+    "horizon_months":36,
+    "annual_discount_sensitivity":[0,0.10,0.15,0.20]
+  }
+}

@@ -1,0 +1,10 @@
+test_cash_sign (calculate_market.Tests.test_cash_sign) ... ok
+test_cloud (calculate_market.Tests.test_cloud) ... ok
+test_discount (calculate_market.Tests.test_discount) ... ok
+test_energy (calculate_market.Tests.test_energy) ... ok
+test_zero_discount (calculate_market.Tests.test_zero_discount) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.000s
+
+OK

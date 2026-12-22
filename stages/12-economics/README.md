@@ -94,3 +94,11 @@ TCO, FinOps, трудозатраты, инфраструктура.
 [Маршрут всех этапов](../15-retrospective/PROJECT_ROUTE.md) · [Итоговое заключение](../15-retrospective/FINAL_CONCLUSION.md) · [Гейты сдачи](../15-retrospective/READINESS_GATES.md) · [Уроки](../15-retrospective/LESSONS_AND_REUSE.md) · [Дневники архитектора](../../ARCHITECT_DIARY.md) и [разработчика](../../DEVELOPMENT_DIARY.md).
 
 3 сценария; 65/65 арифметических проверок, не утверждённая смета.
+
+## R18.3 — коммерческое обоснование
+
+[Бизнес-кейс и критерии проверки](BUSINESS_CASE_R18.md) · [Калькулятор](business_case/business_case.py) · [Unit economics 36 сценариев](business_case/results/UNIT_ECONOMICS_36.csv) · [Стресс-сценарии](business_case/results/M4_STRESS_CASES.csv). Все исходные предположения R12 сохранены; R18 добавляет удельные затраты, масштабирование ценности и отрицательные сценарии, а не новый утверждённый бюджет.
+
+
+### R18.3 — рыночный срез 22.12.2026 и паспорта формул
+[Рыночный срез](MARKET_RESEARCH_R18.md) · [Реестр формул](FORMULA_REGISTER_R18.md) · [Параметры](market_20261222/PRICE_INPUTS.json).

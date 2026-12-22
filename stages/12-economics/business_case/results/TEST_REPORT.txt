@@ -1,0 +1,16 @@
+test_base_r12 (test_business_case.CaseTests.test_base_r12) ... ok
+test_break_even (test_business_case.CaseTests.test_break_even) ... ok
+test_failed_extra_work (test_business_case.CaseTests.test_failed_extra_work) ... ok
+test_invalid_inputs (test_business_case.CaseTests.test_invalid_inputs) ... ok
+test_negative_stress (test_business_case.CaseTests.test_negative_stress) ... ok
+test_no_acceptance (test_business_case.CaseTests.test_no_acceptance) ... ok
+test_no_demand (test_business_case.CaseTests.test_no_demand) ... ok
+test_no_realization (test_business_case.CaseTests.test_no_realization) ... ok
+test_payback (test_business_case.CaseTests.test_payback) ... ok
+test_units_distinct (test_business_case.CaseTests.test_units_distinct) ... ok
+test_zero_investment (test_business_case.CaseTests.test_zero_investment) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.001s
+
+OK

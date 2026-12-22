@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "scope": "ARITHMETIC_AND_R12_RECONCILIATION_ONLY",
+  "r12_scenarios_checked": 36,
+  "stress_scenarios": 4,
+  "inputs_sha256": {
+    "ASSUMPTIONS.json": "33c1cd95aacf2c96818127eec8b163aa4856b69139f70598404a272b1670626e",
+    "results/MATURITY_COSTS.csv": "f65b083241d20f9eabefd288474d0729a3207d0438eb8b008b5af6b3b8aaf808",
+    "results/BENEFIT_SENSITIVITY.csv": "dcc328f7c3412419b5a669a5ddf4a9f49d955dff324f32377bbe37ce2de86868"
+  },
+  "limitations": [
+    "No measured productivity or commercial quote",
+    "No validated enterprise capacity",
+    "No discounting, tax, deployment-time or ramp-up cash flow",
+    "Economic value is not cash flow without actual realization"
+  ]
+}

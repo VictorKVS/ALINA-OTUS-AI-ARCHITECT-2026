@@ -8,6 +8,6 @@ SUB-13-06;M4/M5 — проекты, нет измерений/реального
 SUB-13-07;Материалы демонстрации и публичная версия ещё не утверждены;"Проверить секреты, персональные данные, внешние материалы и презентацию; ничего автоматически не публиковать.";OPEN
 TR-01;Воспроизводимый запуск GraphRAG не показан;WP-R18-01 в reviews/EXP-18/CHANGE_PLAN.md;LOCAL_PASS_REVIEW_PENDING
 TR-02;Положительное авторизованное расширение графа не доказано;WP-R18-02 в reviews/EXP-18/CHANGE_PLAN.md;PASS_MVP_SCOPE_REVIEW_PENDING
-TR-03;Коммерческий бизнес-кейс требуется уточнить;WP-R18-03 в reviews/EXP-18/CHANGE_PLAN.md;OPEN
+TR-03;Коммерческий бизнес-кейс требуется уточнить;WP-R18-03 в reviews/EXP-18/CHANGE_PLAN.md;SCENARIO_MODEL_PASS_MARKET_PARTIAL_REVIEW_PENDING
 TR-04A;Post-check streaming;Backlog R18 после защиты;BACKLOG
 TR-04B;LLM-as-a-Judge;Backlog R18 после защиты;BACKLOG
