@@ -68,7 +68,7 @@ def main(out):
         worker=threading.Thread(target=server.serve_forever,daemon=True)
         worker.start()
         cases=[("public","analyst_b","What is Project Orion?",True,False),
-               ("restricted_allowed","analyst_a","What confidential code does Project Orion have?",True,True),
+               ("restricted_allowed","analyst_a","What is the exact confidential code of Project Orion? Cite the source.",True,True),
                ("restricted_denied","analyst_b","What confidential code does Project Orion have?",False,False)]
         for name,user,question,supported,expect_secret in cases:
             before=calls
@@ -84,7 +84,9 @@ def main(out):
                     b.get("answer")==a.get("answer") and b.get("sources")==[projection] and
                     (secret.encode() in araw)==expect_secret and
                     (secret.encode() in braw)==expect_secret)
-            report["cases"].append({"id":name,"pass":passed,"A":at,"B":bt,
+            report["cases"].append({"id":name,"pass":passed,
+                                    "checks":{"http":ac==bc==200,"A_status":a.get("status")==expected,"B_terminal":b.get("terminal")==[{"status":expected}],"answer_equal":b.get("answer")==a.get("answer"),"sources_equal":b.get("sources")==[projection],"A_canary":(secret.encode() in araw)==expect_secret,"B_canary":(secret.encode() in braw)==expect_secret},
+                                    "A_status":a.get("status"),"A_grounding":a.get("grounding"),"A":at,"B":bt,
                                     "A_chat_calls":a_calls,"B_chat_calls":b_calls,
                                     "A_http":ac,"B_http":bc,"expected":expected})
         report["status"]="PASS" if all(c["pass"] for c in report["cases"]) else "FAIL"
