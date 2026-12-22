@@ -331,3 +331,7 @@
 
 ## EXP-19 — 2026-12-22
 Verified SSE baseline implemented in commits 33b2ef4, 06d077d, db997f6. Architecture decision PROPOSED; [experiment dossier](reviews/EXP-19/README.md). Preserve R18 JSON and deterministic grounding. Tests NOT_RUN; no qualification. Known limitations: check/write race, single-thread server, trusted trace completeness, external revocation not demonstrated. Next: unit and integration tests, evidence and A/B/C comparison. Economics unchanged.
+
+
+## EXP-19.04 — Unit test preparation
+15 synthetic unittest cases in 32fb55e; Windows evidence runner in 0bcb9bd. No dependencies or model calls. Test execution pending. SSE framing test is not a full prompt injection test; disconnect test covers writer propagation only. Next: execute, inspect evidence, fix failures, HTTP integration.
