@@ -351,3 +351,7 @@ TR-03, SR-NFR-04/06, ADR-SUB-04-11. По поручению автора: при
 ## R18.3 — стоимость компетенций команды
 
 22.12.2026. По уточнению владельца выведена роль команды как главного драйвера стоимости M2; связаны компетенции, трудоёмкость, ставки, результаты и приемка WBS. [Оценка](stages/12-economics/TEAM_WORK_ESTIMATE.md). 82,7% инвестиций и 96,0% OPEX — плановый труд; девять функций не означают девять сотрудников. Календарная нижняя граница не обещание, фактического табеля нет.
+
+
+## EXP-19 — 2026-12-22
+Verified SSE baseline implemented in commits 33b2ef4, 06d077d, db997f6. Architecture decision PROPOSED; [experiment dossier](reviews/EXP-19/README.md). Preserve R18 JSON and deterministic grounding. Tests NOT_RUN; no qualification. Known limitations: check/write race, single-thread server, trusted trace completeness, external revocation not demonstrated. Next: unit and integration tests, evidence and A/B/C comparison. Economics unchanged.
