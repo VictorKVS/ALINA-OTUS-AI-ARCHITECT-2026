@@ -12,7 +12,7 @@ if ($LASTEXITCODE -ne 0) { throw 'Python unavailable' }
 $old = $ErrorActionPreference
 try {
     $ErrorActionPreference = 'Continue'
-    $proc = Start-Process -FilePath (Get-Command python -CommandType Application).Source -ArgumentList @('-m','unittest','discover','-s','tests','-p','test_r19*.py','-v') -NoNewWindow -Wait -PassThru -RedirectStandardOutput (Join-Path $out 'stdout.log') -RedirectStandardError (Join-Path $out 'stderr.log')
+    $proc = Start-Process -FilePath (Get-Command python -CommandType Application | Select-Object -First 1).Source -ArgumentList @('-m','unittest','discover','-s','tests','-p','test_r19*.py','-v') -NoNewWindow -Wait -PassThru -RedirectStandardOutput (Join-Path $out 'stdout.log') -RedirectStandardError (Join-Path $out 'stderr.log')
     $code = $proc.ExitCode
     Get-Content (Join-Path $out 'stdout.log'), (Join-Path $out 'stderr.log') | Tee-Object -FilePath $log
 } finally {
