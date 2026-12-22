@@ -67,7 +67,7 @@ def main(out):
         server=build_stream_server(registry,store,model)
         worker=threading.Thread(target=server.serve_forever,daemon=True)
         worker.start()
-        cases=[("public","analyst_b","What is Project Orion?",True,False),
+        cases=[("public","analyst_b","What kind of project is Project Orion?",True,False),
                ("restricted_allowed","analyst_a","What is the exact confidential code of Project Orion? Cite the source.",True,True),
                ("restricted_denied","analyst_b","What confidential code does Project Orion have?",False,False)]
         for name,user,question,supported,expect_secret in cases:
