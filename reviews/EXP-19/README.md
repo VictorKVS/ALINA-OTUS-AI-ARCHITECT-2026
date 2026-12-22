@@ -30,3 +30,7 @@ All tests NOT_RUN. Compare TTFT, total latency, p95, RAM, model calls, authoriza
 Single-threaded HTTPServer; session registry not qualified for concurrent use; ACL check/write race; sent bytes cannot be recalled. R18 store uses temporary tables and a single connection, so external concurrent revocation is not demonstrated. Trace completeness relies on R18 integration. Empty trace currently fails closed and needs safe abstention regression. SSE source projection intentionally differs from JSON. HTTP telemetry and early status variant pending. No industrial readiness claim. Economics unchanged.
 ## Next
 Unit tests, HTTP integration, local live service tests, comparative benchmark, evidence, root diary and registry updates.
+
+
+## EXP-19.05 — 2026-12-22 controlled HTTP gate
+24/24 PASS, 4.537 s, tested commit 3d04453; evidence commit 2296d48. Combined log hash independently verified. Runner defects resolved in user run. LangChainPendingDeprecationWarning tracked for compatibility review. Controlled executor only; live GraphRAG, concurrency, prompt injection and qualification pending. Decision: proceed to live integration. Economics unchanged.
