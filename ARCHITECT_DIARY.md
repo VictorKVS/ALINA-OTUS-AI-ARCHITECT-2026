@@ -359,3 +359,7 @@ Verified SSE baseline implemented in commits 33b2ef4, 06d077d, db997f6. Architec
 
 ## EXP-19.05 — 2026-12-22 controlled HTTP gate
 24/24 PASS, 4.537 s, tested commit 3d04453; evidence commit 2296d48. Combined log hash independently verified. Runner defects resolved in user run. LangChainPendingDeprecationWarning tracked for compatibility review. Controlled executor only; live GraphRAG, concurrency, prompt injection and qualification pending. Decision: proceed to live integration. Economics unchanged.
+
+
+## EXP-19.06 — bounded live gate
+3/3 PASS, 21/21 predicates, tested commit 5bea5ed. See reviews/EXP-19/evidence/LIVE_FINAL_RESULT.md. Environment restored with pinned direct dependencies in isolated Windows venv. Prior failures retained; test questions aligned with existing bounded grammar, not a general language fix. Sequential only; qualification pending. Next variant C and regression.
