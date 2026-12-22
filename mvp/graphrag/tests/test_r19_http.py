@@ -30,9 +30,9 @@ class HTTPTests(unittest.TestCase):
             if trace is not None:
                 trace.append({"context_ids":["a","b"]})
             return self.result
-        self.mock=patch("r19_http.answer",side_effect=executor)
-        self.mock.start()
-        self.addCleanup(self.mock.stop)
+        patcher=patch("r19_http.answer",side_effect=executor)
+        self.mock=patcher.start()
+        self.addCleanup(patcher.stop)
         self.server=build_stream_server(self.registry,self.store,None)
         self.worker=threading.Thread(target=self.server.serve_forever,daemon=True)
         self.worker.start()
