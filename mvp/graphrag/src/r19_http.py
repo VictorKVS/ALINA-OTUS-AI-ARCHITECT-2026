@@ -1,14 +1,14 @@
 """CMP01 / ALG-EXP-19-003; ADR-EXP-19-001 (PROPOSED).
 Loopback HTTP integration, R18 trust boundary retained.
 No raw model tokens; no additional LLM calls.
-Limitations: single-threaded server, check/write race, no early status.
+Limitations: single-threaded server, check/write race, fixed early status on separate endpoint.
 Qualification: NOT_PERFORMED.
 """
 import json
 from demo_secure_http import build_server
 from r18_core import answer
 from r19_security_gate import build_gate
-from r19_stream import prepare, transmit
+from r19_stream import prepare, transmit, frame
 
 def build_stream_server(registry, store, model, port=0):
     def execute(question, principal):
@@ -18,7 +18,7 @@ def build_stream_server(registry, store, model, port=0):
 
     class Handler(Base):
         def do_POST(self):
-            if self.path != "/api/ask/stream":
+            if self.path not in {"/api/ask/stream", "/api/ask/progress"}:
                 return super().do_POST()
             host = f"127.0.0.1:{self.server.server_port}"
             if self.headers.get("Host") != host or self.headers.get("Origin") != "http://" + host:
@@ -42,6 +42,8 @@ def build_stream_server(registry, store, model, port=0):
                     raise ValueError("Invalid question")
             except (ValueError, TypeError, OSError):
                 return self.reply(400, {"status": "INVALID_REQUEST"})
+            if self.path == "/api/ask/progress":
+                return self.progress(question.strip(), header, principal)
             try:
                 trace = []
                 result = answer(store, question.strip(), principal, model, trace=trace)
@@ -62,6 +64,33 @@ def build_stream_server(registry, store, model, port=0):
                 def write(data):
                     self.wfile.write(data)
                     self.wfile.flush()
+                transmit(frames, gate, write)
+            except OSError:
+                return
+        def progress(self, question, header, principal):
+            # Fixed acknowledgement only; no model, query or retrieval metadata.
+            self.close_connection = True
+            try:
+                if registry.authenticate(header) != principal:
+                    return self.reply(403, {"status": "DENIED"})
+                self.send_response(200)
+                self.send_header("Content-Type", "text/event-stream; charset=utf-8")
+                self.send_header("Cache-Control", "no-store")
+                self.send_header("X-Content-Type-Options", "nosniff")
+                self.send_header("Connection", "close")
+                self.end_headers()
+                def write(data):
+                    self.wfile.write(data)
+                    self.wfile.flush()
+                write(b'event: progress\ndata: {"status":"PROCESSING"}\n\n')
+                try:
+                    trace = []
+                    result = answer(store, question, principal, model, trace=trace)
+                    frames = prepare(result)
+                    gate = build_gate(registry, store, header, principal, trace, result)
+                except Exception:
+                    write(frame("error", {"status": "UNAVAILABLE"}))
+                    return
                 transmit(frames, gate, write)
             except OSError:
                 return
