@@ -42,7 +42,7 @@
       "deployment": "Отдельный On-Prem тариф по запросу",
       "knowledge": "RAG, ассистенты, база знаний, роли и SSO в описании",
       "security": "SSO/LDAP/Keycloak заявлены; права узлов, отзыв и egress не проверены",
-      "price": "Облачные пакеты 6 900–89 900 ₽/мес; On-Prem — индивидуально",
+      "price": "Облако 1 350–1 900 ₽/место/мес при месячной оплате, 5–249 мест; On-Prem — индивидуально",
       "source": "https://ragia.ru/price/",
       "action": "Сравнить предложение на одинаковом корпусе и запросить On-Prem КП."
     },
@@ -149,43 +149,58 @@
   "prices": [
     {
       "vendor": "Ragia",
-      "plan": "Пилот",
+      "plan": "Корпорация",
       "currency": "RUB",
-      "amount": 6900,
-      "unit": "month",
+      "amount": 1350,
+      "unit": "seat_month",
       "category": "subscription",
-      "scope": "до 10 пользователей / 20 документов; не On-Prem",
-      "source": "https://ragia.ru/price/"
+      "scope": "100–249; 500 ГБ; без лимита документов; годовой тариф 13400 ₽/место/год; облако, токены по запросу; НДС уточнить",
+      "source": "https://ragia.ru/price/",
+      "checked": "2026-12-22"
     },
     {
       "vendor": "Ragia",
-      "plan": "Старт",
+      "plan": "Холдинг",
       "currency": "RUB",
-      "amount": 14900,
-      "unit": "month",
+      "amount": 1500,
+      "unit": "seat_month",
       "category": "subscription",
-      "scope": "до 22 / 200 документов; не On-Prem",
-      "source": "https://ragia.ru/price/"
+      "scope": "50–99; 250 ГБ; 10000 документов; годовой тариф 14900 ₽/место/год; облако, токены по запросу; НДС уточнить",
+      "source": "https://ragia.ru/price/",
+      "checked": "2026-12-22"
     },
     {
       "vendor": "Ragia",
-      "plan": "Бизнес",
+      "plan": "Компания",
       "currency": "RUB",
-      "amount": 34900,
-      "unit": "month",
+      "amount": 1650,
+      "unit": "seat_month",
       "category": "subscription",
-      "scope": "до 300 / 2000 документов; не On-Prem",
-      "source": "https://ragia.ru/price/"
+      "scope": "20–49; 100 ГБ; 2500 документов; годовой тариф 16400 ₽/место/год; облако, токены по запросу; НДС уточнить",
+      "source": "https://ragia.ru/price/",
+      "checked": "2026-12-22"
     },
     {
       "vendor": "Ragia",
-      "plan": "Про",
+      "plan": "Отдел",
       "currency": "RUB",
-      "amount": 89900,
-      "unit": "month",
+      "amount": 1800,
+      "unit": "seat_month",
       "category": "subscription",
-      "scope": "до 1000 / 500 ГБ; не On-Prem",
-      "source": "https://ragia.ru/price/"
+      "scope": "10–19; 50 ГБ; 1000 документов; годовой тариф 17900 ₽/место/год; облако, токены по запросу; НДС уточнить",
+      "source": "https://ragia.ru/price/",
+      "checked": "2026-12-22"
+    },
+    {
+      "vendor": "Ragia",
+      "plan": "Команда",
+      "currency": "RUB",
+      "amount": 1900,
+      "unit": "seat_month",
+      "category": "subscription",
+      "scope": "5–9; 25 ГБ; 500 документов; годовой тариф 18900 ₽/место/год; облако, токены по запросу; НДС уточнить",
+      "source": "https://ragia.ru/price/",
+      "checked": "2026-12-22"
     },
     {
       "vendor": "Cloud.ru",
@@ -274,7 +289,7 @@
       "amount": 18,
       "unit": "seat_month",
       "category": "seat",
-      "scope": "акционная цена, annual commitment, от; исходная $21",
+      "scope": "акционная цена, annual commitment, от; исходная $21; акция до 31.12.2026, первый год; приложения M365 и advanced usage отдельно",
       "source": "https://www.microsoft.com/en-us/copilot/pricing/business"
     }
   ]

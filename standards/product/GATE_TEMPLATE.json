@@ -1,0 +1,15 @@
+{
+  "product": "NEW_PRODUCT",
+  "as_of": "YYYY-MM-DD",
+  "gates": [
+    {"id":"G0_PROBLEM","status":"UNKNOWN","evidence":[],"next":"Identify process and owner"},
+    {"id":"G1_MARKET","status":"UNKNOWN","evidence":[],"next":"Verify comparable competitors and customers"},
+    {"id":"G2_MVP","status":"UNKNOWN","evidence":[],"next":"Run product acceptance including security"},
+    {"id":"G2_BUYER_VALUE","status":"UNKNOWN","evidence":[],"next":"Measure baseline, acceptance and value"},
+    {"id":"G3_PRICE","status":"UNKNOWN","evidence":[],"next":"Verify paid pilot or comparable accepted offer"},
+    {"id":"G3_COST","status":"UNKNOWN","evidence":[],"next":"Reconcile invoices, labor and capacity"},
+    {"id":"G3_CASHFLOW","status":"UNKNOWN","evidence":[],"next":"Validate cashflow, scenarios and capital need"},
+    {"id":"G3_TERMS","status":"UNKNOWN","evidence":[],"next":"Agree commercial/sponsor conditions"},
+    {"id":"G4_SCALE","status":"UNKNOWN","evidence":[],"next":"Demonstrate repeatability and production qualification"}
+  ]
+}

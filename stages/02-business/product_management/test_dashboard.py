@@ -12,7 +12,7 @@ def run():
         page.on("pageerror",lambda e: errors.append(str(e)))
         page.on("request",lambda r: requests.append(r.url) if r.url.startswith(("http://","https://")) else None)
         page.goto((HERE/"PRODUCT_DASHBOARD.html").as_uri())
-        assert page.locator("#matrix tr").count()==13 and page.locator("#priceTable tr").count()==4
+        assert page.locator("#matrix tr").count()==13 and page.locator("#priceTable tr").count()==5
         print("PASS initial market and tariff rendering")
         page.select_option("#classFilter","Прямой конкурент")
         assert page.locator("#matrix tr").count()==3

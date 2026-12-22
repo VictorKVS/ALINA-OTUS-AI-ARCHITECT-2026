@@ -63,3 +63,7 @@ AS-IS / TO-BE, пользователи, KPI и ценность.
 ### R18.3-PM.2 — мониторинг конкурентов
 
 [Дашборд разведки](product_management/COMPETITOR_MONITOR.html) · [Реестр сигналов](product_management/COMPETITIVE_SIGNALS.json) · [Методика](product_management/COMPETITIVE_INTELLIGENCE.md). Ручной срез с финансовыми раскрытиями, закупками, кейсами и технологическими сигналами; не автоматический мониторинг.
+
+### R18.3-PM.3 — стандарт коммерческой экспертизы и отчет спонсору
+
+[FPIS-01 v1.0](../../standards/product/PRODUCT_INVESTMENT_STANDARD_V1.md) · [ALINA sponsor report](product_management/ALINA_SPONSOR_REPORT_V1.md) · [Gate](product_management/ALINA_PRODUCT_GATE.json). Честное разделение доказательств, оценок, затрат и доходов покупателя/поставщика/спонсора. Коммерческая квалификация HOLD до получения исходных доказательств.

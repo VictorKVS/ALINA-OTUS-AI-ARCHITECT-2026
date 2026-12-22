@@ -1,0 +1,15 @@
+{
+  "product": "ALINA",
+  "as_of": "2026-12-22",
+  "gates": [
+    {"id":"G0_PROBLEM","status":"PARTIAL","evidence":["ALINA_SPONSOR_REPORT_V1.md#p02p05"],"next":"Назначить владельца процесса и измерить AS-IS"},
+    {"id":"G1_MARKET","status":"PARTIAL","evidence":["COMPETITIVE_SIGNALS.json","COMPETITOR_REGISTER.json"],"next":"Подтвердить договоры и платежеспособный спрос, TAM/SAM/SOM снизу вверх"},
+    {"id":"G2_MVP","status":"PARTIAL","evidence":["../../../reviews/EXP-18/R18_02_LIVE_ACCEPTANCE.md"],"next":"Расширить синтетические PASS на пилотный корпус, качество и нагрузку"},
+    {"id":"G2_BUYER_VALUE","status":"PARTIAL","evidence":["../../12-economics/business_case/results/UNIT_ECONOMICS_36.csv"],"next":"Парный хронометраж и денежная реализация у заказчика"},
+    {"id":"G3_PRICE","status":"UNKNOWN","evidence":[],"next":"Сопоставимое КП и оплачиваемый пилот"},
+    {"id":"G3_COST","status":"PARTIAL","evidence":["VENDOR_INPUT_REGISTER.json"],"next":"Сверить счета, ставки, WBS, BOM и обслуживание"},
+    {"id":"G3_CASHFLOW","status":"PARTIAL","evidence":["VENDOR_ECONOMICS_METHOD.md"],"next":"Месячный cashflow с налогами, сроками платежей и рисками"},
+    {"id":"G3_TERMS","status":"UNKNOWN","evidence":[],"next":"Согласовать модель сделки со спонсором"},
+    {"id":"G4_SCALE","status":"UNKNOWN","evidence":[],"next":"Квалифицировать масштаб и повторные внедрения"}
+  ]
+}

@@ -24,7 +24,7 @@ const context=vm.createContext({document,Intl,Math,Number,console});
 vm.runInContext(scripts[0][1],context);
 const ev=s=>vm.runInContext(s,context);
 const input=(id,value,event="input")=>{ids[id].value=String(value);ids[id].handlers[event]()};
-assert.equal(ids.matrix.children.length,13);assert.equal(ids.priceTable.children.length,4);console.log("PASS initial rendering contract");
+assert.equal(ids.matrix.children.length,13);assert.equal(ids.priceTable.children.length,5);console.log("PASS initial rendering contract");
 input("classFilter","Прямой конкурент");assert.equal(ids.matrix.children.length,3);input("classFilter","");input("search","Naumen");assert.equal(ids.matrix.children.length,1);input("search","");console.log("PASS class/search filters");
 for(const [cat,n] of [["model",3],["implementation",3],["workspace",2],["seat",1]]){input("priceFilter",cat,"change");assert.equal(ids.priceTable.children.length,n)}console.log("PASS tariff filters");
 const csv=fs.readFileSync(path.join(here,"../../12-economics/business_case/results/UNIT_ECONOMICS_36.csv"),"utf8").replace(/^\uFEFF/,"").trim().split(/\r?\n/);const heads=csv.shift().split(";");const rows=csv.map(line=>Object.fromEntries(line.split(";").map((v,i)=>[heads[i],v])));

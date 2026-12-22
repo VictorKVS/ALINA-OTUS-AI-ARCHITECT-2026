@@ -13,7 +13,7 @@ def build():
     with (ECON/"model/results/MATURITY_COSTS.csv").open(encoding="utf-8-sig",newline="") as f:
         costs=[{"case":r["case"],"stage":r["stage"],**{k:int(r[k]) for k in keys}} for r in csv.DictReader(f,delimiter=";")]
     assert len(costs)==12 and len(info["benefit_scenarios"])==3
-    assert len(market["competitors"])==13 and len(market["prices"])==13
+    assert len(market["competitors"])==13 and len(market["prices"])==14
     vendor_inputs=json.loads((HERE/"VENDOR_INPUT_REGISTER.json").read_text(encoding="utf-8-sig"))
     assert len(vendor_inputs["fields"])==18
     for field,role in (("supportRate","SRE"),("devRate","BE"),("secRate","SEC")):
@@ -36,6 +36,6 @@ def build():
         assert html.count(marker)==1
         html=html.replace(marker,"".join(field_html(x) for x in items))
     (HERE/"PRODUCT_DASHBOARD.html").write_text(html,encoding="utf-8",newline="\n")
-    print("DASHBOARD BUILT: 13 alternatives incl. ALINA, 13 tariff rows, 12 cost x 3 demand scenarios")
+    print("DASHBOARD BUILT: 13 alternatives incl. ALINA, 14 tariff rows, 12 cost x 3 demand scenarios")
 if __name__=="__main__":
     build()

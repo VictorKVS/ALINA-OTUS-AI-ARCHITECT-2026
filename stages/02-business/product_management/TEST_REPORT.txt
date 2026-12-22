@@ -10,3 +10,4 @@ PASS zero-customer fixed cost retained
 PASS offline static dependency and source contract
 BROWSER VISUAL/UI E2E: NOT_RUN (Chromium executable unavailable); mock DOM only.
 R18.3-PM.2: PASS 10 unique signals, 13 watchlist entries, source/limitation fields, static rendering and reciprocal product dashboard links; existing mock DOM regression repeated. No live browser verification or scheduled collection.
+R18.3-PM.3: PASS updated 14 price rows incl. 5 RUB/seat/month Ragia; regression 10 mock DOM checks and 36 scenario reconciliation. PASS gate HOLD for ALINA, full fixture PASS, empty evidence rejection, --require G3 exit 2. Source verification partial; no real browser, paid pilot or financial audit.
