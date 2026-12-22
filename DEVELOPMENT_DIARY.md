@@ -327,3 +327,7 @@
 ## R18.3 — оценка работы специалистов
 
 22.12.2026. Сгруппированы строки LABOR_BY_ROLE (BASE/M2), 9 ролей, сверены 2 484 ч и 6 652 000 ₽, каждое произведение часов на ставку совпадает. WP-M2-05: 488 ч, 1 315 200 ₽; входит в общий итог. Добавлены критерии приемки и паспорт задачи в стандарт, краткий и спонсорский отчёты. Исходные данные не изменялись, фактические часы не заполнены.
+
+
+## EXP-19 — 2026-12-22
+Verified SSE baseline implemented in commits 33b2ef4, 06d077d, db997f6. Architecture decision PROPOSED; [experiment dossier](reviews/EXP-19/README.md). Preserve R18 JSON and deterministic grounding. Tests NOT_RUN; no qualification. Known limitations: check/write race, single-thread server, trusted trace completeness, external revocation not demonstrated. Next: unit and integration tests, evidence and A/B/C comparison. Economics unchanged.
