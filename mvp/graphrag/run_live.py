@@ -12,7 +12,7 @@ from datetime import datetime, timezone
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "src"))
 from r18_core import answer, fixture, retrieve
-from r18_live import Store, ollama, model_manifest
+from r18_live import Store, ollama, model_manifest, ServiceConnectionError
 from demo_auth import SessionRegistry
 from r18_http import endpoint
 
@@ -35,10 +35,10 @@ def main():
         while store is None:
             try:
                 store = Store()
-            except Exception:
+            except ServiceConnectionError as exc:
                 if time.monotonic() >= deadline:
                     raise
-                print("Waiting for isolated services...", flush=True)
+                print("Waiting for isolated service:", exc.service, exc.cause_type, flush=True)
                 time.sleep(3)
         store.seed(rows)
         report["run_id"] = store.run_id
@@ -90,7 +90,10 @@ def main():
     except Exception as exc:
         # Avoid dumping configuration or exception text; test IDs already saved.
         report["error_type"] = type(exc).__name__
-        print("FAILED:", type(exc).__name__, flush=True)
+        if isinstance(exc, ServiceConnectionError):
+            report["failed_service"] = exc.service
+            report["service_error_type"] = exc.cause_type
+        print("FAILED:", type(exc).__name__, report.get("failed_service", ""), report.get("service_error_type", ""), flush=True)
     finally:
         if store is not None:
             report["cleanup"] = store.close()

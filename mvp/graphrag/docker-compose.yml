@@ -30,7 +30,10 @@ services:
     volumes: ["qdrant_data:/qdrant/storage"]
 networks:
   default:
-    internal: true
+    driver: bridge
+    # Host-side Python must reach loopback-published ports on Docker 29.
+    # This is local demo ingress isolation, not a container egress firewall.
+    internal: false
 volumes:
   postgres_data:
   neo4j_data:

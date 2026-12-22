@@ -54,6 +54,12 @@ def embedding(text):
         raise RuntimeError("Invalid embedding size")
     return v
 
+class ServiceConnectionError(RuntimeError):
+    def __init__(self, service, cause_type):
+        super().__init__(service + ': ' + cause_type)
+        self.service = service
+        self.cause_type = cause_type
+
 class Store:
     def __init__(self):
         cfg = config()
@@ -61,13 +67,19 @@ class Store:
         self.collection = "alina_r18_" + self.run_id
         self.conn = self.driver = self.client = None
         self.graph_created = self.collection_created = False
+        stage = 'postgres'
         try:
             self.conn = psycopg.connect(host="127.0.0.1", port=25432, dbname="alina_r18",
                                         user="alina_r18", password=cfg["POSTGRES_PASSWORD"], connect_timeout=10)
+            stage = 'neo4j'
             self.driver = GraphDatabase.driver("bolt://127.0.0.1:27687", auth=("neo4j", cfg["NEO4J_PASSWORD"]))
             self.driver.verify_connectivity()
+            stage = 'qdrant'
             self.client = QdrantClient(url="http://127.0.0.1:26333", api_key=cfg["QDRANT_API_KEY"], timeout=30, trust_env=False)
             self.client.get_collections()
+        except Exception as exc:
+            self.close()
+            raise ServiceConnectionError(stage, type(exc).__name__) from None
         except BaseException:
             self.close()
             raise

@@ -99,6 +99,21 @@ try {
     Invoke-Checked 'docker' ($compose + @('up','-d','--wait','--wait-timeout','180','--no-build','--pull',$pull))
     Invoke-Checked 'docker' ($compose + @('ps'))
 
+    Write-Host '=== LOOPBACK PORT CHECK ===' -ForegroundColor Cyan
+    $bindings = @(
+        @{ Service = 'postgres'; Target = '5432'; Expected = '127.0.0.1:25432' },
+        @{ Service = 'neo4j'; Target = '7687'; Expected = '127.0.0.1:27687' },
+        @{ Service = 'qdrant'; Target = '6333'; Expected = '127.0.0.1:26333' }
+    )
+    foreach ($b in $bindings) {
+        $actual = @(& docker @compose port $b.Service $b.Target)
+        if ($LASTEXITCODE -ne 0 -or $actual.Count -ne 1 -or $actual[0].Trim() -ne $b.Expected) {
+            throw ("Missing or incorrect loopback mapping for " + $b.Service + ". Expected " + $b.Expected)
+        }
+        Write-Host ($b.Service + ': ' + $b.Expected + ' PASS')
+    }
+    Invoke-Checked $python @('check_ports.py')
+
     Write-Host '=== LIVE GRAPHRAG ACCEPTANCE ===' -ForegroundColor Cyan
     Invoke-Checked $python @('run_live.py')
     Write-Host 'R18 LIVE ACCEPTANCE: PASS' -ForegroundColor Green

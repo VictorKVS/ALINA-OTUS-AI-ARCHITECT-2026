@@ -285,3 +285,7 @@
 ## EXP-18.1a — автоматизация запуска
 
 22.12.2026. Владелец передал консоль Windows: pip check без нарушенных зависимостей, 13/13 unit/HTTP PASS (0,586 с); это отчёт пользователя, без отдельной SHA-подписанной копии. Docker Desktop найден в профиле пользователя, docker ps показал работающий движок и ранее существующие FATHER контейнеры. Добавлены DEPLOY.ps1, check_pins.py, инструкция. Локально check_pins.py проверен на установленном Linux venv (PASS) и на окружении без зависимостей (exit 1). PowerShell/runtime Docker в текущей среде отсутствуют, полный скрипт NOT_RUN; новый live evidence ожидается. Не изменялись main, архив, существующие контейнеры. Следующий шаг: pull и DEPLOY.ps1 на Windows. [Запуск](mvp/graphrag/README.md).
+
+## EXP-18.1b — исправление Docker port mapping
+
+22.12.2026. Пользователь сообщил успешный DEPLOY preflight и 13/13 unit PASS, но live FAILED ConnectionTimeout (evidence/20261222T190437913863Z/R18_LIVE_REPORT.json ещё не получен). Docker PORTS показал лишь внутренние порты. Исправлен Compose bridge; добавлены проверки port mapping/TCP и диагностика failed_service. YAML/compileall/TCP positive/negative PASS в локальной проверке, Windows Docker повтор NOT_RUN. [Дефект](reviews/EXP-18/R18_01_NETWORK_DEFECT.md). G18-01/02 OPEN, .env, тома и другие проекты не удалять. Далее down только alina-r18 без -v, pull, DEPLOY.ps1.
