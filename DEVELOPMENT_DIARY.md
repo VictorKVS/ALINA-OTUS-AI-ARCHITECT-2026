@@ -335,3 +335,7 @@ Verified SSE baseline implemented in commits 33b2ef4, 06d077d, db997f6. Architec
 
 ## EXP-19.04 — Unit test preparation
 15 synthetic unittest cases in 32fb55e; Windows evidence runner in 0bcb9bd. No dependencies or model calls. Test execution pending. SSE framing test is not a full prompt injection test; disconnect test covers writer propagation only. Next: execute, inspect evidence, fix failures, HTTP integration.
+
+
+## EXP-19.05 — 2026-12-22 controlled HTTP gate
+24/24 PASS, 4.537 s, tested commit 3d04453; evidence commit 2296d48. Combined log hash independently verified. Runner defects resolved in user run. LangChainPendingDeprecationWarning tracked for compatibility review. Controlled executor only; live GraphRAG, concurrency, prompt injection and qualification pending. Decision: proceed to live integration. Economics unchanged.
