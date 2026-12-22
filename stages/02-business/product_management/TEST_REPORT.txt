@@ -3,6 +3,9 @@ PASS class/search filters
 PASS tariff filters
 PASS 36/36 R18 scenario reconciliation (4 metrics each)
 PASS zero adoption and base M4
-PASS vendor calculator positive and zero contribution
+PASS 18-variable supplier decomposition and sourced R12 illustration
+PASS entered contract price and zero contribution
+PASS invalid volume/margin/lost-client gates
+PASS zero-customer fixed cost retained
 PASS offline static dependency and source contract
 BROWSER VISUAL/UI E2E: NOT_RUN (Chromium executable unavailable); mock DOM only.

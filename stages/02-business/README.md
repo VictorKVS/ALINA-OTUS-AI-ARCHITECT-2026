@@ -54,3 +54,8 @@ AS-IS / TO-BE, пользователи, KPI и ценность.
 ## Product Management — R18.3-PM
 
 [Продуктовая стратегия и рыночное исследование](product_management/PRODUCT_MANAGEMENT.md) · [Интерактивный локальный HTML](product_management/PRODUCT_DASHBOARD.html) · [Реестр](product_management/COMPETITOR_REGISTER.json) · [Проверки](product_management/TEST_REPORT.txt). Сегментация, Job-to-be-done, косвенные/прямые конкуренты, MVP→M5, коммерческие гипотезы, TAM/SAM/SOM pending, связь KPI и экономики R12/R18. В GitHub HTML доступен как файл; после pull открыть в браузере локально.
+
+
+### R18.3-PM.1 — паспорт входов поставщика
+
+[Словарь 18 переменных](product_management/VENDOR_INPUT_REGISTER.json) · [Обоснование формул и программа сбора данных](product_management/VENDOR_ECONOMICS_METHOD.md). Выручка, вклад и безубыточность выводятся из исходных параметров, не пустых агрегатов. Не подтверждённая смета и не цена предложения.

@@ -37,12 +37,17 @@ def run():
         page.locator("#adoption").evaluate("(e)=>{e.value=100;e.dispatchEvent(new Event('input'))}")
         assert "293,04" in page.locator("#metrics").inner_text()
         print("PASS zero adoption and base M4")
-        assert "Заполните" in page.locator("#vendorMetrics").inner_text()
-        for id,value in (("clients","10"),("salePrice","10000"),("variable","4000"),("fixed","30000")): page.fill("#"+id,value)
-        assert page.locator("#vendorMetrics strong").all_text_contents()[-1]=="5"
-        page.fill("#salePrice","4000")
+        assert "49" in page.locator("#vendorDerived").inner_text()
+        assert page.locator("#vendorMetrics strong").all_text_contents()[-1]=="3"
+        page.select_option("#priceMode","quote")
+        assert page.locator("#vendorMetrics strong").count()==0
+        page.fill("#offeredPrice","50000")
+        assert page.locator("#vendorMetrics strong").all_text_contents()[-1]=="3"
+        page.fill("#offeredPrice","10400")
         assert page.locator("#vendorMetrics strong").all_text_contents()[-1]=="Нет"
-        print("PASS vendor calculator positive and zero contribution")
+        page.fill("#lost","4")
+        assert "Ушедших" in page.locator("#vendorError").inner_text()
+        print("PASS detailed vendor inputs, contract mode and invalid churn")
         page.set_viewport_size({"width":390,"height":844})
         assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth+1")
         print("PASS mobile overflow containment")
