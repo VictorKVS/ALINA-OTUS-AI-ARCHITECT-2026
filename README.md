@@ -198,9 +198,13 @@ BASE M4 при гипотезе 40 000 запросов и 6 400 приняты�
 
 ## Product Management — рынок и конкурентная экономика (22.12.2026)
 
-[Продуктовая стратегия](stages/02-business/product_management/PRODUCT_MANAGEMENT.md) · [Дашборд (открыть локально)](stages/02-business/product_management/PRODUCT_DASHBOARD.html) · [Реестр альтернатив и тарифов](stages/02-business/product_management/COMPETITOR_REGISTER.json). 12 альтернатив ALINA, 13 открытых тарифных позиций. Источники поставщиков, не подтверждённая сравнительная экспертиза. Дашборд разделяет TCO заказчика, экономическую ценность и гипотезу финансов поставщика. TR-03 остаётся на проверке.
+[Продуктовая стратегия](stages/02-business/product_management/PRODUCT_MANAGEMENT.md) · [Дашборд (открыть локально)](stages/02-business/product_management/PRODUCT_DASHBOARD.html) · [Реестр альтернатив и тарифов](stages/02-business/product_management/COMPETITOR_REGISTER.json). 12 альтернатив ALINA, 14 открытых тарифных позиций. Источники поставщиков, не подтверждённая сравнительная экспертиза. Дашборд разделяет TCO заказчика, экономическую ценность и гипотезу финансов поставщика. TR-03 остаётся на проверке.
 
 
 ### R18.3-PM.1 — источники параметров экономики поставщика
 
 [18 первичных переменных и методы](stages/02-business/product_management/VENDOR_ECONOMICS_METHOD.md) · [дашборд](stages/02-business/product_management/PRODUCT_DASHBOARD.html). N/P/V/F выводятся из спроса, трудозатрат, прямых/общих затрат и плановой маржи либо цены КП. Пример — гипотеза, не реальные клиенты/цена. 10 проверок Node.js/mock DOM PASS; browser visual NOT_RUN.
+
+## Итоговое экономическое обоснование для защиты
+
+[Краткий итог: рыночные факты, затраты, ценность и ограничения](stages/12-economics/ECONOMICS_DEFENSE.md). Документация и проверка сценарной модели завершены; коммерческий пилот, реальная цена и согласование TR-03 ещё не подтверждены.

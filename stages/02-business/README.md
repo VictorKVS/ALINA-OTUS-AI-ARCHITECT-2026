@@ -67,3 +67,7 @@ AS-IS / TO-BE, пользователи, KPI и ценность.
 ### R18.3-PM.3 — стандарт коммерческой экспертизы и отчет спонсору
 
 [FPIS-01 v1.0](../../standards/product/PRODUCT_INVESTMENT_STANDARD_V1.md) · [ALINA sponsor report](product_management/ALINA_SPONSOR_REPORT_V1.md) · [Gate](product_management/ALINA_PRODUCT_GATE.json). Честное разделение доказательств, оценок, затрат и доходов покупателя/поставщика/спонсора. Коммерческая квалификация HOLD до получения исходных доказательств.
+
+### Итоговый экономический блок для защиты
+
+[Краткий отчёт](../12-economics/ECONOMICS_DEFENSE.md). Исследование рынка и расчётные сценарии разделены; коммерческое подтверждение остаётся отдельной задачей.
