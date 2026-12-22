@@ -299,3 +299,9 @@
 - Статус: REVIEW_RECEIVED / FIXES_OPEN; не приёмка, не новый PASS. Следующий шаг: инвентаризация зависимостей и изолированный preflight.
 
 [Отзыв](reviews/EXP-18/REVIEW.md) · [План](reviews/EXP-18/CHANGE_PLAN.md) · [Реестр](reviews/EXP-18/TEACHER_FINDINGS.csv) · [Разработчик EXP-18](DEVELOPMENT_DIARY.md#exp-18--внешняя-рецензия-otus).
+
+## EXP-18.1 — доступный GraphRAG MVP
+
+22.12.2026 (МСК). TR-01, SR-FR-02/06/09/10/13/18, SR-NFR-02/09. Выбран изолированный адаптер к зафиксированному исходному снимку: шесть исходников сохранены, HTTP требует явного executor, выделенный Compose Data Plane и локальный Ollama; архив не исправляется задним числом. Альтернатива «переписать M1» отклонена. ADR-SUB-04-01/03/04/05/07/08/10 остаются кандидатами. Риски: реальная совместимость Windows/Docker, изоляция egress, concurrency, pinned lock и отсутствие реального прогона. 13/13 локальные тесты StateGraph/HTTP с подменами, не G18-01/02. Следом локальный чистый запуск и фиксация evidence, после него TR-02. Ответственный: Виктор Куличенко.
+
+[Решение](reviews/EXP-18/R18_01_IMPLEMENTATION.md) · [MVP](mvp/graphrag/README.md) · [Дневник разработчика](DEVELOPMENT_DIARY.md).

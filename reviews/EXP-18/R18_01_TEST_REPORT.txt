@@ -1,0 +1,25 @@
+R18.1 — Python 3.12 Linux; actual StateGraph + HTTP, fake stores and model. Local path redacted.
+<venv>/lib/python3.12/site-packages/langgraph/cache/base/__init__.py:8: LangChainPendingDeprecationWarning: The default value of `allowed_objects` will change in a future version. Pass an explicit value (e.g., allowed_objects='messages' or allowed_objects='core') to suppress this warning.
+  from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer
+test_a_graph (test_core.CoreTests.test_a_graph) ... ok
+test_acl_backend_failure (test_core.CoreTests.test_acl_backend_failure) ... ok
+test_b_adversarial_store (test_core.CoreTests.test_b_adversarial_store) ... ok
+test_b_graph (test_core.CoreTests.test_b_graph) ... ok
+test_bad_model_intent (test_core.CoreTests.test_bad_model_intent) ... ok
+test_missing_evidence (test_core.CoreTests.test_missing_evidence) ... ok
+test_real_http_boundary (test_core.CoreTests.test_real_http_boundary) ... ok
+test_revocation (test_core.CoreTests.test_revocation) ... ok
+test_revoke_during_model (test_core.CoreTests.test_revoke_during_model) ... ok
+test_session_roles (test_core.CoreTests.test_session_roles) ... ok
+test_tampered_evidence (test_core.CoreTests.test_tampered_evidence) ... ok
+test_unauthenticated (test_core.CoreTests.test_unauthenticated) ... ok
+test_vector_abstains (test_core.CoreTests.test_vector_abstains) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.537s
+
+OK
+
+pip check: PASS; compileall: PASS; Compose YAML structure and bind assertions: PASS.
+OCI Registry manifests: HTTP 200 on all three pinned digests.
+Docker Compose execution and live GraphRAG: NOT_RUN (no Docker or Ollama here).

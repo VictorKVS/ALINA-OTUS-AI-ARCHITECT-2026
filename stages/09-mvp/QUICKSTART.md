@@ -63,3 +63,7 @@ python $launcher --mode studio-live
 используйте Ctrl+F5. Исторический сайт и исходный Studio не редактируются.
 
 [Отчёт о проверке](../../reviews/EXP-17/REVIEW_BUILD_REPORT.json) · [Главная](../../README.md).
+
+## R18.1 — отдельный живой GraphRAG
+
+[Новый рабочий каталог и инструкция](../../mvp/graphrag/README.md). Он отделён от прежнего static/Studio launcher. Для проверки TR-01 и TR-02 выполнить локальный запуск и сохранить R18_LIVE_REPORT.json. Локальные unit/HTTP 13/13 с подменами не закрывают G18-01/02.

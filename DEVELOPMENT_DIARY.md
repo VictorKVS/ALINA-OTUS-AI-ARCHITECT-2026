@@ -275,3 +275,9 @@
 - Ограничения: текущий шаг не подтверждает работоспособность Compose, graph expansion, измеренный ROI, прохождение защиты. Следующий шаг WP-R18-01: read-only preflight локального стенда после согласования запуска.
 
 [Отзыв](reviews/EXP-18/REVIEW.md) · [План](reviews/EXP-18/CHANGE_PLAN.md) · [Реестр](reviews/EXP-18/TEACHER_FINDINGS.csv) · [Архитектор EXP-18](ARCHITECT_DIARY.md#exp-18--внешняя-рецензия-otus).
+
+## EXP-18.1 — сборка кандидата GraphRAG MVP
+
+22.12.2026 (МСК). TR-01: реализован mvp/graphrag; Compose с проверенными digest, случайные локальные credentials, прямые pins + полученный Linux lock, явный HTTP executor, изолированный live runner для TR-02. Исправлен дефект отсутствующих legacy imports в копии HTTP; оригиналы сохранены. Фактически установлены зависимости, pip check PASS, compileall PASS, YAML structure PASS, 13/13 unit/HTTP с реальным StateGraph и тестовыми store/model. [Лог](reviews/EXP-18/R18_01_TEST_REPORT.txt); SHA-256 в корневом manifest. Docker CLI и Ollama в среде проверки отсутствуют, Windows и реальный E2E NOT_RUN. Исходный M1 14/14 не повторялся. Ответственный: Виктор Куличенко. Следом выполнить новый протокол на локальном стенде, зафиксировать FAIL/PASS по oracle без подгонки.
+
+[Решение](reviews/EXP-18/R18_01_IMPLEMENTATION.md) · [Запуск](mvp/graphrag/README.md) · [Архитектор](ARCHITECT_DIARY.md).

@@ -1,0 +1,31 @@
+{
+  "demo_policy.py": {
+    "source": "sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_policy.py",
+    "sha256": "3f5834758356588b44212713aa398b4b0d1cab65e97d8d66b1802bb4c31a19d8"
+  },
+  "demo_auth.py": {
+    "source": "sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_auth.py",
+    "sha256": "f86de612eff78da274387d479e1130fec4f181af76cd6c4a1d6ebd6e7ed3a1e2"
+  },
+  "demo_grounding.py": {
+    "source": "sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_grounding.py",
+    "sha256": "56695a459833682116ed746a12b8b6558cdfa56d910b99f049e996e2465b4ed5"
+  },
+  "demo_intent_resolver.py": {
+    "source": "sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_intent_resolver.py",
+    "sha256": "6b1e787449ae105d8cca36807b25122b11d2fa9d570dcba10ebbc107f54480f1"
+  },
+  "demo_grounded_answer.py": {
+    "source": "sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_grounded_answer.py",
+    "sha256": "ae3313281766d43bbd599c1b469c5c2813f337b350da8ca251388d8be16bcca1"
+  },
+  "demo_workflow.py": {
+    "source": "sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_workflow.py",
+    "sha256": "ab5421ade6420aa6abd4966330aa047456e71a536f006e43e122dc0ad43ef1eb"
+  },
+  "demo_secure_http.py": {
+    "source": "sources/demo/docs/defense/M1_BASELINE_20261213-164109-021531/source_snapshot/demo_secure_http.py",
+    "original_sha256": "78572da1e5f8a137d1db035e66390020007f0170b9c6f6369d11c345037b0dc7",
+    "change": "Removed missing legacy imports and unsafe implicit default executor; requires explicit protected executor."
+  }
+}
