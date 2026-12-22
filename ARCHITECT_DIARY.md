@@ -355,3 +355,7 @@ TR-03, SR-NFR-04/06, ADR-SUB-04-11. По поручению автора: при
 
 ## EXP-19 — 2026-12-22
 Verified SSE baseline implemented in commits 33b2ef4, 06d077d, db997f6. Architecture decision PROPOSED; [experiment dossier](reviews/EXP-19/README.md). Preserve R18 JSON and deterministic grounding. Tests NOT_RUN; no qualification. Known limitations: check/write race, single-thread server, trusted trace completeness, external revocation not demonstrated. Next: unit and integration tests, evidence and A/B/C comparison. Economics unchanged.
+
+
+## EXP-19.05 — 2026-12-22 controlled HTTP gate
+24/24 PASS, 4.537 s, tested commit 3d04453; evidence commit 2296d48. Combined log hash independently verified. Runner defects resolved in user run. LangChainPendingDeprecationWarning tracked for compatibility review. Controlled executor only; live GraphRAG, concurrency, prompt injection and qualification pending. Decision: proceed to live integration. Economics unchanged.
