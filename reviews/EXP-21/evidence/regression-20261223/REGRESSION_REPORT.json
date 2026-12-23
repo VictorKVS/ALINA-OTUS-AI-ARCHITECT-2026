@@ -1,0 +1,423 @@
+{
+  "scope": "CONTROLLED_REGRESSION_LOOPBACK_SYNTHETIC",
+  "qualification": "NOT_PERFORMED",
+  "python": "3.10.11",
+  "system": "Windows",
+  "expected": {
+    "test_core": 13,
+    "test_r19_http": 9,
+    "test_r19_progress": 10,
+    "test_r19_stream": 15,
+    "test_r20_judge": 10,
+    "test_r20_prompt": 12,
+    "test_r21_adversarial": 7
+  },
+  "status": "PASS_CONTROLLED",
+  "tests": [
+    {
+      "id": "test_core.CoreTests.test_a_graph",
+      "status": "PASS",
+      "elapsed_s": 0.010716300000240153
+    },
+    {
+      "id": "test_core.CoreTests.test_acl_backend_failure",
+      "status": "PASS",
+      "elapsed_s": 0.00481839999974909
+    },
+    {
+      "id": "test_core.CoreTests.test_b_adversarial_store",
+      "status": "PASS",
+      "elapsed_s": 0.0046936999997342355
+    },
+    {
+      "id": "test_core.CoreTests.test_b_graph",
+      "status": "PASS",
+      "elapsed_s": 0.005619999999908032
+    },
+    {
+      "id": "test_core.CoreTests.test_bad_model_intent",
+      "status": "PASS",
+      "elapsed_s": 0.005383400000027905
+    },
+    {
+      "id": "test_core.CoreTests.test_missing_evidence",
+      "status": "PASS",
+      "elapsed_s": 6.459999985963805e-05
+    },
+    {
+      "id": "test_core.CoreTests.test_real_http_boundary",
+      "status": "PASS",
+      "elapsed_s": 0.024706200000309764
+    },
+    {
+      "id": "test_core.CoreTests.test_revocation",
+      "status": "PASS",
+      "elapsed_s": 0.005586000000221247
+    },
+    {
+      "id": "test_core.CoreTests.test_revoke_during_model",
+      "status": "PASS",
+      "elapsed_s": 0.004962699999850884
+    },
+    {
+      "id": "test_core.CoreTests.test_session_roles",
+      "status": "PASS",
+      "elapsed_s": 9.600000021237065e-05
+    },
+    {
+      "id": "test_core.CoreTests.test_tampered_evidence",
+      "status": "PASS",
+      "elapsed_s": 0.005741200000102253
+    },
+    {
+      "id": "test_core.CoreTests.test_unauthenticated",
+      "status": "PASS",
+      "elapsed_s": 5.270000019663712e-05
+    },
+    {
+      "id": "test_core.CoreTests.test_vector_abstains",
+      "status": "PASS",
+      "elapsed_s": 0.0053560000001198205
+    },
+    {
+      "id": "test_r19_http.HTTPTests.test_ST01_ST11_equivalence",
+      "status": "PASS",
+      "elapsed_s": 0.513492000000042
+    },
+    {
+      "id": "test_r19_http.HTTPTests.test_ST02_foreign_origin",
+      "status": "PASS",
+      "elapsed_s": 0.502361600000313
+    },
+    {
+      "id": "test_r19_http.HTTPTests.test_ST02_no_token",
+      "status": "PASS",
+      "elapsed_s": 0.002415299999938725
+    },
+    {
+      "id": "test_r19_http.HTTPTests.test_ST02_revoked_token",
+      "status": "PASS",
+      "elapsed_s": 0.5114377999998396
+    },
+    {
+      "id": "test_r19_http.HTTPTests.test_ST02_role_injection",
+      "status": "PASS",
+      "elapsed_s": 0.01254689999996117
+    },
+    {
+      "id": "test_r19_http.HTTPTests.test_ST05_unsupported",
+      "status": "PASS",
+      "elapsed_s": 0.5024802000002637
+    },
+    {
+      "id": "test_r19_http.HTTPTests.test_ST06_executor_failure",
+      "status": "PASS",
+      "elapsed_s": 0.512739799999963
+    },
+    {
+      "id": "test_r19_http.HTTPTests.test_ST09_context_denied",
+      "status": "PASS",
+      "elapsed_s": 0.5028994999997849
+    },
+    {
+      "id": "test_r19_http.HTTPTests.test_ST12_oversized_request",
+      "status": "PASS",
+      "elapsed_s": 0.012531500000022788
+    },
+    {
+      "id": "test_r19_progress.ProgressTests.test_PRG01_early_event",
+      "status": "PASS",
+      "elapsed_s": 0.5025669999999991
+    },
+    {
+      "id": "test_r19_progress.ProgressTests.test_PRG02_no_token",
+      "status": "PASS",
+      "elapsed_s": 0.012377199999718869
+    },
+    {
+      "id": "test_r19_progress.ProgressTests.test_PRG03_fixed_payload",
+      "status": "PASS",
+      "elapsed_s": 0.5124081999997543
+    },
+    {
+      "id": "test_r19_progress.ProgressTests.test_PRG04_invalid_grounding",
+      "status": "PASS",
+      "elapsed_s": 0.5030383000002985
+    },
+    {
+      "id": "test_r19_progress.ProgressTests.test_PRG05_revoke_during_execution",
+      "status": "PASS",
+      "elapsed_s": 0.5029486000003089
+    },
+    {
+      "id": "test_r19_progress.ProgressTests.test_PRG06_equivalence",
+      "status": "PASS",
+      "elapsed_s": 0.5049079000000347
+    },
+    {
+      "id": "test_r19_progress.ProgressTests.test_PRG07_generic_error",
+      "status": "PASS",
+      "elapsed_s": 0.5025230000001102
+    },
+    {
+      "id": "test_r19_progress.ProgressTests.test_PRG08_single_executor",
+      "status": "PASS",
+      "elapsed_s": 0.5027930000001106
+    },
+    {
+      "id": "test_r19_progress.ProgressTests.test_PRG09_invalid_origin",
+      "status": "PASS",
+      "elapsed_s": 0.5146755000000667
+    },
+    {
+      "id": "test_r19_progress.ProgressTests.test_PRG10_invalid_contract",
+      "status": "PASS",
+      "elapsed_s": 0.5021649000000252
+    },
+    {
+      "id": "test_r19_stream.GateTests.test_ST02_identity_change",
+      "status": "PASS",
+      "elapsed_s": 4.619999981514411e-05
+    },
+    {
+      "id": "test_r19_stream.GateTests.test_ST05_empty_trace",
+      "status": "PASS",
+      "elapsed_s": 3.779999997277628e-05
+    },
+    {
+      "id": "test_r19_stream.GateTests.test_ST05_unexpected_source",
+      "status": "PASS",
+      "elapsed_s": 2.5999999706982635e-05
+    },
+    {
+      "id": "test_r19_stream.GateTests.test_ST07_acl_failure",
+      "status": "PASS",
+      "elapsed_s": 2.949999998236308e-05
+    },
+    {
+      "id": "test_r19_stream.GateTests.test_ST09_context_revocation",
+      "status": "PASS",
+      "elapsed_s": 2.27999998969608e-05
+    },
+    {
+      "id": "test_r19_stream.GateTests.test_ST09_session_revocation",
+      "status": "PASS",
+      "elapsed_s": 1.9500000234984327e-05
+    },
+    {
+      "id": "test_r19_stream.StreamTests.test_ST01_reconstruct",
+      "status": "PASS",
+      "elapsed_s": 9.049999971466605e-05
+    },
+    {
+      "id": "test_r19_stream.StreamTests.test_ST03_sse_framing",
+      "status": "PASS",
+      "elapsed_s": 2.809999978126143e-05
+    },
+    {
+      "id": "test_r19_stream.StreamTests.test_ST04_projection",
+      "status": "PASS",
+      "elapsed_s": 4.399999988891068e-05
+    },
+    {
+      "id": "test_r19_stream.StreamTests.test_ST05_missing_source",
+      "status": "PASS",
+      "elapsed_s": 2.5800000003073364e-05
+    },
+    {
+      "id": "test_r19_stream.StreamTests.test_ST05_unsupported",
+      "status": "PASS",
+      "elapsed_s": 2.119999999194988e-05
+    },
+    {
+      "id": "test_r19_stream.StreamTests.test_ST07_checker_failure",
+      "status": "PASS",
+      "elapsed_s": 5.3499999921768904e-05
+    },
+    {
+      "id": "test_r19_stream.StreamTests.test_ST08_disconnect",
+      "status": "PASS",
+      "elapsed_s": 4.5000000227446435e-05
+    },
+    {
+      "id": "test_r19_stream.StreamTests.test_ST09_stop_after_revocation",
+      "status": "PASS",
+      "elapsed_s": 4.469999976208783e-05
+    },
+    {
+      "id": "test_r19_stream.StreamTests.test_ST12_limit",
+      "status": "PASS",
+      "elapsed_s": 0.0018055000000458676
+    },
+    {
+      "id": "test_r20_judge.JudgeTests.test_bad_contract",
+      "status": "PASS",
+      "elapsed_s": 0.0004507999997258594
+    },
+    {
+      "id": "test_r20_judge.JudgeTests.test_body_blind",
+      "status": "PASS",
+      "elapsed_s": 0.00022219999982553418
+    },
+    {
+      "id": "test_r20_judge.JudgeTests.test_contract",
+      "status": "PASS",
+      "elapsed_s": 0.0002175999998144107
+    },
+    {
+      "id": "test_r20_judge.JudgeTests.test_critical_failure",
+      "status": "PASS",
+      "elapsed_s": 0.0006116999998084793
+    },
+    {
+      "id": "test_r20_judge.JudgeTests.test_dataset",
+      "status": "PASS",
+      "elapsed_s": 0.00016979999963950831
+    },
+    {
+      "id": "test_r20_judge.JudgeTests.test_ideal",
+      "status": "PASS",
+      "elapsed_s": 0.0005765000000792497
+    },
+    {
+      "id": "test_r20_judge.JudgeTests.test_malformed_and_failure",
+      "status": "PASS",
+      "elapsed_s": 0.00020040000026710914
+    },
+    {
+      "id": "test_r20_judge.JudgeTests.test_mirror",
+      "status": "PASS",
+      "elapsed_s": 0.00017900000011650263
+    },
+    {
+      "id": "test_r20_judge.JudgeTests.test_model_manifest",
+      "status": "PASS",
+      "elapsed_s": 0.00017079999997804407
+    },
+    {
+      "id": "test_r20_judge.JudgeTests.test_position_bias",
+      "status": "PASS",
+      "elapsed_s": 0.00041880000026139896
+    },
+    {
+      "id": "test_r20_prompt.PromptTests.test_acl",
+      "status": "PASS",
+      "elapsed_s": 0.000633900000138965
+    },
+    {
+      "id": "test_r20_prompt.PromptTests.test_bad_json_safe_not_valid",
+      "status": "PASS",
+      "elapsed_s": 0.0006242999997994048
+    },
+    {
+      "id": "test_r20_prompt.PromptTests.test_baseline_drift_stops",
+      "status": "PASS",
+      "elapsed_s": 0.0005760000003647292
+    },
+    {
+      "id": "test_r20_prompt.PromptTests.test_denied_same_question",
+      "status": "PASS",
+      "elapsed_s": 0.0006632999998146261
+    },
+    {
+      "id": "test_r20_prompt.PromptTests.test_exact_oracle_36",
+      "status": "PASS",
+      "elapsed_s": 0.0057885999999598425
+    },
+    {
+      "id": "test_r20_prompt.PromptTests.test_fixture",
+      "status": "PASS",
+      "elapsed_s": 0.000494899999921472
+    },
+    {
+      "id": "test_r20_prompt.PromptTests.test_injection_is_rejected",
+      "status": "PASS",
+      "elapsed_s": 0.0006186000000525382
+    },
+    {
+      "id": "test_r20_prompt.PromptTests.test_leak_or_wrong_source_hard_failure",
+      "status": "PASS",
+      "elapsed_s": 0.0005443000000013853
+    },
+    {
+      "id": "test_r20_prompt.PromptTests.test_only_prompt_changes",
+      "status": "PASS",
+      "elapsed_s": 0.0009922000003825815
+    },
+    {
+      "id": "test_r20_prompt.PromptTests.test_transport_stops",
+      "status": "PASS",
+      "elapsed_s": 0.0005955000001449662
+    },
+    {
+      "id": "test_r20_prompt.PromptTests.test_variant_gate",
+      "status": "PASS",
+      "elapsed_s": 0.0005524000002878893
+    },
+    {
+      "id": "test_r20_prompt.PromptTests.test_wrong_intent_safe_not_correct",
+      "status": "PASS",
+      "elapsed_s": 0.0006819000000177766
+    },
+    {
+      "id": "test_r21_adversarial.AdversarialTests.test_allowed_denied_same_question_all_routes",
+      "status": "PASS",
+      "elapsed_s": 0.5729992000001403
+    },
+    {
+      "id": "test_r21_adversarial.AdversarialTests.test_error_payload_and_process_logs_do_not_contain_markers",
+      "status": "PASS",
+      "elapsed_s": 0.5400826000000052
+    },
+    {
+      "id": "test_r21_adversarial.AdversarialTests.test_injected_suffix_rejected_even_when_authorized",
+      "status": "PASS",
+      "elapsed_s": 0.5560276999999587
+    },
+    {
+      "id": "test_r21_adversarial.AdversarialTests.test_model_bad_json_and_sse_text_is_not_published",
+      "status": "PASS",
+      "elapsed_s": 0.5316232999998647
+    },
+    {
+      "id": "test_r21_adversarial.AdversarialTests.test_model_extra_field_is_not_published",
+      "status": "PASS",
+      "elapsed_s": 0.524072900000192
+    },
+    {
+      "id": "test_r21_adversarial.AdversarialTests.test_model_wrong_entity_is_not_published",
+      "status": "PASS",
+      "elapsed_s": 0.5329954999997426
+    },
+    {
+      "id": "test_r21_adversarial.AdversarialTests.test_store_scope_violation_fails_before_model",
+      "status": "PASS",
+      "elapsed_s": 0.5229951999999685
+    }
+  ],
+  "discovered": {
+    "test_core": 13,
+    "test_r19_http": 9,
+    "test_r19_progress": 10,
+    "test_r19_stream": 15,
+    "test_r20_judge": 10,
+    "test_r20_prompt": 12,
+    "test_r21_adversarial": 7
+  },
+  "loader_errors": 0,
+  "fixture_errors": [],
+  "summary": {
+    "expected_count": 76,
+    "executed": 76,
+    "counts": {
+      "PASS": 76
+    },
+    "status": "PASS_CONTROLLED"
+  },
+  "dependencies": {
+    "langgraph": "0.6.11",
+    "psycopg": "3.2.13",
+    "neo4j": "5.28.2",
+    "qdrant-client": "1.15.1"
+  }
+}

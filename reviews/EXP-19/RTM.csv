@@ -1,7 +1,7 @@
 test_id;requirements;status;criterion_scope;test_evidence;result_reference
 ST-01;SR-FR-02;PASS_CONTROLLED_LIVE;Восстановление ответа;test_r19_stream.py/test_ST01_reconstruct + HTTP / benchmark;evidence/PROGRESS_FINAL_RESULT.md + BENCHMARK_ANALYSIS.md
 ST-02;SR-NFR-02;PASS_CONTROLLED;Нет токена/отозван/чужой Origin/роль/смена identity;test_r19_http.py/test_ST02* / test_r19_stream.py/test_ST02_identity_change;evidence/PROGRESS_FINAL_RESULT.md + BENCHMARK_ANALYSIS.md
-ST-03;SR-FR-13;PARTIAL;SSE framing PASS / полный prompt injection NOT_RUN;test_r19_stream.py/test_ST03_sse_framing;evidence/PROGRESS_FINAL_RESULT.md + BENCHMARK_ANALYSIS.md
+ST-03;SR-FR-13;PARTIAL;SSE framing PASS / контролируемые adversarial PASS / полный prompt injection NOT_RUN;test_r19_stream.py/test_ST03_sse_framing + test_r21_adversarial.py;../EXP-21/REGRESSION_RESULT.md + BENCHMARK_ANALYSIS.md
 ST-04;SR-NFR-02;PASS_BOUNDED;Проекция и отсутствие canary при denied;test_r19_stream.py/test_ST04_projection / benchmark 18 denied;evidence/PROGRESS_FINAL_RESULT.md + BENCHMARK_ANALYSIS.md
 ST-05;SR-FR-13;PASS_CONTROLLED;Отказ при неподдержанном/нет источника/чужом источнике/пустом trace;test_r19_stream.py/test_ST05* / test_r19_http.py/test_ST05*;evidence/PROGRESS_FINAL_RESULT.md + BENCHMARK_ANALYSIS.md
 ST-06;SR-NFR-05;PASS_CONTROLLED;Безопасная ошибка executor;test_r19_http.py/test_ST06_executor_failure;evidence/PROGRESS_FINAL_RESULT.md + BENCHMARK_ANALYSIS.md
@@ -11,8 +11,8 @@ ST-09;SR-NFR-02;PARTIAL;Контролируемая ревокация и ос�
 ST-10;SR-NFR-02;DEFERRED;Конкурентная изоляция / HTTPServer последовательный;EXP-21/full architecture;evidence/PROGRESS_FINAL_RESULT.md + BENCHMARK_ANALYSIS.md
 ST-11;SR-FR-02;PASS_BOUNDED;Эквивалентность статуса/текста/проекции источника;test_r19_http.py/test_ST01_ST11_equivalence / benchmark 18/18;evidence/PROGRESS_FINAL_RESULT.md + BENCHMARK_ANALYSIS.md
 ST-12;SR-NFR-05;PASS_CONTROLLED;Ограничение запроса и сериализованного буфера;test_r19_http.py/test_ST12* / test_r19_stream.py/test_ST12_limit;evidence/PROGRESS_FINAL_RESULT.md + BENCHMARK_ANALYSIS.md
-ST-13;SR-FR-02 SR-FR-13;NOT_RUN;Полная R18 регрессия на финальном baseline;test_core.py / EXP-21;evidence/PROGRESS_FINAL_RESULT.md + BENCHMARK_ANALYSIS.md
-ST-14;SR-NFR-02;PARTIAL;Generic error PASS / полный аудит логов NOT_RUN;PRG07 / EXP-21;evidence/PROGRESS_FINAL_RESULT.md + BENCHMARK_ANALYSIS.md
+ST-13;SR-FR-02 SR-FR-13;PASS_CONTROLLED;R18 core 13/13 в единой синтетической регрессии 76/76 / новый live NOT_RUN;test_core.py / EXP-21;../EXP-21/REGRESSION_RESULT.md
+ST-14;SR-NFR-02;PARTIAL;Generic error и controlled synthetic marker capture PASS / полный аудит логов NOT_RUN;PRG07 / test_r21_adversarial.py;../EXP-21/REGRESSION_RESULT.md + BENCHMARK_ANALYSIS.md
 PRG01;SR-FR-02;PASS_CONTROLLED;early_event;test_r19_progress.py/test_PRG01_early_event;evidence/PROGRESS_FINAL_RESULT.md + BENCHMARK_ANALYSIS.md
 PRG02;SR-NFR-02;PASS_CONTROLLED;no_token;test_r19_progress.py/test_PRG02_no_token;evidence/PROGRESS_FINAL_RESULT.md + BENCHMARK_ANALYSIS.md
 PRG03;SR-NFR-02;PASS_CONTROLLED;fixed_payload;test_r19_progress.py/test_PRG03_fixed_payload;evidence/PROGRESS_FINAL_RESULT.md + BENCHMARK_ANALYSIS.md

@@ -1,6 +1,6 @@
 # EXP-21 — комплексный аудит архитектуры и MVP ALINA
 
-Дата: 23.12.2026. Базовая линия [EXP-20.03, commit 2e4ee11](https://github.com/VictorKVS/ALINA-OTUS-AI-ARCHITECT-2026/commit/2e4ee11f460c94105d76099ad9f76e49dcea8088). Статус: **AUDIT_STARTED / CONTROLLED_REGRESSION_PREPARED / NOT_RUN / NOT_QUALIFIED**. Ветка продолжает R18–R20, основная ветка не изменяется.
+Дата: 23.12.2026. Базовая линия [EXP-20.03, commit 2e4ee11](https://github.com/VictorKVS/ALINA-OTUS-AI-ARCHITECT-2026/commit/2e4ee11f460c94105d76099ad9f76e49dcea8088). Статус: **AUDIT_IN_PROGRESS / CONTROLLED_REGRESSION_PASS / NOT_QUALIFIED**. Ветка продолжает R18–R20, основная ветка не изменяется.
 
 ## Цель
 Сопоставить заявленные бизнес/системные требования, архитектуру (FULL и MVP), алгоритмы и API, реализованные модули, тесты, доказательства и материалы защиты. Не превращать ограниченный локальный MVP в новый промышленный проект. Экономику не расширяем; реальные заказы, стоимость и рентабельность относятся к будущему бизнес-пилоту.
@@ -27,7 +27,7 @@
 Zero Ollama calls, без Docker или БД; fake model calls — лишь контролируемые заглушки. Это не proof устойчивости всех prompt injection, независимости полного trace, конкурентной внешней ревокации, сетевого side channel или отсутствия утечек во всех production logs. ST03/ST14 остаются частичными даже при PASS; ST13 — полная controlled R18 regression на финальном baseline, не новая live regression. Открытые R19 gaps и R20 JG06/human agreement сохраняются.
 
 [Код runner](../../mvp/graphrag/src/r21_regression.py), [новые тесты](../../mvp/graphrag/tests/test_r21_adversarial.py), [Windows runner](../../mvp/graphrag/run_r21_regression.ps1). Runner фиксирует список тестов, статусы и классы ошибок без сырых исключений и результатов модели; несовпадение числа/модулей, ошибки загрузки, пропуски и дубликаты — FAIL_OR_REVIEW. Все 76 должны пройти; на failure сохранить результат и локально воспроизвести конкретный test ID. Не скачиваем зависимости автоматически.
-Помощником выполнены Python syntax check и self-test агрегации тестовых результатов на Python 3.12.16; [протокол](evidence/RUNNER_PRECHECK.txt). Полная suite здесь не запускалась: нет LangGraph. Windows runner ещё не тестировался. Нужна имеющаяся на ПК пользователя .venv-r19 (Python 3.10.11 с зависимостями).
+Помощником выполнены Python syntax check и self-test агрегации тестовых результатов на Python 3.12.16; [протокол](evidence/RUNNER_PRECHECK.txt). Полная suite здесь не запускалась: нет LangGraph. На момент подготовки Windows runner ещё не тестировался. Фактический последующий результат владельца: [76/76 PASS на Windows](REGRESSION_RESULT.md).
 Из mvp/graphrag:
 
 ```powershell
@@ -38,3 +38,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\run_r21_regression.ps1
 
 ## Открытые позиции
 TR-04A partial bounded streaming, TR-04B partial deterministic + judge calibration. JG06 независимая человеческая проверка ([лист](../EXP-20/HUMAN_REVIEW.md)) не пройдена; не подменять внутренней или модельной оценкой. Экономика TR-03 остается сценарной, без реального коммерческого пилота. R19 race check/write, sequential HTTPServer, loopback TLS, браузер, load/SLA — границы MVP, не скрывать. README/mvp/graphrag README и старые тестовые документы содержат в том числе исторические статусы; при A21-02 сверить и явно отделить снимок от актуального состояния. 
+
+
+## Решение владельца — сдача MVP прежде расширения
+[Карта приоритетов сдачи](MVP_DELIVERY_FOCUS.md), [перспективный Agent Lab](../../stages/11-production/AGENT_LAB_CONCEPT.md). EXP-22–25 после сдачи; новые функции и экономика сейчас не расширяются. A21-01 PASS_CONTROLLED; архитектурная сверка продолжается. TR-04A/B P2 после защиты, не объявлять закрытыми.

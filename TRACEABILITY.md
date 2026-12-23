@@ -28,3 +28,5 @@ EXP-20.03: [результат](reviews/EXP-20/PROMPT_RESULT.md) → [RTM](revie
 
 ## EXP-21 — интегральный аудит
 [План](reviews/EXP-21/README.md) → [матрица](reviews/EXP-21/AUDIT_MATRIX.csv) → [precheck](reviews/EXP-21/evidence/RUNNER_PRECHECK.txt). 76 контролируемых тестов NOT_RUN, остальное PLANNED/PENDING. Исторический manifest EXP-20 соответствует предыдущей версии 2e4ee11, новый [manifest](reviews/EXP-21/SHA256SUMS.txt) описывает этот этап.
+
+EXP-21.02: [76/76 controlled PASS](reviews/EXP-21/REGRESSION_RESULT.md) → [исходные evidence](reviews/EXP-21/evidence/regression-20261223/) → [матрица аудита](reviews/EXP-21/AUDIT_MATRIX.csv) → [приоритеты передачи](reviews/EXP-21/MVP_DELIVERY_FOCUS.md). ST13 PASS_CONTROLLED, ST03/ST14 и JG06 не закрыты. [Agent Lab](stages/11-production/AGENT_LAB_CONCEPT.md) DESIGN_ONLY / POST_DEFENSE, связан с существующими CMP; не условие сдачи. Исторические манифесты описывают соответствующие commit snapshots.

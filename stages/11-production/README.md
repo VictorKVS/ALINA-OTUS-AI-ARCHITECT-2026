@@ -106,3 +106,6 @@ FULL, M2–M5, HA/DR, эксплуатация, LLMOps.
 [Маршрут всех этапов](../15-retrospective/PROJECT_ROUTE.md) · [Итоговое заключение](../15-retrospective/FINAL_CONCLUSION.md) · [Гейты сдачи](../15-retrospective/READINESS_GATES.md) · [Уроки](../15-retrospective/LESSONS_AND_REUSE.md) · [Дневники архитектора](../../ARCHITECT_DIARY.md) и [разработчика](../../DEVELOPMENT_DIARY.md).
 
 18 продуктовых WP и 8 открытых эксплуатационных gates.
+
+## 23.12.2026 — развитие после сдачи MVP
+[ALINA Agent Lab — концепция проектирования и испытаний эффективных агентов](AGENT_LAB_CONCEPT.md). Владелец согласовал направление, но приоритет — сдача текущего MVP. Стенд и автоматизированное совершенствование конфигураций DESIGN_ONLY / POST_DEFENSE; переиспользуют CMP10–20 и связанные контуры, не новые обязательные модули текущей сдачи. 

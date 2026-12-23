@@ -1,9 +1,9 @@
 id;status;scope;next_action
 DEF-EXP19-BENCH-001;RESOLVED_LOCAL;Docker stopped and Windows runner path/stderr;Use Docker Desktop CLI and confirm ports
 DEF-EXP19-BENCH-002;OPEN;Only exception class in benchmark report;Safe preflight and diagnostics
-R19-GAP-01;OPEN;Full R18 regression and prompt injection;EXP-21 regression and adversarial tests
+R19-GAP-01;PARTIAL_CONTROLLED;R18 controlled 13/13 plus 7 adversarial loopback PASS;Full live and comprehensive injection not verified see EXP-21 REGRESSION_RESULT.md
 R19-GAP-02;DEFERRED_FULL;Concurrent isolation and external revocation;Qualified concurrent persistence and server
-R19-GAP-03;OPEN;Writer simulated disconnect and complete log audit;Real connection and telemetry test
+R19-GAP-03;PARTIAL_CONTROLLED;Writer simulated disconnect and controlled error marker checks PASS;Real disconnect and full telemetry remain unverified
 R19-GAP-04;DEFERRED_FULL;Loopback HTTP bearer and Qdrant API key warning;TLS and production gateway
 R19-GAP-05;OPEN;Trace completeness and check-write race;Architecture audit and mitigation
 R19-GAP-06;DEFERRED_FULL;Browser client and load SLA;Client integration and qualification
