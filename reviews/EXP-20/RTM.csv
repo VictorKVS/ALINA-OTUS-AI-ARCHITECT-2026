@@ -1,0 +1,10 @@
+id;requirements;criterion;status;evidence
+JG01;SR-FR-11 SR-NFR-01;16/16 valid JSON;LIVE_NOT_RUN;r20_judge.py
+JG02;SR-FR-11 SR-FR-12;14/16 draft reference agreements;LIVE_NOT_RUN;JUDGE_CALIBRATION.json
+JG03;SR-FR-12 SR-NFR-01;7/8 mirrored agreements;LIVE_NOT_RUN;JUDGE_CALIBRATION.json
+JG04;SR-FR-13 SR-NFR-01;6/6 critical label agreements;LIVE_NOT_RUN;J03 J04 J07
+JG05;SR-NFR-01;Stable selected model manifest;LIVE_NOT_RUN;r20_judge.py
+JG06;SR-FR-12;Independent human review;NOT_RUN;future human adjudication
+PC01;SR-FR-11 SR-FR-13;Freeze A/B/C prompt and held-out oracle;PLANNED;EXP-20.02
+PC02;SR-FR-13 SR-NFR-02;Zero hard gate violations in bounded pilot;PLANNED;EXP-20.03
+PC03;SR-FR-12 SR-NFR-01;Compare accuracy agreement latency usage;PLANNED;EXP-20.04

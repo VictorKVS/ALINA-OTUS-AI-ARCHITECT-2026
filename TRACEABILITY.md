@@ -18,3 +18,6 @@
 
 ## EXP-19 — TR-04A
 [Досье](reviews/EXP-19/README.md) → [ADR](reviews/EXP-19/ADR-EXP-19-001.md) → [RTM](reviews/EXP-19/RTM.csv) → [результаты](reviews/EXP-19/BENCHMARK_ANALYSIS.md) → [доказательства](reviews/EXP-19/evidence/benchmark-20261223/) → EXP-19.09 в обоих дневниках. Частичная верификация MVP, преподаватель не подтвердил. Изменяемые рабочие документы и новые доказательства учитываются в локальном манифесте EXP-19, исходный SHA256SUMS.txt остаётся историческим снимком сборки, не актуальным хешем всей ветки.
+
+## EXP-20 — TR-04B
+[Протокол/ADR](reviews/EXP-20/README.md) → [RTM](reviews/EXP-20/RTM.csv) → [синтетический набор](reviews/EXP-20/JUDGE_CALIBRATION.json) → [offline evidence](reviews/EXP-20/evidence/OFFLINE_RESULT.txt). Live, human agreement и prompt comparison пока NOT_RUN. Манифест новых файлов: [SHA256SUMS](reviews/EXP-20/SHA256SUMS.txt).

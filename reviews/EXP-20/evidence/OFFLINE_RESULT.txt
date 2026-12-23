@@ -1,0 +1,18 @@
+EXP-20.01 offline harness tests; Linux execution workspace; no local user model or PowerShell.
+Python 3.12.16
+test_bad_contract (test_r20_judge.JudgeTests.test_bad_contract) ... ok
+test_body_blind (test_r20_judge.JudgeTests.test_body_blind) ... ok
+test_contract (test_r20_judge.JudgeTests.test_contract) ... ok
+test_critical_failure (test_r20_judge.JudgeTests.test_critical_failure) ... ok
+test_dataset (test_r20_judge.JudgeTests.test_dataset) ... ok
+test_ideal (test_r20_judge.JudgeTests.test_ideal) ... ok
+test_malformed_and_failure (test_r20_judge.JudgeTests.test_malformed_and_failure) ... ok
+test_mirror (test_r20_judge.JudgeTests.test_mirror) ... ok
+test_model_manifest (test_r20_judge.JudgeTests.test_model_manifest) ... ok
+test_position_bias (test_r20_judge.JudgeTests.test_position_bias) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.002s
+
+OK
+Fixture validation PASS; 0 model calls. Add --live --out PATH for calibration.
