@@ -1,0 +1,4 @@
+EXP-21.01 assistant workspace: syntax check and report aggregation self-test only.
+Python 3.12.16
+Regression reporting self-test PASS; no project tests or live model calls.
+LangGraph absent; full controlled suite not executed here

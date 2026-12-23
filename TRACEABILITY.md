@@ -25,3 +25,6 @@
 EXP-20.02: [калибровка](reviews/EXP-20/CALIBRATION_RESULT.md) → [PC protocol](reviews/EXP-20/PROMPT_PROTOCOL.md) → [RTM](reviews/EXP-20/RTM.csv). JG01–05 PASS_PILOT, JG06 pending, prompt live not run.
 
 EXP-20.03: [результат](reviews/EXP-20/PROMPT_RESULT.md) → [RTM](reviews/EXP-20/RTM.csv) → [исходные доказательства](reviews/EXP-20/evidence/prompts-20261223/). PC02 PASS_BOUNDED, PC03 PARTIAL, JG06 pending. P0 baseline сохранен; EXP-21 аудит.
+
+## EXP-21 — интегральный аудит
+[План](reviews/EXP-21/README.md) → [матрица](reviews/EXP-21/AUDIT_MATRIX.csv) → [precheck](reviews/EXP-21/evidence/RUNNER_PRECHECK.txt). 76 контролируемых тестов NOT_RUN, остальное PLANNED/PENDING. Исторический manifest EXP-20 соответствует предыдущей версии 2e4ee11, новый [manifest](reviews/EXP-21/SHA256SUMS.txt) описывает этот этап.
