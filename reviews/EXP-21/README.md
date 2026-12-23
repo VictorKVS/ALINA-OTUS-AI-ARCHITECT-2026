@@ -45,3 +45,6 @@ TR-04A partial bounded streaming, TR-04B partial deterministic + judge calibrati
 
 ## EXP-21.03 — сверка архитектуры с реальным MVP
 [Актуальные схемы и контракты](MVP_ARCHITECTURE_AUDIT.md) · [34 SR](MVP_REQUIREMENT_EVIDENCE.csv) · [17 threats](MVP_SECURITY_EVIDENCE.csv) · [Сценарий демонстрации](../../stages/14-defense/DEMO_CURRENT_MVP.md). Static scope reconciled, full qualification remains open. Git compare подтверждает отсутствие изменений исполняемых файлов после 76/76. 31 тема сопоставлена ранее, первичные материалы 30 занятий не подтверждены. Следующий шаг — подготовленность стенда и сверка пакета защиты, без расширения MVP.
+
+## EXP-21.04 — единый вход преподавателю
+[Пакет исправлений](../../stages/14-defense/TEACHER_PACKET.md) · [Текст доклада](../../stages/14-defense/DEFENSE_CURRENT_TALK.md). По уточнённой цитате владельца рекомендации streaming/judge — развитие; основные задачи навигация/Compose и экономика, а R18 graph expansion реализован в узком сценарии. Код, экономика и историческая презентация/видео не изменены. Подготовлено для повторного review, решение преподавателя, репетиция и визуальный review открыты.

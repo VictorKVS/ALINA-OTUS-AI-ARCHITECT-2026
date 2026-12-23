@@ -5,12 +5,29 @@
 
 Автор: Виктор Куличенко
 
+## Для преподавателя — исправленный MVP (R18–R21, 23.12.2026)
+
+**[Открыть единый пакет исправлений и доказательств](stages/14-defense/TEACHER_PACKET.md)**
+
+| Требуемый материал | Прямая ссылка |
+|---|---|
+| Рабочие исходники | [mvp/graphrag/src](mvp/graphrag/src) |
+| Docker Compose / зависимости | [docker-compose.yml](mvp/graphrag/docker-compose.yml) · [requirements.txt](mvp/graphrag/requirements.txt) |
+| Запуск и демонстрация GraphRAG | [README MVP](mvp/graphrag/README.md) · [актуальная инструкция](stages/14-defense/DEMO_CURRENT_MVP.md) |
+| Коммерческое обоснование | [Экономика, unit economics и чувствительность](stages/12-economics/ECONOMICS_DEFENSE.md) |
+| Результаты | [R18 live 5/5](reviews/EXP-18/R18_02_LIVE_ACCEPTANCE.md) · [R19 live 54/54](reviews/EXP-19/BENCHMARK_ANALYSIS.md) · [R20 36/36](reviews/EXP-20/PROMPT_RESULT.md) · [R21 controlled 76/76](reviews/EXP-21/REGRESSION_RESULT.md) |
+| Доклад и архитектура | [Актуальный доклад](stages/14-defense/DEFENSE_CURRENT_TALK.md) · [Фактические контракты и схемы](reviews/EXP-21/MVP_ARCHITECTURE_AUDIT.md) |
+
+Локальный MVP подтверждён в ограниченных синтетических сценариях. Промышленная квалификация, коммерческий пилот и повторное решение преподавателя ожидаются. Приведённые ниже видео, слайды и скриншоты относятся к более ранним версиям и не отражают автоматически новые испытания.
+
+---
+
 ![Architecture](https://img.shields.io/badge/Architecture-22_components-blue)
 ![Views](https://img.shields.io/badge/Architecture-12_views-blue)
 ![Video](https://img.shields.io/badge/Video-4K-red)
 ![M1](https://img.shields.io/badge/M1-14%2F14_PASS-green)
 
-## Видеопрезентация проекта
+## Историческая видеопрезентация проекта (v1.0.0-otus)
 
 [![Смотреть видеопрезентацию](media/ALINA_VIDEO_COVER.jpg)](https://github.com/VictorKVS/ALINA-OTUS-AI-ARCHITECT-2026/releases/tag/v1.0.0-otus)
 
@@ -70,10 +87,11 @@
 
 | Материал | Действие |
 |---|---|
-| [Презентация, 14 слайдов](stages/14-defense/presentation/ALINA_DEFENSE_R14.pptx) | Обзор проекта за 10 минут |
+| [Единый пакет преподавателю](stages/14-defense/TEACHER_PACKET.md) | Актуальные замечания, код, Compose, экономика и результаты |
+| [Презентация R14, 14 слайдов](stages/14-defense/presentation/ALINA_DEFENSE_R14.pptx) | Исторический обзор проекта; R18–R21 дополнены отдельным докладом |
 | [Маршрут защиты](stages/14-defense/START_HERE.md) | Вход для преподавателя |
-| [Текст доклада](stages/14-defense/DEFENSE_GUIDE.md) | Сценарий по слайдам |
-| [Запуск демонстрации](stages/14-defense/DEMO_RUNBOOK.md) | Offline test, статический сайт и Studio preview |
+| [Актуальный доклад R18–R21](stages/14-defense/DEFENSE_CURRENT_TALK.md) | Дополнение к историческому [сценарию R14](stages/14-defense/DEFENSE_GUIDE.md) |
+| [Актуальный запуск GraphRAG](stages/14-defense/DEMO_CURRENT_MVP.md) | Живой локальный демонстратор; [исторический Studio preview](stages/14-defense/DEMO_RUNBOOK.md) отдельно |
 | [Итоговое инженерное заключение](stages/15-retrospective/FINAL_CONCLUSION.md) | Что достигнуто, что не подтверждено и почему |
 
 ## Архитектурная идея

@@ -2,9 +2,11 @@
 
 [Главная проекта](../../README.md) · [Архитектор](../../ARCHITECT_DIARY.md) · [Разработчик](../../DEVELOPMENT_DIARY.md)
 
+**Начните с [единого пакета исправлений и доказательств](TEACHER_PACKET.md).** [Краткий актуальный доклад](DEFENSE_CURRENT_TALK.md).
+
 **Актуальная сдача R18–R21:** [сценарий демонстрации](DEMO_CURRENT_MVP.md) · [проверенная архитектура и доказательства](../../reviews/EXP-21/MVP_ARCHITECTURE_AUDIT.md) · [реестр замечаний](../../reviews/EXP-18/TEACHER_FINDINGS.csv). Ниже — исторические материалы R14 и последующие дополнения.
 
-Начните с [презентации (14 слайдов)](presentation/ALINA_DEFENSE_R14.pptx) и [10-минутного доклада](DEFENSE_GUIDE.md). [Запуск](DEMO_RUNBOOK.md) · [Чек-лист](DEFENSE_CHECKLIST.md) · [Источники слайдов](SLIDE_TRACE.csv).
+Для исторического обзора используйте [презентацию R14 (14 слайдов)](presentation/ALINA_DEFENSE_R14.pptx) и [исходный 10-минутный доклад R14](DEFENSE_GUIDE.md). [Исторический запуск Studio](DEMO_RUNBOOK.md) · [Чек-лист](DEFENSE_CHECKLIST.md) · [Источники слайдов](SLIDE_TRACE.csv).
 
 | Что проверить | Раздел |
 |---|---|
