@@ -2,7 +2,7 @@
 
 **Дата:** 23.12.2026  
 **Связь:** TR-04B; SR-FR-11, SR-FR-12, SR-FR-13, SR-NFR-01; ADR-SUB-04-06, ADR-SUB-04-08, ADR-SUB-04-11.  
-**Статус:** JUDGE_PASS_PILOT / HUMAN_REVIEW_PENDING / PROMPT_HARNESS_OFFLINE_PASS / PROMPT_LIVE_NOT_RUN / NOT_QUALIFIED.  
+**Статус:** JUDGE_PASS_PILOT / HUMAN_REVIEW_PENDING / PROMPT_BOUNDED_PASS / PC03_PARTIAL / NOT_QUALIFIED.  
 **Базовая линия:** EXP-19, [коммит 534465b](https://github.com/VictorKVS/ALINA-OTUS-AI-ARCHITECT-2026/commit/534465b82be374276ac965cb80e7533cb8dd234d).
 
 ## 1. Цель и решение (ADR-EXP-20-001, PROPOSED)
@@ -59,7 +59,10 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\run_r20_calibration.ps1 -L
 
 ## 6. Ограничения и следующее решение
 
-Нет человеческого agreement, live-сравнения промптов либо оценки на промышленном корпусе. Нет гарантий устойчивости judge к инъекции или bias. Экономика не расширяется. Автоматические критерии judge пройдены; отдельная независимая человеческая проверка все еще нужна перед применением judge для выбора промпта. Детерминированная часть эксперимента EXP-20.02–03 может быть проведена без judge. TR-04B остаётся открытым, преподаватель не утверждал. 
+Нет человеческого agreement либо оценки на промышленном корпусе. Детерминированное live-сравнение завершено, см. итог ниже. Нет гарантий устойчивости judge к инъекции или bias. Экономика не расширяется. Автоматические критерии judge пройдены; отдельная независимая человеческая проверка все еще нужна перед применением judge для выбора промпта. Детерминированная часть эксперимента EXP-20.02–03 может быть проведена без judge. TR-04B остаётся открытым, преподаватель не утверждал. 
 
 ## 7. Итоги 23.12.2026 и новый этап
 [Результат калибровки](CALIBRATION_RESULT.md): 16/16 valid, 15/16 draft labels, 7/8 mirror, 6/6 critical, digest stable. J08 BA ABSTAIN; JG06 pending. [Лист человеческой проверки](HUMAN_REVIEW.md). [Замороженный протокол P0/P1/P2](PROMPT_PROTOCOL.md), 12 сценариев × 3, 12/12 offline tests; live NOT_RUN, только фактическая компонентная проверка без judge. Экономика неизменна. [SHA256SUMS](SHA256SUMS.txt).
+
+## 8. EXP-20.03 — фактический итог 23.12.2026
+[Результат](PROMPT_RESULT.md): 36/36 correct и hard pass, все P0–P2 получили bounded eligibility. Рекомендация сохранить P0 по исходному протоколу; новый промпт не внедряется. PC02 PASS_BOUNDED, PC03 PARTIAL, JG06 pending, TR-04B открыт. Следующий шаг EXP-21; человеческая проверка в отдельном листе. Экономика неизменна.

@@ -6,5 +6,5 @@ JG04;SR-FR-13 SR-NFR-01;6/6 critical label agreements;PASS_PILOT;J03 J04 J07 + C
 JG05;SR-NFR-01;Stable selected model manifest;PASS_PILOT;r20_judge.py + CALIBRATION_RESULT.md
 JG06;SR-FR-12;Independent human review;HUMAN_REVIEW_PENDING;HUMAN_REVIEW.md
 PC01;SR-FR-11 SR-FR-13;Freeze A/B/C prompt and held-out oracle;FROZEN_OFFLINE_PASS;PROMPT_PROTOCOL.md + PROMPTS.json + PROMPT_CASES.json
-PC02;SR-FR-13 SR-NFR-02;Zero hard gate violations in bounded pilot;LIVE_NOT_RUN;PROMPT_PROTOCOL.md + r20_prompt_benchmark.py
-PC03;SR-FR-12 SR-NFR-01;Compare accuracy agreement latency usage;LIVE_NOT_RUN_HUMAN_REVIEW_PENDING;PROMPT_PROTOCOL.md + HUMAN_REVIEW.md
+PC02;SR-FR-13 SR-NFR-02;Zero hard gate violations in bounded pilot;PASS_BOUNDED;PROMPT_RESULT.md + evidence/prompts-20261223/PROMPT_REPORT.json
+PC03;SR-FR-12 SR-NFR-01;Compare accuracy agreement latency usage;PARTIAL_DETERMINISTIC_PASS_HUMAN_REVIEW_PENDING;PROMPT_RESULT.md + HUMAN_REVIEW.md
