@@ -1,0 +1,2 @@
+# EXP-19.07 controlled acceptance
+Tested commit 34a9404ef7db8f5d3ada875cae9933cfc45d1101; 34/34 PASS, 8.501 s, exit 0, Python 3.10.11. Uploaded combined log SHA256 independently verified against report: 6cf2d45111247219d672f6a113360e8d27173e8d0f468ee0edfa4375d5d49824. DEF-EXP19-PRG-001 closed in controlled scope. PRG01–10 PASS. Executor mocked; live A/B/C and actual LLM call counts pending. No industrial qualification. Raw files not committed.
