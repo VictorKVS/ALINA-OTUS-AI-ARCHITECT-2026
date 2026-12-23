@@ -2,6 +2,8 @@
 
 [Главная проекта](../../README.md) · [Архитектор](../../ARCHITECT_DIARY.md) · [Разработчик](../../DEVELOPMENT_DIARY.md)
 
+**Актуальная сдача R18–R21:** [сценарий демонстрации](DEMO_CURRENT_MVP.md) · [проверенная архитектура и доказательства](../../reviews/EXP-21/MVP_ARCHITECTURE_AUDIT.md) · [реестр замечаний](../../reviews/EXP-18/TEACHER_FINDINGS.csv). Ниже — исторические материалы R14 и последующие дополнения.
+
 Начните с [презентации (14 слайдов)](presentation/ALINA_DEFENSE_R14.pptx) и [10-минутного доклада](DEFENSE_GUIDE.md). [Запуск](DEMO_RUNBOOK.md) · [Чек-лист](DEFENSE_CHECKLIST.md) · [Источники слайдов](SLIDE_TRACE.csv).
 
 | Что проверить | Раздел |
@@ -23,7 +25,7 @@
 
 ## R18 — маршрут проверки замечаний
 
-[Живой MVP (новый кандидат)](../../mvp/graphrag/README.md) · [план изменений](../../reviews/EXP-18/CHANGE_PLAN.md). До свежего live-отчёта показать как подготовленный стенд, не заявлять повтор M1 или положительный результат в реальных БД.
+[Живой MVP (новый кандидат)](../../mvp/graphrag/README.md) · [план изменений](../../reviews/EXP-18/CHANGE_PLAN.md). [R18 live 5/5](../../reviews/EXP-18/R18_02_LIVE_ACCEPTANCE.md) уже получен; не заявлять повтор исторического M1. [R19 live](../../reviews/EXP-19/BENCHMARK_ANALYSIS.md), [R20](../../reviews/EXP-20/PROMPT_RESULT.md), [R21 controlled 76/76](../../reviews/EXP-21/REGRESSION_RESULT.md) — отдельные наборы.
 
 ## R18.3 — коммерческий бизнес-кейс для защиты
 

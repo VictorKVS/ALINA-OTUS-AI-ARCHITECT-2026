@@ -42,3 +42,6 @@ TR-04A partial bounded streaming, TR-04B partial deterministic + judge calibrati
 
 ## Решение владельца — сдача MVP прежде расширения
 [Карта приоритетов сдачи](MVP_DELIVERY_FOCUS.md), [перспективный Agent Lab](../../stages/11-production/AGENT_LAB_CONCEPT.md). EXP-22–25 после сдачи; новые функции и экономика сейчас не расширяются. A21-01 PASS_CONTROLLED; архитектурная сверка продолжается. TR-04A/B P2 после защиты, не объявлять закрытыми.
+
+## EXP-21.03 — сверка архитектуры с реальным MVP
+[Актуальные схемы и контракты](MVP_ARCHITECTURE_AUDIT.md) · [34 SR](MVP_REQUIREMENT_EVIDENCE.csv) · [17 threats](MVP_SECURITY_EVIDENCE.csv) · [Сценарий демонстрации](../../stages/14-defense/DEMO_CURRENT_MVP.md). Static scope reconciled, full qualification remains open. Git compare подтверждает отсутствие изменений исполняемых файлов после 76/76. 31 тема сопоставлена ранее, первичные материалы 30 занятий не подтверждены. Следующий шаг — подготовленность стенда и сверка пакета защиты, без расширения MVP.
