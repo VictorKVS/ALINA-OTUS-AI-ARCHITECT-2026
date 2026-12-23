@@ -363,3 +363,7 @@ Verified SSE baseline implemented in commits 33b2ef4, 06d077d, db997f6. Architec
 
 ## EXP-19.06 — bounded live gate
 3/3 PASS, 21/21 predicates, tested commit 5bea5ed. See reviews/EXP-19/evidence/LIVE_FINAL_RESULT.md. Environment restored with pinned direct dependencies in isolated Windows venv. Prior failures retained; test questions aligned with existing bounded grammar, not a general language fix. Sequential only; qualification pending. Next variant C and regression.
+
+
+## EXP-19.07 controlled acceptance
+34/34 PASS; DEF-EXP19-PRG-001 closed. Fixed acknowledgement before execution, checked content after gate. See reviews/EXP-19/evidence/PROGRESS_FINAL_RESULT.md. Live A/B/C pending; no industrial qualification.
