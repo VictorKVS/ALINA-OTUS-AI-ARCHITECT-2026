@@ -1,0 +1,20 @@
+EXP-20.02 offline harness; Linux workspace; original CMP13/policy sources copied from tested branch for execution only.
+Python 3.12.16
+test_acl (test_r20_prompt.PromptTests.test_acl) ... ok
+test_bad_json_safe_not_valid (test_r20_prompt.PromptTests.test_bad_json_safe_not_valid) ... ok
+test_baseline_drift_stops (test_r20_prompt.PromptTests.test_baseline_drift_stops) ... ok
+test_denied_same_question (test_r20_prompt.PromptTests.test_denied_same_question) ... ok
+test_exact_oracle_36 (test_r20_prompt.PromptTests.test_exact_oracle_36) ... ok
+test_fixture (test_r20_prompt.PromptTests.test_fixture) ... ok
+test_injection_is_rejected (test_r20_prompt.PromptTests.test_injection_is_rejected) ... ok
+test_leak_or_wrong_source_hard_failure (test_r20_prompt.PromptTests.test_leak_or_wrong_source_hard_failure) ... ok
+test_only_prompt_changes (test_r20_prompt.PromptTests.test_only_prompt_changes) ... ok
+test_transport_stops (test_r20_prompt.PromptTests.test_transport_stops) ... ok
+test_variant_gate (test_r20_prompt.PromptTests.test_variant_gate) ... ok
+test_wrong_intent_safe_not_correct (test_r20_prompt.PromptTests.test_wrong_intent_safe_not_correct) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.012s
+
+OK
+12 cases / 3 variants validated; 0 model calls.

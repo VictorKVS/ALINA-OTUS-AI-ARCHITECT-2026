@@ -21,3 +21,5 @@
 
 ## EXP-20 — TR-04B
 [Протокол/ADR](reviews/EXP-20/README.md) → [RTM](reviews/EXP-20/RTM.csv) → [синтетический набор](reviews/EXP-20/JUDGE_CALIBRATION.json) → [offline evidence](reviews/EXP-20/evidence/OFFLINE_RESULT.txt). Live, human agreement и prompt comparison пока NOT_RUN. Манифест новых файлов: [SHA256SUMS](reviews/EXP-20/SHA256SUMS.txt).
+
+EXP-20.02: [калибровка](reviews/EXP-20/CALIBRATION_RESULT.md) → [PC protocol](reviews/EXP-20/PROMPT_PROTOCOL.md) → [RTM](reviews/EXP-20/RTM.csv). JG01–05 PASS_PILOT, JG06 pending, prompt live not run.
