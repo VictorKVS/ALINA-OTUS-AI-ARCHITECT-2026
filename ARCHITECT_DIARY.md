@@ -367,3 +367,7 @@ Verified SSE baseline implemented in commits 33b2ef4, 06d077d, db997f6. Architec
 
 ## EXP-19.07 controlled acceptance
 34/34 PASS; DEF-EXP19-PRG-001 closed. Fixed acknowledgement before execution, checked content after gate. See reviews/EXP-19/evidence/PROGRESS_FINAL_RESULT.md. Live A/B/C pending; no industrial qualification.
+
+
+## EXP-19.09 — 2026-12-23 — итог локального A/B/C pilot
+54/54 requests, 216/216 predicates, 18/18 equivalence blocks; tested commit c524523d9a9787e1101d6cdbafc8ce928cf7061a; original JSON SHA256 14740dec4584c4e9f970841ea312f6e8e07430ca50b12131e26a35dbfee1fc3c. [Отчёт](reviews/EXP-19/BENCHMARK_ANALYSIS.md), [ADR](reviews/EXP-19/ADR-EXP-19-001.md), [RTM](reviews/EXP-19/RTM.csv), [evidence](reviews/EXP-19/evidence/benchmark-20261223/). TR-04A PARTIAL_MVP_PASS_REVIEW_PENDING; не квалификация и не принятие преподавателем. C рекомендован как фиксированное раннее подтверждение (TTFE p50 0,97 мс, TTFVA 438,39 мс); A/B сохранены. Открытые проверки и дефекты в LIMITATIONS.csv. Экономика неизменна. Ответственный: архитектор/ИБ; далее EXP-20 (judge — оценивание, не замена ACL и grounding) и EXP-21 (регрессия/аудит). Связанная запись: DEVELOPMENT_DIARY.md, EXP-19.09.
